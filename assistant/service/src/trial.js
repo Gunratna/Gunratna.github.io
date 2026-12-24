@@ -8,12 +8,12 @@ import { numbersIn } from '../../engine/numbers.js';
 
 export const TOGETHER = 5; // answers a minute, or
 export const SORTS = 12; // questions to sort, which take one word each
-export const SHARE = { neurons: 5500, calls: 38 }; // the most a trial may use of one day. The rest is for visitors
+export const SHARE = { neurons: 5500, calls: 38 }; // the most the whole trial may use, also when it runs into a second day. The rest is for visitors
 export const LEAVE = { neurons: 3000, calls: 8 }; // and it stops earlier when visitors have been busy
 export const JOBS = [
   ...PLAN.sort.questions.flatMap((_, n) => PLAN.sort.models.map(id => ({ key: `s${n}.${id}`, n, sort: id }))),
-  ...PLAN.jobs.map(([n, id]) => ({ key: `${n}.${id}`, n, id })),
   ...PLAN.rerank.questions.flatMap((_, n) => PLAN.rerank.models.map(id => ({ key: `r${n}.${id}`, n, rerank: id }))),
+  ...PLAN.jobs.map(([n, id]) => ({ key: `${n}.${id}`, n, id })),
 ];
 const source = id => PLAN.models.find(m => m.id === id),
   priced = (s, tokensIn, tokensOut) => (s.pay === 'calls' ? 1 : (tokensIn * s.in + tokensOut * s.out) / 1e6);
@@ -79,7 +79,8 @@ export async function trial(env, shared, library) {
       jobs.slice(i, i + 6).map(async job => {
         const done = await one(job, env, library).catch(e => ({
           error: String(e.message).slice(0, 300),
-          spent: unitOf(job) === 'calls' ? 0 : guess(job) / 2,
+          hard: !!e.hard,
+          spent: unitOf(job) === 'calls' ? 1 : guess(job) / 2, // a failed call may count at the source too, so it counts here
         }));
         await shared.trialDone(job, done);
       }),

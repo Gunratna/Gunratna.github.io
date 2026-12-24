@@ -111,16 +111,23 @@ export class Today extends DurableObject {
     };
   }
 
-  // The trial of the models (trial.js): the next few jobs, as long as today has room for them. The cost is counted when a job is handed out and
+  // The trial of the models (trial.js): the next few jobs, as long as today and the trial's own limit have room for them. The cost is counted when a job is handed out and
   // corrected when it comes back, so a run that is cut off halfway is paid for all the same. No job is handed out more than twice.
   trialNext() {
     const kv = this.ctx.storage.kv,
-      done = new Set([...kv.list({ prefix: 'trial:' })].map(([name]) => name.slice(6))),
+      rows = [...kv.list({ prefix: 'trial:' })].map(([name, row]) => [name.slice(6), row]),
+      done = new Set(rows.map(([key]) => key)),
+      silent = {}, // how often a model failed, as long as it never answered
       tries = kv.get('trial-tries') || {},
-      used = this.#trialDay(),
+      used = this.#trialUsed(),
       left = this.day.state(),
       next = [];
+    for (const [key, row] of rows) {
+      const id = key.slice(key.indexOf('.') + 1);
+      silent[id] = row.error ? (silent[id] || 0) + 1 : -Infinity;
+    }
     for (const job of JOBS) {
+      if ((silent[job.id || job.sort || job.rerank] || 0) > 2) continue; // three times nothing: the rest of the calls go to the others
       if (next.length === (next[0]?.sort ? SORTS : TOGETHER) || (next[0]?.sort && !job.sort)) break;
       const unit = unitOf(job),
         cost = guess(job);
@@ -132,7 +139,7 @@ export class Today extends DurableObject {
       next.push(job);
     }
     if (next.length) {
-      this.#keep('trial-day', used);
+      this.#keep('trial-used', used);
       this.#keep('trial-tries', tries);
       this.#saveDay();
     }
@@ -140,23 +147,22 @@ export class Today extends DurableObject {
   }
   trialDone(job, result) {
     const unit = unitOf(job),
-      used = this.#trialDay(),
+      used = this.#trialUsed(),
       more = result.spent - guess(job);
     used[unit] += more;
-    this.#keep('trial-day', used);
+    this.#keep('trial-used', used);
     this.day.spent[unit] = Math.max(0, this.day.spent[unit] + more);
     this.#saveDay();
+    if (result.error && !result.hard && this.ctx.storage.kv.get('trial-tries')?.[job.key] < 2) return; // it gets its second try in a later minute
     this.#keep(`trial:${job.key}`, result);
   }
-  #trialDay() {
-    const today = this.day.roll().id,
-      used = this.ctx.storage.kv.get('trial-day');
-    return used?.id === today ? used : { id: today, neurons: 0, calls: 0 };
+  #trialUsed() {
+    return this.ctx.storage.kv.get('trial-used') || { neurons: 0, calls: 0 };
   }
   trialView(ask = '') {
     const kv = this.ctx.storage.kv,
       rows = Object.fromEntries([...kv.list({ prefix: 'trial:' })].map(([name, value]) => [name.slice(6), value]));
-    return trialReport(rows, { ...kv.get('trial-day'), cutOff: Object.entries(kv.get('trial-tries') || {}).filter(([key, n]) => n > 1).length }, new URLSearchParams(ask));
+    return trialReport(rows, { ...kv.get('trial-used'), cutOff: Object.entries(kv.get('trial-tries') || {}).filter(([key, n]) => n > 1 && !rows[key]).length }, new URLSearchParams(ask));
   }
 
   // Every night: old answers go, and the result of the night's test is kept so the page can show it.
