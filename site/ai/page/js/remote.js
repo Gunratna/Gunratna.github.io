@@ -17,9 +17,15 @@ export function withService(engine, { url, turnstile = null, wait = 30000 } = {}
       signal,
     });
   // Turnstile gives a token once, the service swaps it for a pass that lasts half an hour.
+  // The check can stay silent, for example behind an ad blocker, so it gets no longer than the service itself.
+  const inTime = (work, signal) =>
+    new Promise((yes, no) => {
+      signal.addEventListener('abort', () => no(new Error('the check took too long')), { once: true });
+      work.then(yes, no);
+    });
   const getPass = async signal => {
     if (!turnstile) return null;
-    const r = await call('/pass', { token: await turnstile() }, signal);
+    const r = await call('/pass', { token: await inTime(turnstile(), signal) }, signal);
     pass = r.ok ? (await r.json()).pass : null;
     return pass;
   };
