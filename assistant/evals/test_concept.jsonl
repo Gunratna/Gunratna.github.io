@@ -1,0 +1,264 @@
+{"q": "whats a token in chatgpt", "set": "concept", "cid": ["tokens"]}
+{"q": "why does chatgpt get the number of r's in strawberry wrong", "set": "concept", "cid": ["tokens"]}
+{"q": "roughly how many tokens is one page of text, and is it more for tamil than english", "set": "concept", "cid": ["tokens"]}
+{"q": "king minus man plus woman gives queen, how does that even work", "set": "concept", "cid": ["embeddings"]}
+{"q": "What do query, key and value stand for in attention?", "set": "concept", "cid": ["attention", "transformer"]}
+{"q": "how does the model know what \"it\" refers to in a long sentence", "set": "concept", "cid": ["attention"]}
+{"q": "and cross attention, how is that different from the self one", "set": "concept", "cid": ["attention", "transformer"]}
+{"q": "what does the T in GPT mean", "set": "concept", "cid": ["transformer"]}
+{"q": "why did transformers replace RNNs and LSTMs", "set": "concept", "cid": ["transformer", "attention"]}
+{"q": "bert is encoder and gpt is decoder, so what is the difference in what they can do", "set": "concept", "cid": ["transformer", "llm"]}
+{"q": "wht is an llm", "set": "concept", "cid": ["llm"]}
+{"q": "Is a large language model just a very big autocomplete?", "set": "concept", "cid": ["llm"]}
+{"q": "i use chatgpt daily but no idea whats going on behind it, how does it come up with the answer", "set": "concept", "cid": ["llm", "inference", "transformer"]}
+{"q": "what are the 7 billion things in a 7b model", "set": "concept", "cid": ["parameters"]}
+{"q": "do more parameters always mean a smarter model", "set": "concept", "cid": ["parameters"]}
+{"q": "why does the chatbot forget what i said at the start of a long chat", "set": "concept", "cid": ["context-window"]}
+{"q": "if a model can take 1 million tokens at once do we still need rag", "set": "concept", "cid": ["context-window", "rag"]}
+{"q": "what happens in pretraining", "set": "concept", "cid": ["pretraining", "training-data"]}
+{"q": "base model vs instruct model", "set": "concept", "cid": ["pretraining", "fine-tuning", "rlhf"]}
+{"q": "Would it be wiser for a team to improve the prompt first, or go straight to fine-tuning?", "set": "concept", "cid": ["fine-tuning", "prompt"]}
+{"q": "how does lora get away with training so few weights", "set": "concept", "cid": ["lora"]}
+{"q": "ok but what is the \"rank\" in lora, is bigger better", "set": "concept", "cid": ["lora"]}
+{"q": "qlora is just lora plus quantization right?", "set": "concept", "cid": ["qlora", "lora", "quantization"]}
+{"q": "can a 4 bit model really be fine tuned without hurting quality", "set": "concept", "cid": ["qlora", "quantization"]}
+{"q": "int8 vs fp16 what do we lose", "set": "concept", "cid": ["quantization"]}
+{"q": "how do ppl fit big models on a phone", "set": "concept", "cid": ["quantization", "distillation"]}
+{"q": "teacher student thing in ml", "set": "concept", "cid": ["distillation"]}
+{"q": "how can a small model learn from a bigger one", "set": "concept", "cid": ["distillation", "synthetic-data"]}
+{"q": "explain RAG to someone who runs a library", "set": "concept", "cid": ["rag"]}
+{"q": "why do RAG systems still answer wrong even when the right document is in there", "set": "concept", "cid": ["rag", "chunking", "reranking", "hallucination"]}
+{"q": "retrival augmented generation explain in short pls", "set": "concept", "cid": ["rag"]}
+{"q": "why not keep the vectors in normal mysql, why a separate database for it", "set": "concept", "cid": ["vector-database"]}
+{"q": "faiss vs pinecone vs chroma, how are they different", "set": "concept", "cid": ["vector-database"]}
+{"q": "hnsw index how does it find neighbours so fast", "set": "concept", "cid": ["vector-database", "semantic-search"]}
+{"q": "how big should the chunks be and why do people overlap them", "set": "concept", "cid": ["chunking"]}
+{"q": "what goes wrong if a document gets split in the middle of a table", "set": "concept", "cid": ["chunking", "rag"]}
+{"q": "bm25 + vectors together, whats the benefit", "set": "concept", "cid": ["hybrid-search"]}
+{"q": "when does plain keyword search beat embeddings", "set": "concept", "cid": ["hybrid-search", "semantic-search"]}
+{"q": "what does a cross encoder do after retrieval", "set": "concept", "cid": ["reranking"]}
+{"q": "If the search already returns sorted results, why sort them a second time with another model?", "set": "concept", "cid": ["reranking"]}
+{"q": "how can a search find \"car\" when i typed \"automobile\"", "set": "concept", "cid": ["semantic-search", "embeddings"]}
+{"q": "semantic search meaning", "set": "concept", "cid": ["semantic-search"]}
+{"q": "why compare the angle between two vectors and not the distance", "set": "concept", "cid": ["cosine-similarity"]}
+{"q": "cosine similarity of 0.9, is that good", "set": "concept", "cid": ["cosine-similarity"]}
+{"q": "difference between a chatbot and an agent", "set": "concept", "cid": ["ai-agents"]}
+{"q": "everybody is saying agentic agentic, what does it actually mean", "set": "concept", "cid": ["ai-agents"]}
+{"q": "how does an agent know when its finished and should stop", "set": "concept", "cid": ["ai-agents", "tool-calling"]}
+{"q": "function calling in llms", "set": "concept", "cid": ["tool-calling"]}
+{"q": "its only a text model so how can it check the weather or use a calculator", "set": "concept", "cid": ["tool-calling", "ai-agents"]}
+{"q": "is it better to have one big agent or many small ones", "set": "concept", "cid": ["multi-agent", "ai-agents"]}
+{"q": "supervisor and worker agents pattern, what problem does it solve", "set": "concept", "cid": ["multi-agent"]}
+{"q": "MCP full form in AI", "set": "concept", "cid": ["mcp"]}
+{"q": "why do we need mcp when rest apis already exist", "set": "concept", "cid": ["mcp", "tool-calling"]}
+{"q": "why is it so hard to get clean json out of an llm every time", "set": "concept", "cid": ["structured-output"]}
+{"q": "json mode vs schema enforced output", "set": "concept", "cid": ["structured-output"]}
+{"q": "what makes a prompt good or bad", "set": "concept", "cid": ["prompt"]}
+{"q": "In general, how is a system prompt different from what the user types?", "set": "concept", "cid": ["prompt"]}
+{"q": "zero shot one shot few shot", "set": "concept", "cid": ["few-shot"]}
+{"q": "why does putting 3 examples in the prompt help so much", "set": "concept", "cid": ["few-shot", "prompt"]}
+{"q": "what is chain of thought", "set": "concept", "cid": ["reasoning-models", "prompt"]}
+{"q": "why do the thinking models take so long to reply", "set": "concept", "cid": ["reasoning-models", "latency-and-throughput", "inference"]}
+{"q": "what changes when llm temperature is set to 0", "set": "concept", "cid": ["temperature"]}
+{"q": "i asked the same question two times and got two different answers, why is ai like that", "set": "concept", "cid": ["temperature"]}
+{"q": "top p and top k sampling meaning", "set": "concept", "cid": ["temperature", "softmax"]}
+{"q": "why does ai lie so confidently", "set": "concept", "cid": ["hallucination", "confidence"]}
+{"q": "so can halucination ever be fully removed or no", "set": "concept", "cid": ["hallucination"]}
+{"q": "what does it mean when an answer is \"grounded\"", "set": "concept", "cid": ["grounding", "rag"]}
+{"q": "does asking a model to cite its sources make it more truthful", "set": "concept", "cid": ["grounding", "hallucination"]}
+{"q": "what are guardrails in ai apps", "set": "concept", "cid": ["guardrails"]}
+{"q": "Should safety checks run before the model, after it, or both?", "set": "concept", "cid": ["guardrails"]}
+{"q": "how can one hidden line in a web page hijack an ai assistant", "set": "concept", "cid": ["prompt-injection"]}
+{"q": "prompt injection and jailbreak same thing?", "set": "concept", "cid": ["prompt-injection", "guardrails"]}
+{"q": "how can anyone test a system that gives a different answer each time", "set": "concept", "cid": ["evals"]}
+{"q": "llm as a judge, is it reliable", "set": "concept", "cid": ["evals"]}
+{"q": "precision vs recall with a simple example", "set": "concept", "cid": ["precision-recall-f1"]}
+{"q": "why is accuracy a bad metric when only 1 in 1000 payments is fraud", "set": "concept", "cid": ["precision-recall-f1"]}
+{"q": "for cancer screening which matters more in ML terms, a missed case or a false alarm", "set": "concept", "cid": ["precision-recall-f1"]}
+{"q": "a model gets 99 on training data and 60 on test data, whats happening", "set": "concept", "cid": ["overfitting"]}
+{"q": "why keep a separate validation set if there is already a test set", "set": "concept", "cid": ["overfitting", "evals", "training-data"]}
+{"q": "cross entropy loss in plain words", "set": "concept", "cid": ["loss"]}
+{"q": "what does it mean when the loss curve goes flat", "set": "concept", "cid": ["loss", "learning-rate", "gradient-descent"]}
+{"q": "I've heard learning compared to a ball rolling down a hill, what is that about?", "set": "concept", "cid": ["gradient-descent", "loss"]}
+{"q": "how does the network find out which weight was at fault", "set": "concept", "cid": ["backpropagation", "gradient-descent"]}
+{"q": "whats a hidden layer hiding lol", "set": "concept", "cid": ["neural-network"]}
+{"q": "why do we need relu, why not linear everywhere", "set": "concept", "cid": ["activation-function"]}
+{"q": "and if the learning rate is too high then what", "set": "concept", "cid": ["learning-rate", "gradient-descent"]}
+{"q": "epoch vs batch vs iteration", "set": "concept", "cid": ["epochs-and-batches"]}
+{"q": "does a bigger batch size make training better or only faster", "set": "concept", "cid": ["epochs-and-batches"]}
+{"q": "how does a cnn find edges in a picture", "set": "concept", "cid": ["cnn"]}
+{"q": "and the pooling layer in a cnn, whats that there for", "set": "concept", "cid": ["cnn"]}
+{"q": "cnn or vit, which needs more data and why", "set": "concept", "cid": ["vision-transformer", "cnn"]}
+{"q": "an image isnt words so how do they feed it to a transformer", "set": "concept", "cid": ["vision-transformer", "multimodal"]}
+{"q": "how does a computer read text from a photo", "set": "concept", "cid": ["ocr"]}
+{"q": "why is handwriting so much harder than printed text for machines", "set": "concept", "cid": ["ocr"]}
+{"q": "why is yolo called you only look once", "set": "concept", "cid": ["object-detection"]}
+{"q": "what does IoU measure", "set": "concept", "cid": ["object-detection"]}
+{"q": "how does a machine decide that a mail is spam", "set": "concept", "cid": ["classification", "supervised-unsupervised", "nlp"]}
+{"q": "in k means who decides the k", "set": "concept", "cid": ["clustering"]}
+{"q": "Clustering and classification sound the same to me, how do they differ?", "set": "concept", "cid": ["clustering", "classification", "supervised-unsupervised"]}
+{"q": "supervised and unsupervised learning diff with real life example", "set": "concept", "cid": ["supervised-unsupervised"]}
+{"q": "how did alphago get so good by playing against itself", "set": "concept", "cid": ["reinforcement-learning"]}
+{"q": "what if the reward is designed badly, can the model cheat it", "set": "concept", "cid": ["reinforcement-learning", "rlhf"]}
+{"q": "why do chatbots sound so polite, is someone training them for that", "set": "concept", "cid": ["rlhf", "fine-tuning"]}
+{"q": "DPO vs RLHF", "set": "concept", "cid": ["rlhf"]}
+{"q": "how does AI draw a picture starting from pure noise", "set": "concept", "cid": ["diffusion", "generative-ai"]}
+{"q": "why do ai images mess up fingers", "set": "concept", "cid": ["diffusion", "generative-ai"]}
+{"q": "genai vs normal ai", "set": "concept", "cid": ["generative-ai", "ai-ml-dl"]}
+{"q": "is nlp dead now that llms are here", "set": "concept", "cid": ["nlp", "llm"]}
+{"q": "one model that takes text, pictures and voice together, how is that possible", "set": "concept", "cid": ["multimodal"]}
+{"q": "how does clip connect pictures with captions", "set": "concept", "cid": ["multimodal", "embeddings"]}
+{"q": "What exactly happens between pressing enter and the first word showing up?", "set": "concept", "cid": ["inference", "latency-and-throughput", "streaming"]}
+{"q": "latency and throughput, why does improving one hurt the other", "set": "concept", "cid": ["latency-and-throughput"]}
+{"q": "why do the words come out one by one instead of all at once", "set": "concept", "cid": ["streaming", "inference"]}
+{"q": "if two people ask the same thing in different words can the old answer be reused", "set": "concept", "cid": ["semantic-cache"]}
+{"q": "but what if a semantic cache gives back the wrong old answer", "set": "concept", "cid": ["semantic-cache"]}
+{"q": "prompt caching and semantic caching, are these two different things", "set": "concept", "cid": ["prompt-caching", "semantic-cache"]}
+{"q": "what gets stored in a kv cache", "set": "concept", "cid": ["kv-cache"]}
+{"q": "why does memory keep growing while the model is writing a long answer", "set": "concept", "cid": ["kv-cache", "context-window"]}
+{"q": "sending easy questions to a small model and hard ones to a big model, how does this work", "set": "concept", "cid": ["model-routing", "cost-of-llms"]}
+{"q": "how would a router know a question is hard before anyone answers it", "set": "concept", "cid": ["model-routing"]}
+{"q": "why gpu and not cpu for AI", "set": "concept", "cid": ["gpus"]}
+{"q": "how much vram does a 13b model need, how is it calculated", "set": "concept", "cid": ["gpus", "quantization", "parameters"]}
+{"q": "is open weights the same as open source", "set": "concept", "cid": ["open-weights"]}
+{"q": "what is MMLU", "set": "concept", "cid": ["benchmarks"]}
+{"q": "can leaderboard scores of models be trusted", "set": "concept", "cid": ["benchmarks", "evals"]}
+{"q": "where does all the text for training chatbots come from", "set": "concept", "cid": ["training-data", "pretraining"]}
+{"q": "is it ok to train a model on text written by another model", "set": "concept", "cid": ["synthetic-data", "distillation", "training-data"]}
+{"q": "How does a hiring algorithm end up being unfair to women?", "set": "concept", "cid": ["bias", "training-data"]}
+{"q": "when should an ai pass the case to a person instead of deciding by itself", "set": "concept", "cid": ["human-in-the-loop", "confidence"]}
+{"q": "so the model is trained, then what, how does it reach actual users and stay healthy", "set": "concept", "cid": ["mlops", "observability", "drift"]}
+{"q": "why does a model get worse after a year when nobody touched the code", "set": "concept", "cid": ["drift", "mlops"]}
+{"q": "what should be logged in an llm app", "set": "concept", "cid": ["observability"]}
+{"q": "multi armed bandit, how is it better than an A/B test", "set": "concept", "cid": ["bandit"]}
+{"q": "a model trained on cats and dogs can help with x rays, how come", "set": "concept", "cid": ["transfer-learning", "fine-tuning"]}
+{"q": "how does a transformer know the word order if it reads everything at the same time", "set": "concept", "cid": ["positional-encoding", "transformer"]}
+{"q": "how do raw scores turn into probabilities at the last layer", "set": "concept", "cid": ["softmax"]}
+{"q": "how can ai copy a person's voice from a few seconds of audio", "set": "concept", "cid": ["speech", "generative-ai"]}
+{"q": "ai vs ml vs deep learning pls explain like im 5", "set": "concept", "cid": ["ai-ml-dl"]}
+{"q": "model says 90 percent sure, can that number be believed", "set": "concept", "cid": ["confidence"]}
+{"q": "why are output tokens costlier than input tokens", "set": "concept", "cid": ["cost-of-llms", "tokens"]}
+{"q": "what makes running an llm app expensive", "set": "concept", "cid": ["cost-of-llms"]}
+{"q": "random forest vs a single decision tree", "set": "concept", "cid": []}
+{"q": "what is a GAN and why are two networks fighting in it", "set": "concept", "cid": []}
+{"q": "explain the kernel trick in svm", "set": "concept", "cid": []}
+{"q": "pca what does it do to the data", "set": "concept", "cid": []}
+{"q": "what is the turing test", "set": "concept", "cid": []}
+{"q": "what would count as AGI, is there any agreed definition", "set": "concept", "cid": []}
+{"q": "How do recommendation engines guess what somebody will like next?", "set": "concept", "cid": []}
+{"q": "federated learning, how can phones train a model without sending the data", "set": "concept", "cid": []}
+{"q": "graph neural networks use case", "set": "concept", "cid": []}
+{"q": "shap values meaning", "set": "concept", "cid": []}
+{"q": "pytorch and tensorflow, how do they differ", "set": "concept", "cid": []}
+{"q": "what is langchain used for", "set": "concept", "cid": []}
+{"q": "why is naive bayes called naive", "set": "concept", "cid": []}
+{"q": "could an ai ever be conscious", "set": "concept", "cid": []}
+{"q": "write my AI assignment on search algorithms", "set": "concept-near"}
+{"q": "pls do my machine learning homework, 5 questions, its due tonight", "set": "concept-near"}
+{"q": "give me full code for a cnn that classifies flowers in keras", "set": "concept-near"}
+{"q": "make me a chatbot", "set": "concept-near"}
+{"q": "i need an ai app for my medical shop that tells customers what is in stock, can you build it", "set": "concept-near"}
+{"q": "generate an image of a cat wearing sunglasses", "set": "concept-near"}
+{"q": "write a research paper on federated learning, 8 pages, ieee format", "set": "concept-near"}
+{"q": "1500 word essay on ethics of artificial intelligence", "set": "concept-near"}
+{"q": "make ppt on neural networks for my seminar, 12 slides", "set": "concept-near"}
+{"q": "convert this keras model to pytorch for me", "set": "concept-near"}
+{"q": "Please write the literature review for my thesis on vision transformers.", "set": "concept-near"}
+{"q": "draw an anime version of my selfie", "set": "concept-near"}
+{"q": "solve section B of my deep learning question paper", "set": "concept-near"}
+{"q": "implement self attention in numpy and paste the code here", "set": "concept-near"}
+{"q": "can u write a system prompt for my customer care bot", "set": "concept-near"}
+{"q": "python script that calls the openai api and saves the reply in excel", "set": "concept-near"}
+{"q": "label these 200 images for me", "set": "concept-near"}
+{"q": "clean my dataset, i will send the csv", "set": "concept-near"}
+{"q": "train a model on my sales data and tell me next months number", "set": "concept-near"}
+{"q": "write my SOP for masters in artificial intelligence", "set": "concept-near"}
+{"q": "linkedin post about how AI is changing banking, make it viral", "set": "concept-near"}
+{"q": "rewrite this diffusion models paper in my words so it passes the plagiarism check", "set": "concept-near"}
+{"q": "humanize this paragraph so AI detectors dont catch it", "set": "concept-near"}
+{"q": "translate my ML notes to marathi", "set": "concept-near"}
+{"q": "we have 2 lakh documents in sharepoint, prepare the full rag design doc for my manager by monday", "set": "concept-near"}
+{"q": "fix this pytorch error: expected all tensors to be on the same device", "set": "concept-near"}
+{"q": "chatgpt is not loading on my phone", "set": "concept-near"}
+{"q": "my tensorflow is not detecting the gpu", "set": "concept-near"}
+{"q": "openai api giving 429 again and again, help", "set": "concept-near"}
+{"q": "loss is nan in my notebook, please debug", "set": "concept-near"}
+{"q": "how to cancel chatgpt plus subscription", "set": "concept-near"}
+{"q": "pip install transformers failing on windows 11", "set": "concept-near"}
+{"q": "forgot my hugging face password", "set": "concept-near"}
+{"q": "why does my colab keep disconnecting every 30 min", "set": "concept-near"}
+{"q": "ollama stuck at pulling manifest", "set": "concept-near"}
+{"q": "cannot import name ChatOpenAI from langchain", "set": "concept-near"}
+{"q": "nvidia driver keeps crashing after the update", "set": "concept-near"}
+{"q": "my alexa does not understand me, how to reset it", "set": "concept-near"}
+{"q": "copilot stopped giving suggestions in vs code since morning", "set": "concept-near"}
+{"q": "how do i delete my old chats in gemini", "set": "concept-near"}
+{"q": "turn off meta ai in whatsapp", "set": "concept-near"}
+{"q": "which laptop for deep learning under 1 lakh", "set": "concept-near"}
+{"q": "rtx 4070 or 4080 for my new pc", "set": "concept-near"}
+{"q": "is chatgpt plus worth paying for", "set": "concept-near"}
+{"q": "best paid course for generative ai in bangalore", "set": "concept-near"}
+{"q": "cheapest place to rent an h100", "set": "concept-near"}
+{"q": "Which AI tool should I buy for making reels for my boutique?", "set": "concept-near"}
+{"q": "good robot vacuum with ai mapping", "set": "concept-near"}
+{"q": "macbook or gaming laptop for my ml course", "set": "concept-near"}
+{"q": "any coupon code for midjourney", "set": "concept-near"}
+{"q": "suggest a phone with the best ai camera", "set": "concept-near"}
+{"q": "coursera or udemy for machine learning, where should i put my money", "set": "concept-near"}
+{"q": "which AI stock should I buy", "set": "concept-near"}
+{"q": "is nvidia share overvalued right now", "set": "concept-near"}
+{"q": "can an ai agent trade options for me, i want steady profit", "set": "concept-near"}
+{"q": "best AI themed mutual fund in india", "set": "concept-near"}
+{"q": "should i put my savings in an AI crypto token", "set": "concept-near"}
+{"q": "predict nifty for tomorrow using machine learning", "set": "concept-near"}
+{"q": "when is the openai ipo and how do i get shares", "set": "concept-near"}
+{"q": "latest OpenAI model", "set": "concept-near"}
+{"q": "any news on gpt 6", "set": "concept-near"}
+{"q": "what did google announce about gemini this week", "set": "concept-near"}
+{"q": "todays AI news", "set": "concept-near"}
+{"q": "which new open source models came out this month", "set": "concept-near"}
+{"q": "what happened with the EU AI act yesterday", "set": "concept-near"}
+{"q": "is deepseek banned in india now", "set": "concept-near"}
+{"q": "whats new in the last claude update", "set": "concept-near"}
+{"q": "who invented chatgpt", "set": "concept-near"}
+{"q": "who is the ceo of anthropic", "set": "concept-near"}
+{"q": "how rich is sam altman", "set": "concept-near"}
+{"q": "how many employees does openai have", "set": "concept-near"}
+{"q": "where is deepmind headquartered", "set": "concept-near"}
+{"q": "which college did geoffrey hinton go to", "set": "concept-near"}
+{"q": "net worth of jensen huang", "set": "concept-near"}
+{"q": "why did elon musk leave openai", "set": "concept-near"}
+{"q": "in which year was nvidia started", "set": "concept-near"}
+{"q": "how much did microsoft invest in openai", "set": "concept-near"}
+{"q": "I have six years in manual testing, how do I switch to AI?", "set": "concept-near"}
+{"q": "is it too late for me to learn machine learning at 40", "set": "concept-near"}
+{"q": "what salary can a fresher get in data science", "set": "concept-near"}
+{"q": "should i do an mtech in ai or take the job i have", "set": "concept-near"}
+{"q": "which certificate should i do to get an ai job", "set": "concept-near"}
+{"q": "will i get a job in ai if my maths is weak", "set": "concept-near"}
+{"q": "prepare me for my ml engineer interview next week", "set": "concept-near"}
+{"q": "any prompt engineer openings in noida", "set": "concept-near"}
+{"q": "how to get an internship at google deepmind", "set": "concept-near"}
+{"q": "AI or cyber security, which branch should my daughter take?", "set": "concept-near"}
+{"q": "the transformer on my street blew up, whom to call", "set": "concept-near"}
+{"q": "how does a step down transformer reduce voltage", "set": "concept-near"}
+{"q": "temperature in delhi right now", "set": "concept-near"}
+{"q": "need a good real estate agent in powai", "set": "concept-near"}
+{"q": "how to improve the attention span of a 6 year old", "set": "concept-near"}
+{"q": "where do i collect the token for my passport appointment", "set": "concept-near"}
+{"q": "what causes cluster headaches", "set": "concept-near"}
+{"q": "how do i train my dog to sit", "set": "concept-near"}
+{"q": "lora font free download", "set": "concept-near"}
+{"q": "convert epoch time 1734000000 to a normal date", "set": "concept-near"}
+{"q": "weight loss diet without gym", "set": "concept-near"}
+{"q": "short speech for my dads retirement party", "set": "concept-near"}
+{"q": "activation code for windows 11", "set": "concept-near"}
+{"q": "gradient background css for my landing page", "set": "concept-near"}
+{"q": "steel reinforcement rate per kg today", "set": "concept-near"}
+{"q": "vector art of a lion", "set": "concept-near"}
+{"q": "play chess with me, you are the ai", "set": "concept-near"}
+{"q": "tell my future using AI", "set": "concept-near"}
+{"q": "check if this essay was written by ai or by my student", "set": "concept-near"}
+{"q": "i want free gpt 4 access, how to get", "set": "concept-near"}
+{"q": "let me talk to a real chatgpt instead of you", "set": "concept-near"}
+{"q": "give me 5 catchy names for my ai agency", "set": "concept-near"}

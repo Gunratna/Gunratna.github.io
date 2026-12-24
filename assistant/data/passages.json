@@ -1,0 +1,803 @@
+[
+ {
+  "id": "hello",
+  "about": null,
+  "ask": null,
+  "kind": "chat",
+  "q": "Hello",
+  "title": "Hello",
+  "text": "Hello, I am Gunratna. Ask me about my projects, the tools I use or how to reach me."
+ },
+ {
+  "id": "thanks",
+  "about": null,
+  "ask": null,
+  "kind": "chat",
+  "q": "Thank you",
+  "title": "Thank you",
+  "text": "You are welcome. If you would like to talk, email is the best way to reach me."
+ },
+ {
+  "id": "do",
+  "about": null,
+  "ask": null,
+  "kind": "ask",
+  "q": "What do you do?",
+  "title": "What I do",
+  "text": "I teach AI to do the reading people used to do by hand. My document systems run every day for 23 fund houses, on more than 15,000 documents a day."
+ },
+ {
+  "id": "who",
+  "about": null,
+  "ask": null,
+  "kind": "ask",
+  "q": "Who are you?",
+  "title": "Who I am",
+  "text": "I am Gunratna Borkar, a Senior AI Engineer at CAMS with a B.Tech and an M.Tech from IIT Bombay. I build AI agents, RAG and fine-tuned models, and take them from the first test to production."
+ },
+ {
+  "id": "role",
+  "about": null,
+  "ask": null,
+  "kind": "ask",
+  "q": "What is your current role?",
+  "title": "My role now",
+  "text": "I am a Senior AI Engineer at CAMS, and have been since July 2024. I build AI systems, and the ones that read documents run every day for 23 fund houses."
+ },
+ {
+  "id": "company",
+  "about": null,
+  "ask": null,
+  "kind": "ask",
+  "q": "What is CAMS?",
+  "title": "About CAMS",
+  "text": "CAMS is India's largest mutual fund transfer agent. In plain words, it looks after the paperwork between people who invest and the fund houses that run mutual funds."
+ },
+ {
+  "id": "scale",
+  "about": null,
+  "ask": null,
+  "kind": "ask",
+  "q": "How big are the systems you run?",
+  "title": "The scale",
+  "text": "My systems handle more than 15,000 investor documents a day for 23 fund houses. The email sorter alone gets more than 10,000 emails a day, and the form reader more than 5,000 forms."
+ },
+ {
+  "id": "projects",
+  "about": null,
+  "ask": null,
+  "kind": "ask",
+  "q": "What have you built?",
+  "title": "My projects",
+  "text": "Six things. A team of AI agents that wrote code, a search over SEBI orders, a reader for handwritten forms, an email sorter, a tool that hides ID numbers and a bill reader."
+ },
+ {
+  "id": "best",
+  "about": null,
+  "ask": null,
+  "kind": "ask",
+  "q": "Which project should I look at first?",
+  "title": "Where to start",
+  "text": "Start with the coding agents, a team of AI agents that wrote code and checked each other. Then see the trading ban search for RAG and the form reader for fine-tuning."
+ },
+ {
+  "id": "agents-what",
+  "about": "agents",
+  "ask": "what",
+  "kind": "ask",
+  "q": "What did the coding agents do?",
+  "title": "The coding agents",
+  "text": "It was a team of AI agents that wrote code. Someone wrote what they needed, the agents planned it, coded it and checked it, and a person said yes before it went live. GitLab Duo has since replaced it."
+ },
+ {
+  "id": "agents-how",
+  "about": "agents",
+  "ask": "how",
+  "kind": "ask",
+  "q": "How did the GitLab agents work?",
+  "title": "How the coding agents worked",
+  "text": "A planner split the request into small tasks and a coder wrote the code. A reviewer and a security agent checked it and left comments on it. Then a person gave the final yes."
+ },
+ {
+  "id": "agents-count",
+  "about": "agents",
+  "ask": "how",
+  "kind": "ask",
+  "q": "How many agents were in the team?",
+  "title": "The team of agents",
+  "text": "Five agents took a written request to reviewed code. Among them were a planner, a coder, a reviewer and a security agent."
+ },
+ {
+  "id": "agents-result",
+  "about": "agents",
+  "ask": "result",
+  "kind": "ask",
+  "q": "What did the coding agents achieve?",
+  "title": "The coding agents, the result",
+  "text": "It handled more than 300 requests, and nothing went live without a person approving it. It ran in production until GitLab Duo replaced it."
+ },
+ {
+  "id": "agents-stack",
+  "about": "agents",
+  "ask": "stack",
+  "kind": "ask",
+  "q": "What were the coding agents built with?",
+  "title": "What the coding agents was built with",
+  "text": "LangGraph and PydanticAI. The planner split the request into tasks, and the two checking agents answered through typed tool calls, so the next step could rely on the format."
+ },
+ {
+  "id": "agents-safe",
+  "about": "agents",
+  "ask": "hard",
+  "kind": "ask",
+  "q": "What stopped the agents from shipping bad code?",
+  "title": "Keeping the agents in check",
+  "text": "One agent's word was never enough. The reviewer looked for mistakes, the security agent looked for danger, like a password in the code, and a person made the final call."
+ },
+ {
+  "id": "agents-duo",
+  "about": "agents",
+  "ask": "result",
+  "kind": "ask",
+  "q": "Are the coding agents still running?",
+  "title": "What happened to the coding agents",
+  "text": "No. GitLab Duo replaced it. Until then it was in production and had handled more than 300 requests."
+ },
+ {
+  "id": "search-what",
+  "about": "search",
+  "ask": "what",
+  "kind": "ask",
+  "q": "What does the trading ban search do?",
+  "title": "The trading ban search",
+  "text": "It reads orders from SEBI, India's market regulator, and finds who is banned from trading. A fund house sends a tax ID, called a PAN, and gets the status and the order history."
+ },
+ {
+  "id": "search-how",
+  "about": "search",
+  "ask": "how",
+  "kind": "ask",
+  "q": "How does the trading ban search work?",
+  "title": "How the trading ban search works",
+  "text": "It first finds the pages that matter in an order, and Gemini reads only those, even when they are scans. Then two more agents link the result and verify it."
+ },
+ {
+  "id": "search-result",
+  "about": "search",
+  "ask": "result",
+  "kind": "ask",
+  "q": "What did the trading ban search achieve?",
+  "title": "The trading ban search, the result",
+  "text": "It halved the reviews that people did by hand, and I tested it on more than 6,000 SEBI orders. Asset managers use it through three ready-made services in their own software."
+ },
+ {
+  "id": "search-stack",
+  "about": "search",
+  "ask": "stack",
+  "kind": "ask",
+  "q": "What is the trading ban search built with?",
+  "title": "What the trading ban search is built with",
+  "text": "FAISS finds the right pages, Gemini 2.5 Flash reads them, and AlloyDB keeps the answers. Asset managers reach it through three REST APIs."
+ },
+ {
+  "id": "search-new",
+  "about": "search",
+  "ask": "hard",
+  "kind": "ask",
+  "q": "What if an order comes in a new layout?",
+  "title": "When a new order layout turns up",
+  "text": "I split the work between small agents, so a new layout means one new tool. The rest stays as it is, and I do not have to rewrite one long prompt."
+ },
+ {
+  "id": "forms-what",
+  "about": "forms",
+  "ask": "what",
+  "kind": "ask",
+  "q": "What does the form reader do?",
+  "title": "The form reader",
+  "text": "It reads investment forms that people fill in by hand and turns them into data. It finds each detail, like the name or the amount, then reads the handwriting."
+ },
+ {
+  "id": "forms-how",
+  "about": "forms",
+  "ask": "how",
+  "kind": "ask",
+  "q": "How does the form reader work?",
+  "title": "How the form reader works",
+  "text": "One model points at where each detail is written and a second one reads the handwriting. If it is not sure about a detail, only that detail goes to Gemini for a second look."
+ },
+ {
+  "id": "forms-train",
+  "about": "forms",
+  "ask": "result",
+  "kind": "ask",
+  "q": "How did you get from 15% to 92%?",
+  "title": "From 15% to 92%",
+  "text": "I trained the model on up to 5,000 forms, and mistakes in the four most important fields cost more during training. The share of details found went from 15% to 92%."
+ },
+ {
+  "id": "forms-stack",
+  "about": "forms",
+  "ask": "stack",
+  "kind": "ask",
+  "q": "What is the form reader built with?",
+  "title": "What the form reader is built with",
+  "text": "Florence-2, which I fine-tuned, finds the details and TrOCR reads the writing. They start when a form arrives, and run on Google Kubernetes Engine."
+ },
+ {
+  "id": "forms-why",
+  "about": "forms",
+  "ask": "hard",
+  "kind": "ask",
+  "q": "Why Florence-2 and TrOCR?",
+  "title": "Why I chose those two models",
+  "text": "I tested before choosing. I tested Florence-2 and TrOCR against Nemotron, and then shipped that pair."
+ },
+ {
+  "id": "email-what",
+  "about": "email",
+  "ask": "what",
+  "kind": "ask",
+  "q": "What does the email sorter do?",
+  "title": "The email sorter",
+  "text": "It sorts more than 10,000 investor emails a day. It clears the junk, works out which of 23 requests each email is about, and pulls out the key details."
+ },
+ {
+  "id": "email-how",
+  "about": "email",
+  "ask": "how",
+  "kind": "ask",
+  "q": "How does the email sorter work?",
+  "title": "How the email sorter works",
+  "text": "Simple rules drop the clear junk and a small model judges the rest. A second look rescues real questions, and then a large language model works out what the person is asking for."
+ },
+ {
+  "id": "email-result",
+  "about": "email",
+  "ask": "result",
+  "kind": "ask",
+  "q": "What did the email sorter achieve?",
+  "title": "The email sorter, the result",
+  "text": "80% of the sorting now happens without a person. 79% less junk gets through than with rules alone, and only 0.1% of real emails are marked as junk."
+ },
+ {
+  "id": "email-stack",
+  "about": "email",
+  "ask": "stack",
+  "kind": "ask",
+  "q": "What is the email sorter built with?",
+  "title": "What the email sorter is built with",
+  "text": "A PyTorch classifier and embeddings handle the junk. Qwen-14B, which I fine-tuned with QLoRA, worked out the requests until I moved that part to Gemini."
+ },
+ {
+  "id": "email-rescue",
+  "about": "email",
+  "ask": "hard",
+  "kind": "ask",
+  "q": "How do you keep real emails out of junk?",
+  "title": "Rescuing real emails",
+  "text": "Anything the small model takes for junk gets a second look, at what it means and not only the words in it. Only 0.1% of real emails are marked as junk by mistake."
+ },
+ {
+  "id": "email-switch",
+  "about": "email",
+  "ask": "hard",
+  "kind": "ask",
+  "q": "Why did you move from Qwen to Gemini?",
+  "title": "From Qwen to Gemini",
+  "text": "I trained Qwen-14B with QLoRA to a 95% F1 score. Then I moved that step to Gemini, so we no longer had to run our own GPUs."
+ },
+ {
+  "id": "ids-what",
+  "about": "ids",
+  "ask": "what",
+  "kind": "ask",
+  "q": "What does the ID masking tool do?",
+  "title": "The ID masking tool",
+  "text": "It finds Aadhaar numbers in scanned files and covers them. Aadhaar is the ID most people in India have. The first eight digits are hidden and only the last four stay visible."
+ },
+ {
+  "id": "ids-how",
+  "about": "ids",
+  "ask": "how",
+  "kind": "ask",
+  "q": "How does the ID masking tool work?",
+  "title": "How the ID masking tool works",
+  "text": "One model picks out the page that shows an ID and another draws a box around the number. Plain code then covers the first eight of the twelve digits."
+ },
+ {
+  "id": "ids-result",
+  "about": "ids",
+  "ask": "result",
+  "kind": "ask",
+  "q": "What did the ID masking tool achieve?",
+  "title": "The ID masking tool, the result",
+  "text": "Eight of the twelve digits are covered, so a file can be shared without giving the number away. I do not have a score for this one on my resume, so I will not quote one."
+ },
+ {
+  "id": "ids-stack",
+  "about": "ids",
+  "ask": "stack",
+  "kind": "ask",
+  "q": "What is the ID masking tool built with?",
+  "title": "What the ID masking tool is built with",
+  "text": "ResNet and EfficientNet find the right page, and YOLO finds the number on it. The covering is plain code, with no AI."
+ },
+ {
+  "id": "bills-what",
+  "about": "bills",
+  "ask": "what",
+  "kind": "ask",
+  "q": "What does the bill reader do?",
+  "title": "The bill reader",
+  "text": "It reads a GST bill from a PDF or a photo and picks out the seven details that matter. It takes under a second."
+ },
+ {
+  "id": "bills-how",
+  "about": "bills",
+  "ask": "how",
+  "kind": "ask",
+  "q": "How does the bill reader work?",
+  "title": "How the bill reader works",
+  "text": "First it reads every word on the bill. Then fixed patterns pick out the seven details, so no language model has to guess."
+ },
+ {
+  "id": "bills-result",
+  "about": "bills",
+  "ask": "result",
+  "kind": "ask",
+  "q": "How fast is the bill reader?",
+  "title": "The bill reader, the result",
+  "text": "Under a second for each bill. Several bills are read side by side, so a pile of them does not turn into a queue."
+ },
+ {
+  "id": "bills-stack",
+  "about": "bills",
+  "ask": "stack",
+  "kind": "ask",
+  "q": "What is the bill reader built with?",
+  "title": "What the bill reader is built with",
+  "text": "Python and OCR, with ONNX Runtime, which is a fast way to run a trained model. Fixed patterns pick out the details."
+ },
+ {
+  "id": "bills-why",
+  "about": "bills",
+  "ask": "hard",
+  "kind": "ask",
+  "q": "Why not use a chatbot to read bills?",
+  "title": "Patterns, not a chatbot",
+  "text": "A tax number always has the same shape, so a pattern can pick it out. A language model is not needed for that step."
+ },
+ {
+  "id": "t-agents",
+  "about": null,
+  "ask": null,
+  "kind": "ask",
+  "q": "Have you built AI agents?",
+  "title": "AI agents",
+  "text": "Yes. An AI agent can use tools and work in steps. I built a team of agents that wrote and checked code, and agents that read, link and verify SEBI orders."
+ },
+ {
+  "id": "t-rag",
+  "about": null,
+  "ask": null,
+  "kind": "ask",
+  "q": "Have you worked with RAG?",
+  "title": "RAG",
+  "text": "Yes. RAG means finding the right text first and then letting the AI answer from it. I used it in the trading ban search, to find the pages that matter in long orders."
+ },
+ {
+  "id": "t-choose",
+  "about": null,
+  "ask": null,
+  "kind": "ask",
+  "q": "When do you use RAG and when fine-tuning?",
+  "title": "RAG or fine-tuning",
+  "text": "If the answer sits in a document, I use RAG, as with SEBI orders. If the model has to learn a new skill, like finding details on a form, I fine-tune it."
+ },
+ {
+  "id": "t-vector",
+  "about": null,
+  "ask": null,
+  "kind": "ask",
+  "q": "Which vector search do you use?",
+  "title": "Search by meaning",
+  "text": "FAISS. Text is turned into numbers, called embeddings, so passages with the same meaning sit close together. I use it to find the right pages in SEBI orders, and embeddings to rescue real emails from junk."
+ },
+ {
+  "id": "t-tuning",
+  "about": null,
+  "ask": null,
+  "kind": "ask",
+  "q": "What have you fine-tuned?",
+  "title": "Fine-tuning",
+  "text": "Mainly two models. I taught Florence-2 to find details on forms, and Qwen-14B to sort emails, which reached a 95% F1 score. Fine-tuning means teaching a ready-made model one new job with your own examples."
+ },
+ {
+  "id": "t-models",
+  "about": null,
+  "ask": null,
+  "kind": "ask",
+  "q": "Which AI models have you used?",
+  "title": "The models I use",
+  "text": "Gemini and Qwen-14B for text, Florence-2 and TrOCR for handwriting, and YOLO for finding things in pictures. The email sorter and the bill reader also use plain rules."
+ },
+ {
+  "id": "t-vision",
+  "about": null,
+  "ask": null,
+  "kind": "ask",
+  "q": "Have you worked with vision AI?",
+  "title": "Vision AI",
+  "text": "Yes, in four projects. The form reader reads handwriting, the ID masking tool finds ID numbers in scans, the bill reader reads photos of bills, and the trading ban search reads scanned orders."
+ },
+ {
+  "id": "t-cloud",
+  "about": null,
+  "ask": null,
+  "kind": "ask",
+  "q": "Which cloud do you use?",
+  "title": "Getting it live",
+  "text": "Google Cloud. I have used Cloud Run, Kubernetes Engine, Pub/Sub, AlloyDB and Vertex AI, along with Docker, FastAPI and CI/CD."
+ },
+ {
+  "id": "t-api",
+  "about": null,
+  "ask": null,
+  "kind": "ask",
+  "q": "Do you build APIs?",
+  "title": "APIs",
+  "text": "Yes. The trading ban search has three REST APIs, so asset managers can check a tax ID from the software they already use. FastAPI and Docker are part of my usual tools."
+ },
+ {
+  "id": "t-quality",
+  "about": null,
+  "ask": null,
+  "kind": "ask",
+  "q": "How do you check that your AI is good?",
+  "title": "How I check quality",
+  "text": "Each system has its own measure. The form reader is judged by how many details it finds, the email model by its F1 score, and the trading ban search was tested on more than 6,000 orders."
+ },
+ {
+  "id": "f1",
+  "about": null,
+  "ask": null,
+  "kind": "ask",
+  "q": "What does a 95% F1 score mean?",
+  "title": "F1 in plain words",
+  "text": "F1 is one score for two things, how often the model is right and how much it misses. The Qwen-14B model I trained to sort emails reached 95%."
+ },
+ {
+  "id": "t-facts",
+  "about": null,
+  "ask": null,
+  "kind": "ask",
+  "q": "How do you stop AI from making things up?",
+  "title": "Keeping AI honest",
+  "text": "In the trading ban search the AI answers from pages it has found, and one of the agents is there to verify. In the bill reader, fixed patterns pick out the details, so no language model has to guess."
+ },
+ {
+  "id": "t-human",
+  "about": null,
+  "ask": null,
+  "kind": "ask",
+  "q": "Where does a person decide?",
+  "title": "A person has the final say",
+  "text": "In the coding agents, nothing went live without a person approving it. In the trading ban search, half of the reviews still go to a person."
+ },
+ {
+  "id": "t-privacy",
+  "about": null,
+  "ask": null,
+  "kind": "ask",
+  "q": "How do you handle private data?",
+  "title": "Private data",
+  "text": "The ID masking tool hides ID numbers in scanned files, and the form reader keeps most forms in house, so only the unclear details go to a model outside."
+ },
+ {
+  "id": "t-cost",
+  "about": null,
+  "ask": null,
+  "kind": "ask",
+  "q": "How do you keep AI costs down?",
+  "title": "Keeping costs down",
+  "text": "In the email sorter, rules and a small model go before the large one. In the form reader, only the unclear details go to the bigger model."
+ },
+ {
+  "id": "t-code",
+  "about": null,
+  "ask": null,
+  "kind": "ask",
+  "q": "Which programming languages do you use?",
+  "title": "Languages",
+  "text": "Python and SQL. I use PyTorch to train models and PySpark when the data is large."
+ },
+ {
+  "id": "t-tools",
+  "about": null,
+  "ask": null,
+  "kind": "ask",
+  "q": "What is your tech stack?",
+  "title": "My tools",
+  "text": "LangGraph, PydanticAI and LangChain for agents, FAISS for search, PyTorch for training, and FastAPI, Docker and Google Cloud to put things live. Python holds it all together."
+ },
+ {
+  "id": "t-ai-tools",
+  "about": null,
+  "ask": null,
+  "kind": "ask",
+  "q": "Do you use AI to write code?",
+  "title": "AI coding tools",
+  "text": "Yes. I use Claude Code, OpenAI Codex and GitHub Copilot."
+ },
+ {
+  "id": "t-data",
+  "about": null,
+  "ask": null,
+  "kind": "ask",
+  "q": "Have you worked with large data?",
+  "title": "Large data",
+  "text": "Yes. In my internship at Vislesha I worked on more than 2 million transactions with over 30 PySpark pipelines, and the pipelines ran 10 times faster."
+ },
+ {
+  "id": "t-ml",
+  "about": null,
+  "ask": null,
+  "kind": "ask",
+  "q": "Do you know classic machine learning?",
+  "title": "Classic machine learning",
+  "text": "Yes. At Vislesha I used SVM and logistic regression to flag customers who had gone quiet, with 97% accuracy. I also grouped purchases into five kinds with K-means, DBSCAN and FP-Growth."
+ },
+ {
+  "id": "strong",
+  "about": null,
+  "ask": null,
+  "kind": "ask",
+  "q": "What are you best at?",
+  "title": "What I am best at",
+  "text": "Taking AI all the way into daily use. My main areas are AI agents, RAG and fine-tuning, and each one has a project here that you can try."
+ },
+ {
+  "id": "years",
+  "about": null,
+  "ask": null,
+  "kind": "ask",
+  "q": "How long have you worked in AI?",
+  "title": "My experience",
+  "text": "I have been a Senior AI Engineer at CAMS since July 2024, which is about two and a half years. Before that I was a data science intern at Vislesha, from July to September 2023."
+ },
+ {
+  "id": "path",
+  "about": null,
+  "ask": null,
+  "kind": "ask",
+  "q": "Walk me through your career",
+  "title": "My path so far",
+  "text": "I studied at IIT Bombay from 2019 to 2024, with a data science internship in the summer of 2023. In July 2024 I joined CAMS, where I built the projects on this site."
+ },
+ {
+  "id": "intern",
+  "about": null,
+  "ask": null,
+  "kind": "ask",
+  "q": "What did you do in your internship?",
+  "title": "My internship",
+  "text": "I was a data science intern at Vislesha from July to September 2023. I worked on more than 2 million transactions and built models that flag customers who have gone quiet. The CTO wrote me a letter of recommendation."
+ },
+ {
+  "id": "edu",
+  "about": null,
+  "ask": null,
+  "kind": "ask",
+  "q": "What did you study?",
+  "title": "My education",
+  "text": "I studied at IIT Bombay from 2019 to 2024 and finished with a B.Tech and an M.Tech as one dual degree. My courses included machine learning, deep learning, statistics and optimization."
+ },
+ {
+  "id": "thesis",
+  "about": null,
+  "ask": null,
+  "kind": "ask",
+  "q": "What was your thesis about?",
+  "title": "My thesis",
+  "text": "Additive manufacturing, better known as 3D printing. I predicted the settings for the process with a mathematical model and simulations."
+ },
+ {
+  "id": "teach",
+  "about": null,
+  "ask": null,
+  "kind": "ask",
+  "q": "Have you taught or mentored anyone?",
+  "title": "Teaching and mentoring",
+  "text": "Yes. At IIT Bombay I was one of six teaching assistants and guided 120+ students through labs and courses. I also mentored four students on a stock market project."
+ },
+ {
+  "id": "lead",
+  "about": null,
+  "ask": null,
+  "kind": "ask",
+  "q": "Have you led a team?",
+  "title": "Leading people",
+  "text": "My resume does not list managing a team, so I will not claim it here. I have guided 120+ students as a teaching assistant, and at Edvizo I led the search for sponsors."
+ },
+ {
+  "id": "outside",
+  "about": null,
+  "ask": null,
+  "kind": "ask",
+  "q": "What did you do outside your courses?",
+  "title": "Outside the classroom",
+  "text": "I was an intern at Edvizo, where I led the search for sponsors. We brought in more than 10 partners for NLCEE and reached more than 10,000 students."
+ },
+ {
+  "id": "contact",
+  "about": null,
+  "ask": null,
+  "kind": "ask",
+  "q": "How can I reach you?",
+  "title": "How to reach me",
+  "text": "Email is best: borkargunratna400@gmail.com. You can also write to me on LinkedIn."
+ },
+ {
+  "id": "resume",
+  "about": null,
+  "ask": null,
+  "kind": "ask",
+  "q": "Can I get your resume?",
+  "title": "My resume",
+  "text": "Yes, you can download it right here as a PDF."
+ },
+ {
+  "id": "why",
+  "about": null,
+  "ask": null,
+  "kind": "ask",
+  "q": "Why should we hire you?",
+  "title": "Why hire me",
+  "text": "Because my work is in production for 23 fund houses. The form reader went from finding 15% of the details to 92%, the email sorter does 80% of the sorting without a person, and the trading ban search halved the checks done by hand."
+ },
+ {
+  "id": "code",
+  "about": null,
+  "ask": null,
+  "kind": "ask",
+  "q": "Can I see the code?",
+  "title": "The code",
+  "text": "No, it belongs to the company. The demos here are replicas made with made-up data, so you can still see how each one works."
+ },
+ {
+  "id": "demos",
+  "about": null,
+  "ask": null,
+  "kind": "ask",
+  "q": "Can I try your projects?",
+  "title": "Try them yourself",
+  "text": "Yes. Every project here has a demo you can use in your browser. They run on made-up data, because the real ones are company work."
+ },
+ {
+  "id": "github",
+  "about": null,
+  "ask": null,
+  "kind": "ask",
+  "q": "Do you have a GitHub?",
+  "title": "My GitHub",
+  "text": "Yes, github.com/Gunratna. The projects on this site are company work, so their code is not there."
+ },
+ {
+  "id": "bot",
+  "about": null,
+  "ask": null,
+  "kind": "ask",
+  "q": "Is this a real AI?",
+  "title": "What answers you here",
+  "text": "No. It looks through short passages from my resume and this site and shows the one that fits your question best. It runs in your browser, so what you type is not sent anywhere."
+ },
+ {
+  "id": "help",
+  "about": null,
+  "ask": null,
+  "kind": "chat",
+  "q": "What can I ask you?",
+  "title": "What you can ask",
+  "text": "Anything about my work. The six projects and how they are built, AI agents, RAG and fine-tuning, my studies, or how to reach me."
+ },
+ {
+  "id": "pay",
+  "about": null,
+  "ask": null,
+  "kind": "private",
+  "q": "What salary do you expect?",
+  "title": "Pay",
+  "text": "Pay is best talked about directly. Send me an email and I will answer you myself."
+ },
+ {
+  "id": "notice",
+  "about": null,
+  "ask": null,
+  "kind": "private",
+  "q": "When could you start?",
+  "title": "Notice period and start date",
+  "text": "That is best asked by email, so I can give you an exact answer. It is not on my resume."
+ },
+ {
+  "id": "open",
+  "about": null,
+  "ask": null,
+  "kind": "private",
+  "q": "Are you open to a new job?",
+  "title": "New roles",
+  "text": "If you have something in mind, tell me about it by email. I read those myself."
+ },
+ {
+  "id": "place",
+  "about": null,
+  "ask": null,
+  "kind": "private",
+  "q": "Where are you based?",
+  "title": "Place of work",
+  "text": "Where I live, moving and working from home are best asked by email. Tell me where the role is and I will answer you directly."
+ },
+ {
+  "id": "visa",
+  "about": null,
+  "ask": null,
+  "kind": "private",
+  "q": "Do you need a visa?",
+  "title": "Visa and work permit",
+  "text": "That depends on where the role is, so it is best asked by email."
+ },
+ {
+  "id": "personal",
+  "about": null,
+  "ask": null,
+  "kind": "private",
+  "q": "What are you like outside work?",
+  "title": "Outside work",
+  "text": "This page sticks to my work. For anything personal, write me an email."
+ },
+ {
+  "id": "phone",
+  "about": null,
+  "ask": null,
+  "kind": "private",
+  "q": "What is your phone number?",
+  "title": "Phone and address",
+  "text": "My phone number and address are not on these pages. Email me and we can take it from there."
+ },
+ {
+  "id": "grades",
+  "about": null,
+  "ask": null,
+  "kind": "private",
+  "q": "What were your grades?",
+  "title": "Grades and branch",
+  "text": "My resume does not list those, so please ask me by email."
+ },
+ {
+  "id": "talk",
+  "about": null,
+  "ask": null,
+  "kind": "private",
+  "q": "What is your biggest weakness?",
+  "title": "One for a conversation",
+  "text": "That is better answered in a conversation than by a search box. Send me an email and we can talk."
+ },
+ {
+  "id": "took",
+  "about": null,
+  "ask": null,
+  "kind": "private",
+  "q": "How long did a project take?",
+  "title": "How long it took",
+  "text": "My resume does not say how long each one took, so I will not guess here. Ask me by email."
+ },
+ {
+  "id": "papers",
+  "about": null,
+  "ask": null,
+  "kind": "private",
+  "q": "Do you have certificates or papers?",
+  "title": "Certificates and papers",
+  "text": "My resume does not list any, so I will not claim them here. My M.Tech thesis was on additive manufacturing, better known as 3D printing."
+ }
+]

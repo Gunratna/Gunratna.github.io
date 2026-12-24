@@ -1,0 +1,133 @@
+{"q": "throughput", "id": "scale", "cid": ["latency-and-throughput"]}
+{"q": "what is the agent loop", "id": "agents-how", "cid": ["ai-agents"]}
+{"q": "agent loop", "id": "agents-how", "cid": ["ai-agents"]}
+{"q": "agent orchestration", "id": "agents-how", "cid": ["multi-agent"]}
+{"q": "multi agent architecture", "id": "agents-how", "cid": ["multi-agent"]}
+{"q": "agent workflow", "id": "agents-how", "cid": ["ai-agents"]}
+{"q": "tool calling", "id": "agents-stack", "cid": ["tool-calling"]}
+{"q": "function calling", "id": "agents-stack", "cid": ["tool-calling"]}
+{"q": "structured outputs", "id": "agents-stack", "cid": ["structured-output"]}
+{"q": "guardrails", "id": "agents-safe", "cid": ["guardrails"]}
+{"q": "agent guardrails", "id": "agents-safe", "cid": ["guardrails", "ai-agents"]}
+{"q": "is it safe to let ai write code", "id": "agents-safe", "cid": ["guardrails", "human-in-the-loop"]}
+{"q": "agent security", "id": "agents-safe", "cid": ["guardrails", "prompt-injection"]}
+{"q": "agent reliability", "id": "agents-safe", "cid": ["guardrails", "ai-agents"]}
+{"q": "rag pipeline architecture", "id": "search-how", "cid": ["rag"]}
+{"q": "multimodal rag", "id": "search-how", "cid": ["rag", "multimodal"]}
+{"q": "agentic rag", "id": "search-how", "cid": ["rag", "ai-agents"]}
+{"q": "prompt engineering", "id": "search-new", "cid": ["prompt", "few-shot"]}
+{"q": "handwriting recognition", "id": "forms-what", "cid": ["ocr"]}
+{"q": "ocr on handwriting", "id": "forms-what", "cid": ["ocr"]}
+{"q": "confidence score", "id": "forms-how", "cid": ["confidence"]}
+{"q": "confidence", "id": "forms-how", "cid": ["confidence"]}
+{"q": "recall", "id": "forms-train", "cid": ["precision-recall-f1"]}
+{"q": "weighted loss", "id": "forms-train", "cid": ["loss"]}
+{"q": "loss function", "id": "forms-train", "cid": ["loss"]}
+{"q": "vlm", "id": "forms-stack", "cid": ["multimodal", "vision-transformer"]}
+{"q": "vision language model", "id": "forms-stack", "cid": ["multimodal", "vision-transformer"]}
+{"q": "model selection", "id": "forms-why", "cid": ["evals", "benchmarks"]}
+{"q": "benchmark", "id": "forms-why", "cid": ["benchmarks"]}
+{"q": "benchmarking models", "id": "forms-why", "cid": ["benchmarks", "evals"]}
+{"q": "intent classification", "id": "email-what", "cid": ["classification", "nlp"]}
+{"q": "intent detection", "id": "email-what", "cid": ["classification", "nlp"]}
+{"q": "text classification", "id": "email-what", "cid": ["classification", "nlp"]}
+{"q": "false positives", "id": "email-result", "cid": ["precision-recall-f1"]}
+{"q": "false negatives", "id": "email-result", "cid": ["precision-recall-f1"]}
+{"q": "qlora", "id": "email-switch", "cid": ["qlora"]}
+{"q": "lora", "id": "email-switch", "cid": ["lora"]}
+{"q": "peft", "id": "email-switch", "cid": ["lora", "fine-tuning"]}
+{"q": "open source model or api", "id": "email-switch", "cid": ["open-weights", "cost-of-llms"]}
+{"q": "open source llm", "id": "email-switch", "cid": ["open-weights"]}
+{"q": "self hosted llm", "id": "email-switch", "cid": ["open-weights", "inference"]}
+{"q": "object detection", "id": "ids-stack", "cid": ["object-detection"]}
+{"q": "image classification", "id": "ids-stack", "cid": ["classification", "cnn"]}
+{"q": "cnn", "id": "ids-stack", "cid": ["cnn"]}
+{"q": "latency", "id": "bills-result", "cid": ["latency-and-throughput"]}
+{"q": "fast inference", "id": "bills-stack", "cid": ["inference", "latency-and-throughput"]}
+{"q": "model optimisation", "id": "bills-stack", "cid": ["quantization", "inference"]}
+{"q": "difference between an agent and a chatbot", "id": "t-agents", "cid": ["ai-agents"]}
+{"q": "agent vs chatbot", "id": "t-agents", "cid": ["ai-agents"]}
+{"q": "how is an agent different from a chatbot", "id": "t-agents", "cid": ["ai-agents"]}
+{"q": "agents", "id": "t-agents", "cid": ["ai-agents"]}
+{"q": "ai agents", "id": "t-agents", "cid": ["ai-agents"]}
+{"q": "agentic", "id": "t-agents", "cid": ["ai-agents"]}
+{"q": "agentic ai", "id": "t-agents", "cid": ["ai-agents"]}
+{"q": "what is an ai agent", "id": "t-agents", "cid": ["ai-agents"]}
+{"q": "what is an agent", "id": "t-agents", "cid": ["ai-agents"]}
+{"q": "multi agent systems", "id": "t-agents", "cid": ["multi-agent"]}
+{"q": "multi agent", "id": "t-agents", "cid": ["multi-agent"]}
+{"q": "autonomous agents", "id": "t-agents", "cid": ["ai-agents"]}
+{"q": "what is agentic ai", "id": "t-agents", "cid": ["ai-agents"]}
+{"q": "rag", "id": "t-rag", "cid": ["rag"]}
+{"q": "what is rag", "id": "t-rag", "cid": ["rag"]}
+{"q": "retrieval", "id": "t-rag", "cid": ["rag"]}
+{"q": "retrieval augmented generation", "id": "t-rag", "cid": ["rag"]}
+{"q": "explain rag", "id": "t-rag", "cid": ["rag"]}
+{"q": "search over documents", "id": "t-rag", "cid": ["semantic-search", "rag"]}
+{"q": "semantic search", "id": "t-rag", "cid": ["semantic-search"]}
+{"q": "question answering over documents", "id": "t-rag", "cid": ["rag"]}
+{"q": "knowledge base search", "id": "t-rag", "cid": ["rag", "semantic-search"]}
+{"q": "rag vs fine tuning", "id": "t-choose", "cid": ["rag", "fine-tuning"]}
+{"q": "rag or fine tuning", "id": "t-choose", "cid": ["rag", "fine-tuning"]}
+{"q": "difference between rag and fine tuning", "id": "t-choose", "cid": ["rag", "fine-tuning"]}
+{"q": "why not fine tune instead of rag", "id": "t-choose", "cid": ["rag", "fine-tuning"]}
+{"q": "compare rag and finetuning", "id": "t-choose", "cid": ["rag", "fine-tuning"]}
+{"q": "vector database", "id": "t-vector", "cid": ["vector-database"]}
+{"q": "vector db", "id": "t-vector", "cid": ["vector-database"]}
+{"q": "vector store", "id": "t-vector", "cid": ["vector-database"]}
+{"q": "vector search", "id": "t-vector", "cid": ["semantic-search", "vector-database"]}
+{"q": "embeddings", "id": "t-vector", "cid": ["embeddings"]}
+{"q": "embedding model", "id": "t-vector", "cid": ["embeddings"]}
+{"q": "what are embeddings", "id": "t-vector", "cid": ["embeddings"]}
+{"q": "similarity search", "id": "t-vector", "cid": ["cosine-similarity", "semantic-search"]}
+{"q": "fine tuning", "id": "t-tuning", "cid": ["fine-tuning"]}
+{"q": "finetuning", "id": "t-tuning", "cid": ["fine-tuning"]}
+{"q": "fine tune", "id": "t-tuning", "cid": ["fine-tuning"]}
+{"q": "what is fine tuning", "id": "t-tuning", "cid": ["fine-tuning"]}
+{"q": "llm fine tuning", "id": "t-tuning", "cid": ["fine-tuning"]}
+{"q": "model training", "id": "t-tuning", "cid": ["pretraining", "training-data"]}
+{"q": "transfer learning", "id": "t-tuning", "cid": ["transfer-learning"]}
+{"q": "llm", "id": "t-models", "cid": ["llm"]}
+{"q": "llms", "id": "t-models", "cid": ["llm"]}
+{"q": "language models", "id": "t-models", "cid": ["llm"]}
+{"q": "large language models", "id": "t-models", "cid": ["llm"]}
+{"q": "nlp", "id": "t-models", "cid": ["nlp"]}
+{"q": "natural language processing", "id": "t-models", "cid": ["nlp"]}
+{"q": "genai", "id": "t-models", "cid": ["generative-ai"]}
+{"q": "generative ai", "id": "t-models", "cid": ["generative-ai"]}
+{"q": "foundation models", "id": "t-models", "cid": ["pretraining", "llm"]}
+{"q": "computer vision", "id": "t-vision", "cid": ["cnn", "object-detection"]}
+{"q": "vision ai", "id": "t-vision", "cid": ["cnn", "multimodal"]}
+{"q": "ocr", "id": "t-vision", "cid": ["ocr"]}
+{"q": "multimodal", "id": "t-vision", "cid": ["multimodal"]}
+{"q": "multimodal ai", "id": "t-vision", "cid": ["multimodal"]}
+{"q": "llmops", "id": "t-cloud", "cid": ["mlops"]}
+{"q": "mlops", "id": "t-cloud", "cid": ["mlops"]}
+{"q": "model serving", "id": "t-cloud", "cid": ["inference", "mlops"]}
+{"q": "evals", "id": "t-quality", "cid": ["evals"]}
+{"q": "llm evals", "id": "t-quality", "cid": ["evals"]}
+{"q": "f1", "id": "f1", "cid": ["precision-recall-f1"]}
+{"q": "f1 score", "id": "f1", "cid": ["precision-recall-f1"]}
+{"q": "what is f1", "id": "f1", "cid": ["precision-recall-f1"]}
+{"q": "what is an f1 score", "id": "f1", "cid": ["precision-recall-f1"]}
+{"q": "precision and recall", "id": "f1", "cid": ["precision-recall-f1"]}
+{"q": "hallucination", "id": "t-facts", "cid": ["hallucination"]}
+{"q": "hallucinations", "id": "t-facts", "cid": ["hallucination"]}
+{"q": "grounding", "id": "t-facts", "cid": ["grounding"]}
+{"q": "responsible ai", "id": "t-facts", "cid": ["bias", "guardrails"]}
+{"q": "trustworthy ai", "id": "t-facts", "cid": ["guardrails", "bias"]}
+{"q": "human in the loop", "id": "t-human", "cid": ["human-in-the-loop"]}
+{"q": "human oversight", "id": "t-human", "cid": ["human-in-the-loop"]}
+{"q": "llm costs", "id": "t-cost", "cid": ["cost-of-llms"]}
+{"q": "token cost", "id": "t-cost", "cid": ["cost-of-llms", "tokens"]}
+{"q": "vibe coding", "id": "t-ai-tools", "cid": []}
+{"q": "machine learning", "id": "t-ml", "cid": ["ai-ml-dl"]}
+{"q": "ml", "id": "t-ml", "cid": ["ai-ml-dl"]}
+{"q": "traditional ml", "id": "t-ml", "cid": ["ai-ml-dl"]}
+{"q": "classical ml", "id": "t-ml", "cid": ["ai-ml-dl"]}
+{"q": "svm", "id": "t-ml", "cid": ["classification"]}
+{"q": "logistic regression", "id": "t-ml", "cid": ["classification"]}
+{"q": "clustering", "id": "t-ml", "cid": ["clustering"]}
+{"q": "k means", "id": "t-ml", "cid": ["clustering"]}
+{"q": "dbscan", "id": "t-ml", "cid": ["clustering"]}
+{"q": "deep learning", "id": "t-ml", "cid": ["ai-ml-dl", "neural-network"]}

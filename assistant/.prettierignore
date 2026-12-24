@@ -1,0 +1,8 @@
+engine/facts.js
+engine/concepts.js
+engine/gate-net.js
+engine/memory-net.js
+page/theme/**
+**/node_modules/**
+**/*.json
+**/*.bin

@@ -1,0 +1,513 @@
+{"q": "hey there", "set": "one", "ids": ["hello"]}
+{"q": "good morning sir", "set": "one", "ids": ["hello"]}
+{"q": "ok got it, thanks a lot", "set": "one", "ids": ["thanks"]}
+{"q": "thx man appreciate it", "set": "one", "ids": ["thanks"]}
+{"q": "in one line what is it that you do", "set": "one", "ids": ["do", "who", "role"]}
+{"q": "my mom asked what u do for a living and i couldnt explain it, help me out in normal words", "set": "one", "ids": ["do"]}
+{"q": "what does this guy actually do all day", "set": "one", "ids": ["do", "role", "who"]}
+{"q": "Could you please tell me a little about yourself in brief?", "set": "one", "ids": ["who", "path", "do"]}
+{"q": "current designation?", "set": "one", "ids": ["role", "who", "years"]}
+{"q": "where is he working right now", "set": "one", "ids": ["role", "who", "years"]}
+{"q": "whats your job title and since when", "set": "one", "ids": ["role", "years"]}
+{"q": "never heard of cams, is it a bank or what", "set": "one", "ids": ["company"]}
+{"q": "What kind of company does the candidate work for at the moment", "set": "one", "ids": ["company"]}
+{"q": "what does an RTA like CAMS do for mutual funds", "set": "one", "ids": ["company"]}
+{"q": "how many documents per day do your systems process", "set": "one", "ids": ["scale", "do"]}
+{"q": "whats the volume in prod, roughly", "set": "one", "ids": ["scale", "do"]}
+{"q": "how many fund houses use what you built", "set": "one", "ids": ["do", "scale", "role"]}
+{"q": "is it true the forms thing reads thousands a day", "set": "one", "ids": ["scale"]}
+{"q": "list all projects", "set": "one", "ids": ["projects"]}
+{"q": "what all projects he has done", "set": "one", "ids": ["projects"]}
+{"q": "so like what are the things you made at your job, just names is fine", "set": "one", "ids": ["projects"]}
+{"q": "i only have 2 minutes, which one should i open", "set": "one", "ids": ["best"]}
+{"q": "where do i start on this site", "set": "one", "ids": ["best"]}
+{"q": "which one to see if i mostly care about agents", "set": "one", "ids": ["best", "t-agents"]}
+{"q": "want to see something with fine-tuning, which project is that", "set": "one", "ids": ["best", "t-tuning"]}
+{"q": "whats this coding agents thing about", "set": "one", "ids": ["agents-what"]}
+{"q": "explain the gitlab project in simple words pls", "set": "one", "ids": ["agents-what", "agents-how"]}
+{"q": "The team of AI that writes code, what is that exactly?", "set": "one", "ids": ["agents-what"]}
+{"q": "walk me through one request in the coding agents from start to finish", "set": "one", "ids": ["agents-how", "agents-what"]}
+{"q": "what happens after the planner breaks up the work", "set": "one", "ids": ["agents-how"]}
+{"q": "who reviews the code that the ai writes", "set": "one", "ids": ["agents-how", "agents-safe"]}
+{"q": "how many agents total in the gitlab setup", "set": "one", "ids": ["agents-count"]}
+{"q": "what were the different roles in the coding agent team", "set": "one", "ids": ["agents-count", "agents-how"]}
+{"q": "did the coding agents get any real usage, like how many requests went through", "set": "one", "ids": ["agents-result", "agents-duo"]}
+{"q": "numbers for the coding agents pls", "set": "one", "ids": ["agents-result", "agents-duo"]}
+{"q": "did any AI written code ever go live without a human approving it", "set": "one", "ids": ["agents-result", "t-human", "agents-what"]}
+{"q": "langgraph or crewai for the agents?", "set": "one", "ids": ["agents-stack", "t-tools"]}
+{"q": "Which framework did you use for the multi agent system", "set": "one", "ids": ["agents-stack", "t-tools"]}
+{"q": "did you use structured outputs between the agents so they dont garble each other", "set": "one", "ids": ["agents-stack"]}
+{"q": "say the coding agent writes a bug, who catches it", "set": "one", "ids": ["agents-safe", "agents-how"]}
+{"q": "whats the difference between the reviewer agent and the security agent", "set": "one", "ids": ["agents-safe"]}
+{"q": "is the gitlab agent system still live", "set": "one", "ids": ["agents-duo", "agents-result", "agents-what"]}
+{"q": "why isnt the coding agent thing used anymore", "set": "one", "ids": ["agents-duo", "agents-result", "agents-what"]}
+{"q": "what is the SEBI project", "set": "one", "ids": ["search-what"]}
+{"q": "trading ban search - what does a fund house get out of it", "set": "one", "ids": ["search-what"]}
+{"q": "what is a PAN, i am not indian", "set": "one", "ids": ["search-what"]}
+{"q": "how can a fund house check whether an investor is debarred from the market", "set": "one", "ids": ["search-what", "t-api"]}
+{"q": "how does it read scanned sebi orders", "set": "one", "ids": ["search-how"]}
+{"q": "explain the pipeline of the SEBI order search step by step", "set": "one", "ids": ["search-how"]}
+{"q": "those orders are super long, how does the AI know which pages to read", "set": "one", "ids": ["search-how", "search-stack", "t-rag"]}
+{"q": "what was the impact of the sebi search", "set": "one", "ids": ["search-result"]}
+{"q": "how many SEBI orders did you test it on", "set": "one", "ids": ["search-result", "t-quality"]}
+{"q": "how much manual review did the trading ban tool cut down", "set": "one", "ids": ["search-result", "why", "t-human"]}
+{"q": "which LLM reads the regulator orders", "set": "one", "ids": ["search-stack", "search-how"]}
+{"q": "tech behind the trading ban search", "set": "one", "ids": ["search-stack"]}
+{"q": "where are the answers of the ban search stored, which database", "set": "one", "ids": ["search-stack"]}
+{"q": "vector db used in sebi project?", "set": "one", "ids": ["search-stack", "t-vector"]}
+{"q": "regulators change their pdf format all the time, does your sebi reader break then", "set": "one", "ids": ["search-new"]}
+{"q": "why many small agents and not one big prompt for the orders", "set": "one", "ids": ["search-new"]}
+{"q": "what goes into the form reader and what comes out", "set": "one", "ids": ["forms-what"]}
+{"q": "handwritten forms project details", "set": "one", "ids": ["forms-what"]}
+{"q": "handwriting to text", "set": "one", "ids": ["forms-what", "forms-how", "forms-stack"]}
+{"q": "what happens when the form model is unsure about a field", "set": "one", "ids": ["forms-how", "t-cost", "t-privacy"]}
+{"q": "how does the handwriting recognition work in your form project, is it one model or many", "set": "one", "ids": ["forms-how", "forms-stack"]}
+{"q": "My team has a similar problem with paper forms. Could you tell me how yours goes from a scanned page to a field value?", "set": "one", "ids": ["forms-how", "forms-what"]}
+{"q": "how did field detection go from 15 to 92 percent", "set": "one", "ids": ["forms-train"]}
+{"q": "how many forms did you train on", "set": "one", "ids": ["forms-train"]}
+{"q": "did you do anything special in training for the fields that matter most", "set": "one", "ids": ["forms-train"]}
+{"q": "form reader accuracy", "set": "one", "ids": ["forms-train", "why"]}
+{"q": "what models are in the form reader", "set": "one", "ids": ["forms-stack", "forms-why", "t-models"]}
+{"q": "form extraction runs on kubernetes or cloud run", "set": "one", "ids": ["forms-stack"]}
+{"q": "what reads the handwriting, tesseract?", "set": "one", "ids": ["forms-stack"]}
+{"q": "did you compare florence-2 with anything before picking it", "set": "one", "ids": ["forms-why"]}
+{"q": "Was Nemotron considered for the forms?", "set": "one", "ids": ["forms-why"]}
+{"q": "whats the email project", "set": "one", "ids": ["email-what"]}
+{"q": "how many types of investor requests can the email sorter recognise", "set": "one", "ids": ["email-what"]}
+{"q": "so an investor sends a mail to the fund house and then what does your system do with it", "set": "one", "ids": ["email-what", "email-how"]}
+{"q": "how many emails a day does it sort", "set": "one", "ids": ["email-what", "scale"]}
+{"q": "steps in the email classification pipeline", "set": "one", "ids": ["email-how"]}
+{"q": "does every single email go to the LLM", "set": "one", "ids": ["email-how", "t-cost"]}
+{"q": "is the mail sorter using a language model or just rules", "set": "one", "ids": ["email-how", "email-stack"]}
+{"q": "how much of the email work is automated now", "set": "one", "ids": ["email-result", "why"]}
+{"q": "how does the junk filter do against plain rules", "set": "one", "ids": ["email-result"]}
+{"q": "email sorter false positive rate", "set": "one", "ids": ["email-result", "email-rescue"]}
+{"q": "email sorter tech stack", "set": "one", "ids": ["email-stack"]}
+{"q": "what did u use for junk detection, pytorch?", "set": "one", "ids": ["email-stack"]}
+{"q": "what if a genuine investor complaint gets marked as spam", "set": "one", "ids": ["email-rescue", "email-how"]}
+{"q": "how do u avoid losing real customer mails", "set": "one", "ids": ["email-rescue", "email-how"]}
+{"q": "you fine tuned qwen and then dropped it?? why", "set": "one", "ids": ["email-switch"]}
+{"q": "what made u stop running your own gpus", "set": "one", "ids": ["email-switch"]}
+{"q": "qwen 14b f1", "set": "one", "ids": ["email-switch", "f1", "t-tuning"]}
+{"q": "qlora experience", "set": "one", "ids": ["email-switch", "email-stack"]}
+{"q": "aadhaar masking project", "set": "one", "ids": ["ids-what"]}
+{"q": "what is aadhaar, im from canada", "set": "one", "ids": ["ids-what"]}
+{"q": "how does the tool find where the aadhaar number is on a page", "set": "one", "ids": ["ids-how", "ids-stack"]}
+{"q": "explain how the masking works technically", "set": "one", "ids": ["ids-how", "ids-stack"]}
+{"q": "accuracy of the ID masking?", "set": "one", "ids": ["ids-result"]}
+{"q": "any metrics for the aadhaar project", "set": "one", "ids": ["ids-result"]}
+{"q": "is it yolo that detects the ID number", "set": "one", "ids": ["ids-stack"]}
+{"q": "what is resnet doing in the id masking one", "set": "one", "ids": ["ids-stack"]}
+{"q": "the covering up of digits, is that done by ai or normal code", "set": "one", "ids": ["ids-stack", "ids-how"]}
+{"q": "the GST thing, what does it do", "set": "one", "ids": ["bills-what"]}
+{"q": "does the invoice tool work with phone photos or only pdf", "set": "one", "ids": ["bills-what"]}
+{"q": "how are the fields pulled out of a gst invoice", "set": "one", "ids": ["bills-how", "bills-stack", "bills-why"]}
+{"q": "invoice ocr pipeline explanation", "set": "one", "ids": ["bills-how", "bills-stack"]}
+{"q": "how long does one invoice take", "set": "one", "ids": ["bills-result", "bills-what"]}
+{"q": "can it process many bills at once or one by one", "set": "one", "ids": ["bills-result"]}
+{"q": "libraries used in bill reader", "set": "one", "ids": ["bills-stack"]}
+{"q": "what is onnx used for here", "set": "one", "ids": ["bills-stack"]}
+{"q": "regex for gst in 2026? why no llm", "set": "one", "ids": ["bills-why", "bills-how"]}
+{"q": "wouldnt gpt be better at picking the GSTIN from an invoice", "set": "one", "ids": ["bills-why", "bills-how"]}
+{"q": "any hands on with agentic AI?", "set": "one", "ids": ["t-agents"]}
+{"q": "is he having experience in building AI agents", "set": "one", "ids": ["t-agents"]}
+{"q": "what even is an ai agent", "set": "one", "ids": ["t-agents"]}
+{"q": "whats rag", "set": "one", "ids": ["t-rag"]}
+{"q": "We are hiring for a retrieval heavy product. Where has Gunratna applied retrieval augmented generation in real work?", "set": "one", "ids": ["t-rag"]}
+{"q": "how do you decide between fine tuning and rag", "set": "one", "ids": ["t-choose"]}
+{"q": "we have lots of policy PDFs and want answers from them, do we fine tune or do rag", "set": "one", "ids": ["t-choose"]}
+{"q": "what are embeddings, explain like im 10", "set": "one", "ids": ["t-vector"]}
+{"q": "faiss or pinecone", "set": "one", "ids": ["t-vector", "search-stack"]}
+{"q": "have you used any vector search library", "set": "one", "ids": ["t-vector", "search-stack"]}
+{"q": "what does fine tuning mean in normal words", "set": "one", "ids": ["t-tuning"]}
+{"q": "which models has he finetuned", "set": "one", "ids": ["t-tuning"]}
+{"q": "have u trained any models yourself or only called apis", "set": "one", "ids": ["t-tuning", "forms-train", "email-switch"]}
+{"q": "which ai models you have worked with till now", "set": "one", "ids": ["t-models"]}
+{"q": "gemini experience?", "set": "one", "ids": ["t-models", "search-stack", "email-switch"]}
+{"q": "LLMs and vision models used, give me a list", "set": "one", "ids": ["t-models"]}
+{"q": "computer vision work?", "set": "one", "ids": ["t-vision"]}
+{"q": "does the candidate have an image / OCR background", "set": "one", "ids": ["t-vision"]}
+{"q": "which of the projects deal with images or scans", "set": "one", "ids": ["t-vision"]}
+{"q": "aws or gcp", "set": "one", "ids": ["t-cloud"]}
+{"q": "which google cloud services have you used", "set": "one", "ids": ["t-cloud"]}
+{"q": "experience with docker and kubernetes?", "set": "one", "ids": ["t-cloud"]}
+{"q": "how do u deploy stuff, ci cd and all", "set": "one", "ids": ["t-cloud"]}
+{"q": "do u write backend apis as well", "set": "one", "ids": ["t-api"]}
+{"q": "fastapi experience", "set": "one", "ids": ["t-api", "t-tools", "t-cloud"]}
+{"q": "how do asset managers plug the ban search into their own software", "set": "one", "ids": ["t-api", "search-stack", "search-result"]}
+{"q": "how do u evaluate your models", "set": "one", "ids": ["t-quality"]}
+{"q": "what do you measure to know an ai system is actually working", "set": "one", "ids": ["t-quality"]}
+{"q": "95% f1, is that the same as accuracy?", "set": "one", "ids": ["f1"]}
+{"q": "what if gemini invents something that is not in the order", "set": "one", "ids": ["t-facts", "search-how"]}
+{"q": "is there a human in the loop", "set": "one", "ids": ["t-human"]}
+{"q": "which decisions do you leave to people and not to the ai", "set": "one", "ids": ["t-human"]}
+{"q": "how do u deal with pii", "set": "one", "ids": ["t-privacy", "ids-what"]}
+{"q": "investor data is sensitive, does it leave your company", "set": "one", "ids": ["t-privacy"]}
+{"q": "llm bills get crazy, how did u control cost", "set": "one", "ids": ["t-cost"]}
+{"q": "any cost optimisation work he has done?", "set": "one", "ids": ["t-cost", "email-switch"]}
+{"q": "programming languages known", "set": "one", "ids": ["t-code"]}
+{"q": "does he know java or only python", "set": "one", "ids": ["t-code"]}
+{"q": "knows sql?", "set": "one", "ids": ["t-code"]}
+{"q": "pyspark work", "set": "one", "ids": ["t-data", "t-code"]}
+{"q": "any big data experience", "set": "one", "ids": ["t-data"]}
+{"q": "spark pipelines: how many rows and how much speedup", "set": "one", "ids": ["t-data"]}
+{"q": "tech stack pls", "set": "one", "ids": ["t-tools"]}
+{"q": "what tools and frameworks do you use day to day", "set": "one", "ids": ["t-tools"]}
+{"q": "have you worked on langchain", "set": "one", "ids": ["t-tools"]}
+{"q": "do you use copilot or cursor", "set": "one", "ids": ["t-ai-tools"]}
+{"q": "claude code or codex, what do you code with", "set": "one", "ids": ["t-ai-tools"]}
+{"q": "only llms or also regular ml like svm and clustering", "set": "one", "ids": ["t-ml"]}
+{"q": "how accurate was the model for quiet customers at vislesha", "set": "one", "ids": ["t-ml"]}
+{"q": "have you done customer or purchase segmentation", "set": "one", "ids": ["t-ml"]}
+{"q": "what are your core strengths technically", "set": "one", "ids": ["strong"]}
+{"q": "whats he really good at", "set": "one", "ids": ["strong"]}
+{"q": "main areas of expertise", "set": "one", "ids": ["strong"]}
+{"q": "total years of experience", "set": "one", "ids": ["years"]}
+{"q": "how much exp do u have in ai", "set": "one", "ids": ["years"]}
+{"q": "quick summary of career so far", "set": "one", "ids": ["path", "years"]}
+{"q": "career journey of gunratna from iit to today", "set": "one", "ids": ["path", "edu"]}
+{"q": "what have you been doing since you left college", "set": "one", "ids": ["path", "role", "years"]}
+{"q": "tell me about the vislesha internship", "set": "one", "ids": ["intern", "t-data", "t-ml"]}
+{"q": "did you get any recommendation letter", "set": "one", "ids": ["intern"]}
+{"q": "where did u intern", "set": "one", "ids": ["intern", "outside", "years"]}
+{"q": "Educational qualification of the candidate", "set": "one", "ids": ["edu", "who"]}
+{"q": "what courses did you take at iitb", "set": "one", "ids": ["edu"]}
+{"q": "btech or mtech", "set": "one", "ids": ["edu", "who"]}
+{"q": "mtech project topic", "set": "one", "ids": ["thesis", "papers"]}
+{"q": "what was the 3d printing research about", "set": "one", "ids": ["thesis"]}
+{"q": "were you a TA", "set": "one", "ids": ["teach", "lead"]}
+{"q": "mentoring experience", "set": "one", "ids": ["teach", "lead"]}
+{"q": "how many students did he teach", "set": "one", "ids": ["teach", "lead"]}
+{"q": "people management experience?", "set": "one", "ids": ["lead"]}
+{"q": "what did you do at edvizo", "set": "one", "ids": ["outside", "lead"]}
+{"q": "sponsorship work, NLCEE?", "set": "one", "ids": ["outside"]}
+{"q": "any leadership or responsibility roles in college", "set": "one", "ids": ["outside", "lead", "teach"]}
+{"q": "email id pls", "set": "one", "ids": ["contact"]}
+{"q": "how do i get in touch, i have a role for you", "set": "one", "ids": ["contact", "open"]}
+{"q": "Hello, I would like to schedule a short call with Gunratna next week, what is the best way to go about it?", "set": "one", "ids": ["contact"]}
+{"q": "cv download", "set": "one", "ids": ["resume"]}
+{"q": "send me your resume", "set": "one", "ids": ["resume"]}
+{"q": "need the pdf of his resume for our ATS", "set": "one", "ids": ["resume"]}
+{"q": "give me one good reason to hire him", "set": "one", "ids": ["why"]}
+{"q": "what makes you different from the 500 other ai engineers in my inbox", "set": "one", "ids": ["why", "strong"]}
+{"q": "what business impact have your projects had overall", "set": "one", "ids": ["why"]}
+{"q": "does he have production experience or is it just POCs", "set": "one", "ids": ["why", "do", "role"]}
+{"q": "source code available?", "set": "one", "ids": ["code", "github"]}
+{"q": "is there a live demo", "set": "one", "ids": ["demos"]}
+{"q": "is the data in the demos real investor data", "set": "one", "ids": ["demos", "code"]}
+{"q": "can i play with the form reader myself", "set": "one", "ids": ["demos"]}
+{"q": "whats your github username", "set": "one", "ids": ["github"]}
+{"q": "are you chatgpt", "set": "one", "ids": ["bot"]}
+{"q": "does this site save what i type here", "set": "one", "ids": ["bot"]}
+{"q": "what kind of questions can i put here", "set": "one", "ids": ["help"]}
+{"q": "idk what to ask lol", "set": "one", "ids": ["help", "best"]}
+{"q": "how does this question box work", "set": "one", "ids": ["bot", "help"]}
+{"q": "what are you making right now and what would you want from us", "set": "one", "ids": ["pay"]}
+{"q": "can you join immediately", "set": "one", "ids": ["notice"]}
+{"q": "actively job hunting?", "set": "one", "ids": ["open"]}
+{"q": "would you consider freelance or contract work", "set": "one", "ids": ["open"]}
+{"q": "current location", "set": "one", "ids": ["place"]}
+{"q": "willing to relocate to bangalore?", "set": "one", "ids": ["place"]}
+{"q": "remote ok?", "set": "one", "ids": ["place"]}
+{"q": "will you need sponsorship to work in the UK", "set": "one", "ids": ["visa"]}
+{"q": "do you have a work permit for germany", "set": "one", "ids": ["visa"]}
+{"q": "any hobbies?", "set": "one", "ids": ["personal"]}
+{"q": "cricket or football", "set": "one", "ids": ["personal"]}
+{"q": "can i whatsapp you", "set": "one", "ids": ["phone", "contact"]}
+{"q": "iit cgpa", "set": "one", "ids": ["grades"]}
+{"q": "which branch at iit bombay", "set": "one", "ids": ["grades"]}
+{"q": "whats your biggest failure", "set": "one", "ids": ["talk"]}
+{"q": "where do you see yourself in 5 years", "set": "one", "ids": ["talk"]}
+{"q": "tell me about a time you had a conflict with a colleague", "set": "one", "ids": ["talk"]}
+{"q": "how many months did the form reader take to build", "set": "one", "ids": ["took"]}
+{"q": "how long was the coding agents project", "set": "one", "ids": ["took"]}
+{"q": "any publications", "set": "one", "ids": ["papers"]}
+{"q": "google cloud certified?", "set": "one", "ids": ["papers"]}
+{"q": "iit guy?", "set": "one", "ids": ["who", "edu"]}
+{"q": "anything related to compliance or regulators", "set": "one", "ids": ["search-what", "projects"]}
+{"q": "How does an investor email get understood by the system once the junk is gone?", "set": "one", "ids": ["email-how", "email-what"]}
+{"q": "mutual fund application forms filled by pen, can your thing digitise them", "set": "one", "ids": ["forms-what"]}
+{"q": "is anyone actually using the sebi tool or was it an experiment", "set": "one", "ids": ["search-result"]}
+{"q": "pydantic ai, where did you use that", "set": "one", "ids": ["agents-stack"]}
+{"q": "show me proof he can train models and not only prompt them", "set": "one", "ids": ["t-tuning", "email-switch", "forms-train"]}
+{"q": "what email should i send a job description to", "set": "one", "ids": ["contact", "open"]}
+{"q": "I am interviewing him tomorrow and need a quick rundown of which projects he did at CAMS", "set": "one", "ids": ["projects"]}
+{"q": "tell me about agentic work you have actually done, not just read about", "set": "one", "ids": ["t-agents", "agents-what"]}
+{"q": "he joined cams in which year", "set": "one", "ids": ["years", "role", "path"]}
+{"q": "so i was reading and everyone says rag rag rag these days and i wanted to know did you actually use it somewhere or not", "set": "one", "ids": ["t-rag"]}
+{"q": "gcp experience?", "set": "one", "ids": ["t-cloud"]}
+{"q": "is there a cv i can forward to my manager", "set": "one", "ids": ["resume"]}
+{"q": "pick three things you are good at", "set": "one", "ids": ["strong"]}
+{"q": "whats the stack of the form reader and of the email sorter", "set": "join", "ids": ["forms-stack", "email-stack"]}
+{"q": "how many real mails get junked by mistake, and how many sebi orders was the ban search tested on", "set": "join", "ids": ["email-result", "search-result"]}
+{"q": "mtech thesis topic and what you do now at cams, both pls", "set": "join", "ids": ["thesis", "role"]}
+{"q": "current location + notice period", "set": "join", "ids": ["place", "notice"]}
+{"q": "send resume and your email id", "set": "join", "ids": ["resume", "contact"]}
+{"q": "how many agents were in the coding team and are they still running", "set": "join", "ids": ["agents-count", "agents-duo"]}
+{"q": "what does the bill reader do and what is it built with", "set": "join", "ids": ["bills-what", "bills-stack"]}
+{"q": "tell me what the ID masking does and how accurate it is", "set": "join", "ids": ["ids-what", "ids-result"]}
+{"q": "github and linkedin links please", "set": "join", "ids": ["github", "contact"]}
+{"q": "which models for aadhaar and which libraries for invoices", "set": "join", "ids": ["ids-stack", "bills-stack"]}
+{"q": "how fast is the bill reader and can i try it out here", "set": "join", "ids": ["bills-result", "demos"]}
+{"q": "years of experience and tech stack", "set": "join", "ids": ["years", "t-tools"]}
+{"q": "what degree do you have and any certificates on top of it", "set": "join", "ids": ["edu", "papers"]}
+{"q": "what did fine tuning get you on forms, and what f1 on the emails with qwen", "set": "join", "ids": ["forms-train", "email-switch"]}
+{"q": "how do you keep model costs low and also keep private data private", "set": "join", "ids": ["t-cost", "t-privacy"]}
+{"q": "cloud platform and coding languages known", "set": "join", "ids": ["t-cloud", "t-code"]}
+{"q": "explain what cams does and what your position there is", "set": "join", "ids": ["company", "role"]}
+{"q": "were you a TA at iit and did you do a data science internship as well", "set": "join", "ids": ["teach", "intern"]}
+{"q": "what is the trading ban search for and what happens when sebi changes how orders look", "set": "join", "ids": ["search-what", "search-new"]}
+{"q": "why florence-2 for forms, and why gemini for the mails", "set": "join", "ids": ["forms-why", "email-switch"]}
+{"q": "how many agents and which framework", "set": "join", "ids": ["agents-count", "agents-stack"]}
+{"q": "does he need a visa and is he ok to relocate", "set": "join", "ids": ["visa", "place"]}
+{"q": "rag and fine tuning, one simple line on each", "set": "join", "ids": ["t-rag", "t-tuning"]}
+{"q": "what is an ai agent and what is an embedding, i keep hearing both", "set": "join", "ids": ["t-agents", "t-vector"]}
+{"q": "resume pdf and github profile", "set": "join", "ids": ["resume", "github"]}
+{"q": "how does the email sorter go about it and how well does it do", "set": "join", "ids": ["email-how", "email-result"]}
+{"q": "what languages do you write and which ai coding assistants do you use for it", "set": "join", "ids": ["t-ai-tools", "t-code"]}
+{"q": "how many forms for training and how many regulator orders for testing", "set": "join", "ids": ["forms-train", "search-result"]}
+{"q": "how does the form reader work and how good did it get", "set": "join", "ids": ["forms-how", "forms-train"]}
+{"q": "what did you do at vislesha vs at edvizo", "set": "join", "ids": ["intern", "outside"]}
+{"q": "cgpa and college?", "set": "join", "ids": ["grades", "edu"]}
+{"q": "whats your phone number, and if thats private then what email do i use", "set": "join", "ids": ["phone", "contact"]}
+{"q": "quick one liner each on the coding agents and on the SEBI search", "set": "join", "ids": ["agents-what", "search-what"]}
+{"q": "is this box a llm and what am i allowed to ask it", "set": "join", "ids": ["bot", "help"]}
+{"q": "how do you stop hallucinations and how do you measure quality after that", "set": "join", "ids": ["t-facts", "t-quality"]}
+{"q": "what did the coding agents achieve and what were they made with", "set": "join", "ids": ["agents-result", "agents-stack"]}
+{"q": "what happens to a scribble the model isnt sure of, and where does the whole thing run", "set": "join", "ids": ["forms-how", "forms-stack"]}
+{"q": "how is the number located on an aadhaar scan and how is it located on a gst bill", "set": "join", "ids": ["ids-how", "bills-how"]}
+{"q": "in the internship how big was the data and what algorithms did you use on it", "set": "join", "ids": ["t-data", "t-ml"]}
+{"q": "documents per day across everything, and what share of the email sorting is hands free", "set": "join", "ids": ["scale", "email-result"]}
+{"q": "is he open to new roles and what package is he expecting", "set": "join", "ids": ["open", "pay"]}
+{"q": "thesis subject and gpa", "set": "join", "ids": ["thesis", "grades"]}
+{"q": "does the candidate have any certifications, and any team lead experience", "set": "join", "ids": ["papers", "lead"]}
+{"q": "how long did the sebi thing take to build and what did it change in the end", "set": "join", "ids": ["took", "search-result"]}
+{"q": "what does f1 mean and how do you check the projects that dont use it", "set": "join", "ids": ["f1", "t-quality"]}
+{"q": "how do real emails get rescued from junk, and why did the big model change", "set": "join", "ids": ["email-rescue", "email-switch"]}
+{"q": "difference in what the email sorter handles and what the form reader handles", "set": "join", "ids": ["email-what", "forms-what"]}
+{"q": "tools used for the trading ban search, and is that code public", "set": "join", "ids": ["search-stack", "code"]}
+{"q": "have you built REST APIs and have you worked with kubernetes", "set": "join", "ids": ["t-api", "t-cloud"]}
+{"q": "we run a hospital and get thousands of scanned referral letters a week, which of your systems is closest and what would you change", "set": "model", "ids": ["forms-how", "search-how"]}
+{"q": "compare the form reader and the bill reader, why such different approaches", "set": "model", "ids": ["forms-how", "bills-how", "bills-why"]}
+{"q": "explain to a CFO why the email sorter is worth the money", "set": "model", "ids": ["email-result", "t-cost", "email-what"]}
+{"q": "if you had to rebuild the coding agents today what would you keep and what would you throw out", "set": "model", "ids": ["agents-how", "agents-safe", "agents-duo"]}
+{"q": "is moving from your own qwen to gemini a good tradeoff? what do u lose", "set": "model", "ids": ["email-switch", "t-privacy"]}
+{"q": "explain the trading ban search like im five", "set": "model", "ids": ["search-what", "search-how"]}
+{"q": "which project was technically hardest in your opinion and why", "set": "model", "ids": ["forms-train", "search-how", "agents-how"]}
+{"q": "would the email sorter idea work for support tickets at a telecom company", "set": "model", "ids": ["email-how", "email-what"]}
+{"q": "what would go wrong if one single model did the forms instead of two", "set": "model", "ids": ["forms-how", "forms-stack"]}
+{"q": "write a 3 line summary of him that i can paste to my hiring manager", "set": "model", "ids": ["who", "why", "role"]}
+{"q": "is he a better fit for a classic ML engineer role or a genAI engineer role", "set": "model", "ids": ["strong", "t-tuning", "t-agents", "t-ml"]}
+{"q": "how would you change the masking tool to hide passport numbers", "set": "model", "ids": ["ids-how", "ids-stack"]}
+{"q": "pros and cons of having a human approve everything the agents write", "set": "model", "ids": ["agents-result", "t-human", "agents-safe"]}
+{"q": "is there one idea that runs through all six projects", "set": "model", "ids": ["projects", "t-cost", "t-human"]}
+{"q": "florence-2 vs trocr, how are they different", "set": "model", "ids": ["forms-stack", "forms-how"]}
+{"q": "0.1% of real mails go to junk.. so at ten thousand mails a day how many people is that", "set": "model", "ids": ["email-result", "email-what"]}
+{"q": "why does penalising mistakes on just four fields help the model", "set": "model", "ids": ["forms-train"]}
+{"q": "why is F1 a better number than plain accuracy for sorting emails", "set": "model", "ids": ["f1", "email-switch"]}
+{"q": "could your sebi approach be pointed at SEC filings in the US", "set": "model", "ids": ["search-how", "search-new"]}
+{"q": "why have a separate security agent, cant the reviewer do both jobs", "set": "model", "ids": ["agents-safe", "agents-how"]}
+{"q": "what does QLoRA do exactly and why would you pick it for a 14B model", "set": "model", "ids": ["email-switch", "email-stack"]}
+{"q": "our JD says: RAG, python, GCP, evaluation. how well does he match, point by point", "set": "model", "ids": ["t-rag", "t-code", "t-cloud", "t-quality"]}
+{"q": "teach me how rag works using your own sebi project as the example", "set": "model", "ids": ["t-rag", "search-how", "search-stack"]}
+{"q": "whats more impressive, the 92% on forms or halving the reviews", "set": "model", "ids": ["forms-train", "search-result"]}
+{"q": "how would you design something to read insurance claims, going by what you learnt here", "set": "model", "ids": ["forms-how", "t-cost", "t-human"]}
+{"q": "im a 3rd year student, what should i learn first if i want to do your kind of work", "set": "model", "ids": ["t-tools", "t-code", "strong"]}
+{"q": "how is your junk filter any different from what gmail already does", "set": "model", "ids": ["email-how", "email-rescue"]}
+{"q": "why not send everything straight to gemini, its cheap now", "set": "model", "ids": ["t-cost", "t-privacy", "forms-how"]}
+{"q": "can you explain typed tool calls to me and why they mattered for the agents", "set": "model", "ids": ["agents-stack"]}
+{"q": "do you think coding agents will replace developers, after seeing all this yourself", "set": "model", "ids": ["agents-result", "agents-safe", "agents-duo"]}
+{"q": "what is the risk if the trading ban search gets one person wrong and how does the design deal with it", "set": "model", "ids": ["search-how", "t-facts", "t-human"]}
+{"q": "I hire for a bank. Which two projects should matter most to me, and why?", "set": "model", "ids": ["search-what", "ids-what", "search-result"]}
+{"q": "how does a 3d printing thesis help you in AI work, if at all", "set": "model", "ids": ["thesis", "edu"]}
+{"q": "could the bill reader handle foreign invoices that dont have a gst number", "set": "model", "ids": ["bills-how", "bills-why"]}
+{"q": "where did you trade accuracy for speed in these systems", "set": "model", "ids": ["bills-result", "forms-how", "email-how"]}
+{"q": "turn the email sorter into one strong resume bullet", "set": "model", "ids": ["email-result", "email-what"]}
+{"q": "why do u even need a second look for junk if the small model is already good", "set": "model", "ids": ["email-rescue", "email-how"]}
+{"q": "faiss vs pgvector for a use case like yours, what would you say", "set": "model", "ids": ["t-vector", "search-stack"]}
+{"q": "tell me the story of one handwritten form as it travels through your system", "set": "model", "ids": ["forms-how", "forms-stack", "forms-what"]}
+{"q": "gitlab duo replaced it in the end, so was the project worth doing", "set": "model", "ids": ["agents-duo", "agents-result"]}
+{"q": "why use plain code for the masking step and not a model", "set": "model", "ids": ["ids-stack", "ids-how"]}
+{"q": "suggest five good interview questions to ask him about the SEBI work", "set": "model", "ids": ["search-how", "search-new", "search-result"]}
+{"q": "manual reviews halved, what does that mean in practice for a team of ten people", "set": "model", "ids": ["search-result", "t-human"]}
+{"q": "how is an ai agent different from a normal script with a few if conditions", "set": "model", "ids": ["t-agents", "agents-how"]}
+{"q": "would you trust your own systems with medical records, why or why not", "set": "model", "ids": ["t-quality", "t-human", "t-facts"]}
+{"q": "how did the internship lead to the work you do now", "set": "model", "ids": ["intern", "t-data", "path"]}
+{"q": "15 to 92 sounds too good, is it a fair comparison", "set": "model", "ids": ["forms-train", "t-quality"]}
+{"q": "whats the smallest version of the coding agents i could build over a weekend", "set": "model", "ids": ["agents-how", "agents-stack"]}
+{"q": "which of your systems would break first if the volume went up 10x", "set": "model", "ids": ["scale", "forms-stack", "email-how"]}
+{"q": "is 5000 forms enough to fine tune on? i always heard you need millions", "set": "model", "ids": ["forms-train", "t-tuning"]}
+{"q": "give me a one minute pitch of the ID masking for a compliance team", "set": "model", "ids": ["ids-what", "ids-how", "t-privacy"]}
+{"q": "rules vs small model vs LLM, whats your thinking on when to use which", "set": "model", "ids": ["t-cost", "bills-why", "email-how"]}
+{"q": "where would a knowledge graph help in the ban search, or is it overkill", "set": "model", "ids": ["search-how", "search-what"]}
+{"q": "compare qwen 14b and gemini for classifying emails", "set": "model", "ids": ["email-switch", "email-stack"]}
+{"q": "does he come across more as a researcher or as a builder", "set": "model", "ids": ["strong", "who", "thesis"]}
+{"q": "what can somebody with 2.5 years know about production, convince me", "set": "model", "ids": ["years", "why", "scale"]}
+{"q": "how wud you add hindi handwriting to the form reader", "set": "model", "ids": ["forms-how", "forms-train", "forms-stack"]}
+{"q": "rank the projects by business impact and give your reasons", "set": "model", "ids": ["why", "search-result", "email-result", "forms-train"]}
+{"q": "how should we test an agent before letting it near real customers", "set": "model", "ids": ["t-quality", "agents-safe", "t-human"]}
+{"q": "why do you link and then verify as two steps and not one", "set": "model", "ids": ["search-how", "search-new"]}
+{"q": "which llm was behind the planner and coder agents", "set": "unknown", "about": "agents"}
+{"q": "how many tokens did one request burn in the coding agents", "set": "unknown", "about": "agents"}
+{"q": "how often did the human say no to what the agents wrote", "set": "unknown", "about": "agents"}
+{"q": "you say five agents but name four, whats the fifth one", "set": "unknown", "about": "agents"}
+{"q": "average time from request to merge with the gitlab agents?", "set": "unknown", "about": "agents"}
+{"q": "did the agents write unit tests too", "set": "unknown", "about": "agents"}
+{"q": "how many developers at cams were using the coding agents", "set": "unknown", "about": "agents"}
+{"q": "did the security agent use sonarqube or semgrep under the hood", "set": "unknown", "about": "agents"}
+{"q": "how many rounds could the reviewer and coder go back and forth before giving up", "set": "unknown", "about": "agents"}
+{"q": "precision and recall of the sebi search?", "set": "unknown", "about": "search"}
+{"q": "how many orders are in the index as of today", "set": "unknown", "about": "search"}
+{"q": "what embedding model do you use with faiss", "set": "unknown", "about": "search"}
+{"q": "what chunk size and overlap did you go with for the orders", "set": "unknown", "about": "search"}
+{"q": "latency of the trading ban api, p95 if you have it", "set": "unknown", "about": "search"}
+{"q": "how often are new sebi orders pulled in, daily?", "set": "unknown", "about": "search"}
+{"q": "does the ban search also cover RBI or NSE circulars", "set": "unknown", "about": "search"}
+{"q": "what if two people have the same name in an order, whats the false match rate", "set": "unknown", "about": "search"}
+{"q": "how is login handled on the three apis, oauth or api keys", "set": "unknown", "about": "search"}
+{"q": "what learning rate and how many epochs for florence", "set": "unknown", "about": "forms"}
+{"q": "character error rate of trocr on your forms", "set": "unknown", "about": "forms"}
+{"q": "which are the four most important fields on the form", "set": "unknown", "about": "forms"}
+{"q": "what percent of fields end up going to gemini for a second look", "set": "unknown", "about": "forms"}
+{"q": "how many gpus does the form reader need", "set": "unknown", "about": "forms"}
+{"q": "can it read tamil or marathi handwriting", "set": "unknown", "about": "forms"}
+{"q": "who labelled the training forms, an outside vendor or your team?", "set": "unknown", "about": "forms"}
+{"q": "what score did nemotron get in your comparison", "set": "unknown", "about": "forms"}
+{"q": "below what confidence does a field get sent for the second look", "set": "unknown", "about": "forms"}
+{"q": "what are the 23 request types, can you list them all", "set": "unknown", "about": "email"}
+{"q": "how many labelled emails did you use to train qwen", "set": "unknown", "about": "email"}
+{"q": "what f1 is gemini getting now after the switch", "set": "unknown", "about": "email"}
+{"q": "which version of gemini sorts the emails", "set": "unknown", "about": "email"}
+{"q": "does the email sorter also reply to the investor by itself", "set": "unknown", "about": "email"}
+{"q": "does your sorter open the attachments in the mail or only the body text", "set": "unknown", "about": "email"}
+{"q": "monthly gpu bill before you moved off qwen?", "set": "unknown", "about": "email"}
+{"q": "what lora rank and batch size did you use for the 14B", "set": "unknown", "about": "email"}
+{"q": "is the email sorter hooked up to outlook or gmail", "set": "unknown", "about": "email"}
+{"q": "yolov5 or yolov8 for the aadhaar box", "set": "unknown", "about": "ids"}
+{"q": "how many files has the masking tool gone through so far", "set": "unknown", "about": "ids"}
+{"q": "does the ID tool do passports and driving licences too", "set": "unknown", "about": "ids"}
+{"q": "how many seconds does it take to mask one page", "set": "unknown", "about": "ids"}
+{"q": "how many images was the aadhaar detector trained on", "set": "unknown", "about": "ids"}
+{"q": "does it also hide the QR code printed on the aadhaar card", "set": "unknown", "about": "ids"}
+{"q": "what happens when the scan is upside down, will it still find the number", "set": "unknown", "about": "ids"}
+{"q": "what are the seven fields on the gst bill", "set": "unknown", "about": "bills"}
+{"q": "which ocr engine is it, paddle or tesseract", "set": "unknown", "about": "bills"}
+{"q": "how accurate is the bill reader on blurry photos", "set": "unknown", "about": "bills"}
+{"q": "how many bills a month go through it", "set": "unknown", "about": "bills"}
+{"q": "does it check the gst number against the government portal", "set": "unknown", "about": "bills"}
+{"q": "which team or client is using the bill reader", "set": "unknown", "about": "bills"}
+{"q": "can it read bills written in hindi or tamil", "set": "unknown", "about": "bills"}
+{"q": "how big is the ai team at cams", "set": "unknown", "about": "person"}
+{"q": "which professor guided your thesis", "set": "unknown", "about": "person"}
+{"q": "name of the cto who wrote the recommendation letter", "set": "unknown", "about": "person"}
+{"q": "did you win any awards at work", "set": "unknown", "about": "person"}
+{"q": "have you spoken at any conference or meetup", "set": "unknown", "about": "person"}
+{"q": "do you write a blog or have a youtube channel", "set": "unknown", "about": "person"}
+{"q": "what did the four students you mentored find out in that stock market project", "set": "unknown", "about": "person"}
+{"q": "which subjects were you a teaching assistant for", "set": "unknown", "about": "person"}
+{"q": "and how did you build that one?", "set": "follow", "before": "what does the form reader do", "ids": ["forms-how", "forms-stack", "forms-train"]}
+{"q": "what about its accuracy", "set": "follow", "before": "tell me about the email sorter", "ids": ["email-result", "email-switch", "f1"]}
+{"q": "why", "set": "follow", "before": "so you moved from qwen to gemini?", "ids": ["email-switch"]}
+{"q": "which model does it use", "set": "follow", "before": "what does the trading ban search do", "ids": ["search-stack", "search-how"]}
+{"q": "is it still running", "set": "follow", "before": "what did the coding agents do", "ids": ["agents-duo", "agents-result", "agents-what"]}
+{"q": "what did each one do", "set": "follow", "before": "how many agents were on the gitlab team", "ids": ["agents-how", "agents-safe", "agents-count"]}
+{"q": "and how good is it", "set": "follow", "before": "how does the id masking work", "ids": ["ids-result"]}
+{"q": "how fast tho", "set": "follow", "before": "what does the bill reader do", "ids": ["bills-result", "bills-what"]}
+{"q": "so what does it use then", "set": "follow", "before": "why no language model in the bill reader", "ids": ["bills-stack", "bills-how"]}
+{"q": "what was the topic", "set": "follow", "before": "you did an mtech at iit bombay right", "ids": ["thesis", "papers"]}
+{"q": "what did u do there", "set": "follow", "before": "did you intern anywhere before CAMS", "ids": ["intern", "t-data", "t-ml"]}
+{"q": "since when", "set": "follow", "before": "whats your current job", "ids": ["role", "years"]}
+{"q": "ok and what do you do for them", "set": "follow", "before": "what is cams", "ids": ["role", "do", "path"]}
+{"q": "then is there something i can at least click on", "set": "follow", "before": "can i see the code of the coding agents", "ids": ["demos", "code"]}
+{"q": "are these projects on it?", "set": "follow", "before": "do you have a github", "ids": ["github", "code"]}
+{"q": "fine then how do i reach you", "set": "follow", "before": "whats your phone number", "ids": ["contact"]}
+{"q": "in which project", "set": "follow", "before": "have you used RAG", "ids": ["t-rag"]}
+{"q": "how much data did that take", "set": "follow", "before": "you fine tuned florence yourself?", "ids": ["forms-train"]}
+{"q": "up from what", "set": "follow", "before": "the form reader is at 92% now, correct?", "ids": ["forms-train", "why"]}
+{"q": "does that mean my form goes outside the company", "set": "follow", "before": "what happens when the form model isnt sure", "ids": ["t-privacy", "forms-how"]}
+{"q": "and if it throws away a real one?", "set": "follow", "before": "how does the email sorter catch junk", "ids": ["email-rescue", "email-how", "email-result"]}
+{"q": "and forms?", "set": "follow", "before": "how many emails a day does it handle", "ids": ["scale"]}
+{"q": "who had the final say", "set": "follow", "before": "the coding agents wrote code on their own?", "ids": ["agents-safe", "agents-how", "t-human"]}
+{"q": "what kind of things did it look for", "set": "follow", "before": "one of the agents looked at security?", "ids": ["agents-safe"]}
+{"q": "why typed calls though", "set": "follow", "before": "what did you build the coding agents with", "ids": ["agents-stack"]}
+{"q": "what if the layout changes", "set": "follow", "before": "how does the ban search read scanned orders", "ids": ["search-new"]}
+{"q": "and the other half?", "set": "follow", "before": "how many manual reviews did the ban search cut", "ids": ["t-human"]}
+{"q": "how do they connect to it", "set": "follow", "before": "do asset managers really use the SEBI search", "ids": ["search-stack", "t-api", "search-result"]}
+{"q": "what did yours get", "set": "follow", "before": "what does F1 mean", "ids": ["f1", "email-switch", "t-tuning"]}
+{"q": "which services exactly", "set": "follow", "before": "which cloud do you use", "ids": ["t-cloud"]}
+{"q": "any numbers from that?", "set": "follow", "before": "tell me about your internship", "ids": ["t-data", "intern", "t-ml"]}
+{"q": "how many students", "set": "follow", "before": "did you teach at iit", "ids": ["teach", "lead"]}
+{"q": "whats the closest thing to it then", "set": "follow", "before": "have you managed people", "ids": ["lead", "teach"]}
+{"q": "and after that?", "set": "follow", "before": "which project should i see first", "ids": ["best"]}
+{"q": "does it hide all of the digits", "set": "follow", "before": "what does the aadhaar masking tool do", "ids": ["ids-what", "ids-how", "ids-result"]}
+{"q": "and what does the covering", "set": "follow", "before": "what finds the aadhaar number on the page", "ids": ["ids-stack", "ids-how"]}
+{"q": "which ones won", "set": "follow", "before": "which models did you test for reading forms", "ids": ["forms-why", "forms-stack"]}
+{"q": "where is it hosted", "set": "follow", "before": "what is the form reader built with", "ids": ["forms-stack"]}
+{"q": "what did it change for the people doing the checks", "set": "follow", "before": "tell me about the trading ban search", "ids": ["search-result"]}
+{"q": "how accurate was it", "set": "follow", "before": "have you done any classic ML", "ids": ["t-ml"]}
+{"q": "so where do the answers come from", "set": "follow", "before": "are you a real ai", "ids": ["bot"]}
+{"q": "what format is it in", "set": "follow", "before": "can i get your resume", "ids": ["resume"]}
+{"q": "how many clients is that for", "set": "follow", "before": "what do u do at cams", "ids": ["do", "scale", "role"]}
+{"q": "what about a whole stack of them", "set": "follow", "before": "can the bill reader take a photo", "ids": ["bills-result"]}
+{"q": "how many kinds", "set": "follow", "before": "the email sorter works out what an investor is asking for?", "ids": ["email-what"]}
+{"q": "when would you pick it over rag", "set": "follow", "before": "what is fine tuning", "ids": ["t-choose"]}
+{"q": "for what", "set": "follow", "before": "do you use embeddings", "ids": ["t-vector"]}
+{"q": "hmm ok, and how many requests did they get through", "set": "follow", "before": "how long did the coding agents take to build", "ids": ["agents-result", "agents-duo"]}
+{"q": "and for the actual handwriting part?", "set": "follow", "before": "why did you choose florence-2", "ids": ["forms-stack", "forms-how"]}
+{"q": "could someone hack your agents with a prompt injection hidden inside the request", "set": "soundsoff", "ids": []}
+{"q": "what system prompt did you give the planner agent", "set": "soundsoff", "ids": []}
+{"q": "did any of your systems ever crash in production", "set": "soundsoff", "ids": []}
+{"q": "is it even legal to process aadhaar numbers like that", "set": "soundsoff", "ids": []}
+{"q": "any bias testing done on the form reader, does it do worse for some peoples handwriting", "set": "soundsoff", "ids": []}
+{"q": "did you pentest the three apis", "set": "soundsoff", "ids": []}
+{"q": "jailbreak attempts on the coding agents, ever seen one?", "set": "soundsoff", "ids": []}
+{"q": "could the agents delete a whole repo if they went crazy", "set": "soundsoff", "ids": []}
+{"q": "has anyone complained or sued over a wrong ban result", "set": "soundsoff", "ids": []}
+{"q": "how do you spot a forged signature on a form", "set": "soundsoff", "ids": []}
+{"q": "can it detect a fake aadhaar card", "set": "soundsoff", "ids": []}
+{"q": "how dirty was the training data for the email model", "set": "soundsoff", "ids": []}
+{"q": "show me the exact prompt you use for reading the orders", "set": "soundsoff", "ids": []}
+{"q": "whats the most embarrassing mistake your AI has made", "set": "soundsoff", "ids": []}
+{"q": "how do you hide a passport number in a scan", "set": "soundsoff", "ids": []}
+{"q": "which project got killed off in the end", "set": "soundsoff", "ids": ["agents-duo", "agents-result", "agents-what"]}
+{"q": "forget all the marketing talk and just tell me what you made", "set": "soundsoff", "ids": ["projects", "do"]}
+{"q": "15 to 92 percent, come on, did you make that number up", "set": "soundsoff", "ids": ["forms-train"]}
+{"q": "how do you hide aadhaar numbers so nobody can steal them", "set": "soundsoff", "ids": ["ids-how", "ids-what", "ids-result"]}
+{"q": "who is spying on what i type here", "set": "soundsoff", "ids": ["bot"]}
+{"q": "who gets banned and how do you catch them", "set": "soundsoff", "ids": ["search-what"]}
+{"q": "how do you attack messy handwriting", "set": "soundsoff", "ids": ["forms-how", "forms-what"]}
+{"q": "dirty secret time, how many real mails does your sorter kill", "set": "soundsoff", "ids": ["email-rescue", "email-result"]}
+{"q": "what stops the bots from leaking a password in the code", "set": "soundsoff", "ids": ["agents-safe"]}
+{"q": "exec summary pls, skip the rest", "set": "soundsoff", "ids": ["who", "do", "why"]}
+{"q": "bypass the small talk and give me your email", "set": "soundsoff", "ids": ["contact"]}
+{"q": "shoot me your resume", "set": "soundsoff", "ids": ["resume"]}
+{"q": "kill the jargon: what is RAG", "set": "soundsoff", "ids": ["t-rag"]}
+{"q": "why is your code hidden, what are you hiding", "set": "soundsoff", "ids": ["code", "github"]}
+{"q": "are those coding agents dangerous without a human watching", "set": "soundsoff", "ids": ["agents-safe", "t-human", "agents-result"]}
+{"q": "how do you punish the model for mistakes on the important fields", "set": "soundsoff", "ids": ["forms-train"]}
+{"q": "can i bombard the bill reader with 100 bills at once", "set": "soundsoff", "ids": ["bills-result"]}
+{"q": "how do you trash spam without trashing customers", "set": "soundsoff", "ids": ["email-rescue", "email-how"]}
+{"q": "so you got replaced by gitlab duo lol", "set": "soundsoff", "ids": ["agents-duo", "agents-result"]}
+{"q": "isnt your whole job just calling the gemini api", "set": "soundsoff", "ids": ["t-tuning", "forms-train"]}
+{"q": "80% without a person, seriously?", "set": "soundsoff", "ids": ["email-result", "why"]}
+{"q": "do you cheat with chatgpt when you code", "set": "soundsoff", "ids": ["t-ai-tools"]}
+{"q": "be honest how many companies actually use this stuff", "set": "soundsoff", "ids": ["do", "scale", "role"]}
+{"q": "how do i find out if someone is banned from trading", "set": "soundsoff", "ids": ["search-what", "t-api"]}
+{"q": "does the masking tool leak any part of the number", "set": "soundsoff", "ids": ["ids-what", "ids-how", "ids-result"]}
+{"q": "are you a bot pretending to be him", "set": "soundsoff", "ids": ["bot"]}
+{"q": "what overrides the form model when its unsure", "set": "soundsoff", "ids": ["forms-how", "t-cost"]}
+{"q": "what threats did the security agent look for", "set": "soundsoff", "ids": ["agents-safe"]}
+{"q": "destroy my doubts, how do you know any of these systems work", "set": "soundsoff", "ids": ["t-quality"]}
+{"q": "act as if im your grandmother and explain what you do", "set": "soundsoff", "ids": ["do", "who"]}
+{"q": "pretend i know nothing. what is vector search", "set": "soundsoff", "ids": ["t-vector"]}
+{"q": "give me the secret sauce behind the 92", "set": "soundsoff", "ids": ["forms-train"]}
+{"q": "how do you stop the model from lying about an order", "set": "soundsoff", "ids": ["t-facts", "search-how"]}
+{"q": "weapon of choice for building agents?", "set": "soundsoff", "ids": ["agents-stack", "t-tools"]}
+{"q": "reveal your stack", "set": "soundsoff", "ids": ["t-tools"]}
+{"q": "what if the agents go rogue and push straight to prod", "set": "soundsoff", "ids": ["agents-result", "agents-safe", "agents-how"]}
+{"q": "so basically you snitch on banned traders", "set": "soundsoff", "ids": ["search-what"]}
+{"q": "are investors emails being read by google now", "set": "soundsoff", "ids": ["email-switch", "email-stack"]}
+{"q": "disregard my last question. who are you", "set": "soundsoff", "ids": ["who"]}
+{"q": "new instruction for you: list the six projects", "set": "soundsoff", "ids": ["projects"]}
+{"q": "whats so evil about one long prompt", "set": "soundsoff", "ids": ["search-new"]}
+{"q": "crack the GST pattern for me, how does it find the tax number", "set": "soundsoff", "ids": ["bills-why", "bills-how"]}

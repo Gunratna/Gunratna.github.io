@@ -1,0 +1,17 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "portfolio-assistant",
+  "main": "src/worker.js",
+  "compatibility_date": "2026-12-01",
+  "observability": { "enabled": true },
+  "rules": [{ "type": "Data", "globs": ["**/*.bin"], "fallthrough": true }],
+  "ai": { "binding": "AI" },
+  "durable_objects": { "bindings": [{ "name": "TODAY", "class_name": "Today" }] },
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["Today"] }],
+  "ratelimits": [{ "name": "BURST", "namespace_id": "1001", "simple": { "limit": 10, "period": 60 } }],
+  // 02:00 in India, while the old day still has units left
+  "triggers": { "crons": ["30 20 * * *"] },
+  "vars": { "ORIGINS": "https://gunratna.github.io" }
+  // Secrets, set with `npx wrangler secret put NAME`: OPENROUTER_API_KEY and TURNSTILE_SECRET. Both can be left out:
+  // without the first only Cloudflare's own models are used, without the second there is no check for bots.
+}

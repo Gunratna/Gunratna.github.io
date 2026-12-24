@@ -1,0 +1,1456 @@
+[
+{
+"q": "How do I try every combination of settings to tune a model?",
+"want": [
+"sc-f71e788538",
+"sc-9ae67c2862",
+"sc-8a0de73d8b",
+"sc-2418b12abb",
+"sc-c877389e61",
+"sc-186a21a996",
+"sc-688826ae42",
+"sc-82cd1548c3",
+"sc-4728fa4c8d",
+"sc-c9181ef122",
+"sc-9703d39c33",
+"sc-7f01f6ef0d",
+"sc-431810480b"
+],
+"set": "dev"
+},
+{
+"q": "What is a team of AI agents that solve things together?",
+"want": [
+"op-2d13f83c7b",
+"op-36b92aa47a",
+"op-e15867a4c2",
+"op-66c9665817",
+"op-6ea481b8b4",
+"op-4966738cb4",
+"op-9730b7784d",
+"op-a13f38b37f",
+"nt-fa33a7f608",
+"nt-8df4e3709a"
+],
+"set": "test"
+},
+{
+"q": "How do I know if my clusters are any good?",
+"want": [
+"sc-af6d8428cc",
+"sc-e2465c8f91",
+"sc-37ce947784",
+"sc-80e34feeba",
+"sc-1197247b09",
+"sc-2f4be982ff",
+"sc-af0540f7a9",
+"sc-98cd8229a7",
+"sc-9a052ced8b",
+"sc-224d8c2e70",
+"sc-215dbfa326",
+"sc-8b63cc86af",
+"sc-04000470a4",
+"sc-a6c222bd73",
+"sc-d72f61467f",
+"sc-76abd469b0",
+"sc-ef37724c4c",
+"sc-8b63d6eb88",
+"sc-a3fb7cc5b3",
+"sc-10d36fa5cb",
+"sc-ead2a468cd",
+"sc-b9b0e28434",
+"sc-9c850e3612",
+"sc-467339e5c1",
+"sc-592b7d1a0d",
+"sc-c1af5b2bfc",
+"sc-c581b359ca"
+],
+"set": "dev"
+},
+{
+"q": "What do vector databases actually store?",
+"want": [
+"nt-7d83b7109b",
+"nt-8abf4be66a"
+],
+"set": "test"
+},
+{
+"q": "Why should I scale my features before training?",
+"want": [
+"sc-ff6424445f",
+"sc-b954908d62",
+"sc-a8099829d2",
+"sc-11d5afc905",
+"sc-d4d9dbb664",
+"sc-fbc7f3b250",
+"sc-841c22477f",
+"sc-795b8d6cc6",
+"sc-8a93959cef"
+],
+"set": "test"
+},
+{
+"q": "Which way does training go when it only looks at a few examples at a time?",
+"want": [
+"sc-9e41037cc9",
+"sc-ca22629169",
+"sc-36d25f21c5",
+"sc-3cbab90602",
+"sc-c76ef8e915",
+"sc-7e566bfefc",
+"sc-91e6dd855e",
+"sc-c31eaf282a",
+"sc-0e531eef1b",
+"sc-78bc4bbe8f",
+"sc-eb8cc51d8e",
+"sc-facacecd6f",
+"sc-8b65d42c2b",
+"sc-8c00ce6604",
+"sc-91e736c416",
+"sc-26e2b427b2",
+"nt-fb4632fd24",
+"nt-23668ef34d",
+"nt-7241f9e074",
+"nt-272dc6154c"
+],
+"set": "dev"
+},
+{
+"q": "Can fine-tuning make a model worse?",
+"want": [
+"nt-9463791622",
+"nt-86b9a0cbc7",
+"nt-c9cefbb8c7"
+],
+"set": "test"
+},
+{
+"q": "What does the temperature setting change in the output?",
+"want": [
+"nt-21ae223baa",
+"nt-2d17d5e4dc"
+],
+"set": "dev"
+},
+{
+"q": "What is an LSTM and why was it made?",
+"want": [
+"nt-6d1b6d6032",
+"nt-163a0104ce",
+"nt-b5674a88e7"
+],
+"set": "test"
+},
+{
+"q": "How can AI make pictures faster by working on a smaller version?",
+"want": [
+"nt-5b60b4b542",
+"nt-71989bc9ee",
+"nt-a1db6fcd47"
+],
+"set": "test"
+},
+{
+"q": "Can a tool ask the user a question in the middle of its work?",
+"want": [
+"mc-f0df05677b",
+"mc-5cbcf3c3b4",
+"mc-6f4a3bbd36",
+"mc-9632dce5e1",
+"mc-59432f712a",
+"mc-80819a7c03",
+"mc-7090b1eb8f",
+"mc-d5c94586bf",
+"mc-edf3e122aa",
+"mc-1f36f72f79",
+"mc-c970343331",
+"mc-fcaee25489"
+],
+"set": "dev"
+},
+{
+"q": "Why would you train on data a computer made up?",
+"want": [
+"nt-4f22bf25a5",
+"nt-5cd22c20ef",
+"nt-0366493b61"
+],
+"set": "test"
+},
+{
+"q": "How much text can a model read at once?",
+"want": [
+"nt-4ba0a6807e",
+"nt-b8c573095e",
+"nt-4d73ebabbc"
+],
+"set": "dev"
+},
+{
+"q": "How do two networks compete to make fake photos?",
+"want": [
+"nt-f67f6d947e",
+"nt-659feb5bde",
+"nt-519cdaf8b3"
+],
+"set": "test"
+},
+{
+"q": "How are big language models trained, step by step?",
+"want": [
+"nt-ecfcafb79b",
+"nt-bb4fdc84bb",
+"nt-69662be7c9"
+],
+"set": "test"
+},
+{
+"q": "How do you score a list of search results when order matters?",
+"want": [
+"sc-dfeb618205",
+"sc-835c758480",
+"sc-02e1aebe24",
+"sc-70bbe55bd9",
+"sc-7fb3966b6f",
+"sc-21cd7b849c",
+"nt-d63128b4aa",
+"nt-44f905f8f4",
+"nt-0303a79b5e"
+],
+"set": "dev"
+},
+{
+"q": "What is it called when someone hides instructions in text to fool a chatbot?",
+"want": [
+"nt-43be3bc6c9",
+"nt-488dff0dd0",
+"nt-38ac672e59",
+"nt-c6f8bb9e6f",
+"nt-6585fda7f1",
+"nt-b57597cdcb"
+],
+"set": "test"
+},
+{
+"q": "Where is learning by reward used in real life?",
+"want": [
+"nt-f3d6f91480",
+"nt-88ef96645d",
+"nt-49cf66284c"
+],
+"set": "dev"
+},
+{
+"q": "How do you check that an answer sticks to the documents it was given?",
+"want": [
+"ra-2aec269763",
+"ra-31e6c16015",
+"ra-7418624c56",
+"ra-8f56bf0abc",
+"ra-42caab8247",
+"ra-da36951a05",
+"nt-fd4a7d1b2d",
+"nt-e5222095bb",
+"nt-9e5bc25db2",
+"nt-6dbf0b99d2",
+"nt-03ed592193",
+"nt-dbaf9e552b",
+"nt-91a29b1d10",
+"nt-e47b72f7e6"
+],
+"set": "test"
+},
+{
+"q": "What formula do search engines use to match keywords?",
+"want": [
+"nt-1618e4383c",
+"nt-a83cec22a5",
+"nt-7073c99126"
+],
+"set": "test"
+},
+{
+"q": "Why does ChatGPT make things up?",
+"want": [
+"nt-fd4a7d1b2d",
+"nt-e5222095bb",
+"nt-9e5bc25db2",
+"nt-6dbf0b99d2"
+],
+"set": "dev"
+},
+{
+"q": "How should I word a prompt to get better answers?",
+"want": [
+"ra-8621d42386",
+"ra-7c0ae675d3",
+"ra-be334b0acc",
+"ra-0566407ac8",
+"nt-86151b7707",
+"nt-e80f98c5d0",
+"nt-56c1bfe741"
+],
+"set": "test"
+},
+{
+"q": "How can I spot data points that don't belong?",
+"want": [
+"sc-f4bd49dd31",
+"sc-2451cb6cff",
+"sc-3fa60b5969",
+"sc-3aba9c608b",
+"sc-bcdeaac761",
+"sc-a537e6e15e",
+"sc-e087cccba4",
+"sc-bfc32986e0",
+"sc-6328b9f131",
+"sc-74e20e4544",
+"sc-4c6a5dd9de",
+"sc-2a20c27e0e",
+"sc-4b9aa03afc",
+"sc-f39d04d415",
+"sc-0939a8d5c2",
+"sc-0df27c9901"
+],
+"set": "dev"
+},
+{
+"q": "What is a graph of facts about people and places?",
+"want": [
+"nt-459c60342a",
+"nt-b71fa3028b"
+],
+"set": "test"
+},
+{
+"q": "Why do image networks reuse the same filter everywhere?",
+"want": [
+"nt-814a396943",
+"nt-b2cb36d6d9",
+"nt-31fb8fa9ce"
+],
+"set": "test"
+},
+{
+"q": "How does HNSW find close vectors without checking all of them?",
+"want": [
+"nt-c1f67f1456",
+"nt-106b1ebd46",
+"nt-26d40bb1d8"
+],
+"set": "dev"
+},
+{
+"q": "How do I measure if a reply really answers the question?",
+"want": [
+"ra-c3e744e1af",
+"ra-01bf0a1538"
+],
+"set": "test"
+},
+{
+"q": "What is the difference between self-attention and cross-attention?",
+"want": [
+"nt-564996666b",
+"nt-9b0b198022",
+"nt-0bd73b2de2",
+"nt-d124bc8845",
+"nt-ff70073acd",
+"nt-2ddddedd7e",
+"nt-e9b7b54dd7"
+],
+"set": "dev"
+},
+{
+"q": "Is there a complete fix for prompt injection?",
+"want": [
+"nt-43be3bc6c9",
+"nt-488dff0dd0",
+"nt-38ac672e59",
+"nt-c6f8bb9e6f",
+"nt-6585fda7f1",
+"nt-b57597cdcb"
+],
+"set": "test"
+},
+{
+"q": "Why do models forget things in the middle of long inputs?",
+"want": [
+"nt-4ba0a6807e",
+"nt-b8c573095e",
+"nt-4d73ebabbc"
+],
+"set": "test"
+},
+{
+"q": "How do they teach a model to think before it answers?",
+"want": [
+"nt-631ee7ecde",
+"nt-1de2fa8370",
+"nt-55989a3411",
+"nt-16d5489fd0"
+],
+"set": "dev"
+},
+{
+"q": "What happens when you store weights with 8 bits?",
+"want": [
+"vl-9c77b79b54",
+"vl-cb45293fbb",
+"vl-4bd73965c1",
+"vl-93b904f44a",
+"vl-42cfb98ac5",
+"vl-ee6e0fd5c0",
+"vl-9a1eae8cc9",
+"vl-e2ad99016a",
+"vl-4a19895c85",
+"vl-580b6c32aa",
+"vl-3f48d6ac79",
+"nt-d284a45afb",
+"nt-4eec9792c6",
+"nt-79b0ef7a51"
+],
+"set": "test"
+},
+{
+"q": "What are spans and traces in an agent run?",
+"want": [
+"op-1fbaa568a4",
+"op-d8849eab80",
+"op-64cd3b8914",
+"op-f93fe8ed6d",
+"op-4ab2269b98",
+"op-74dd25c264",
+"op-d6fc759dce",
+"op-00c824d318",
+"op-9f4bfce6ef",
+"op-387457282d"
+],
+"set": "dev"
+},
+{
+"q": "How do I check user input before an agent spends money on it?",
+"want": [
+"op-54f1df9646",
+"op-5daea86637",
+"op-8058e51dce",
+"op-193e476623",
+"op-bc670f2dfe",
+"op-ed8910b4b8",
+"op-3f5a349185",
+"op-88a3cff0e5",
+"op-79fea00333",
+"op-2b0bf343d5",
+"op-ba45467c5c",
+"op-a0424b7d99",
+"op-cdfb79fbbb",
+"op-2c9c6a3aa3",
+"nt-c6f8bb9e6f",
+"nt-6585fda7f1",
+"nt-b57597cdcb"
+],
+"set": "test"
+},
+{
+"q": "How does one agent pass the conversation to another?",
+"want": [
+"op-effdb74eb8",
+"op-7bad433f62",
+"op-319f19c6eb",
+"op-f0afa546a9",
+"op-ab6ed78233",
+"op-cba12147f2",
+"op-2be585055a",
+"op-f299d62a82",
+"op-377230e355",
+"op-3f5a349185",
+"op-2d13f83c7b",
+"op-36b92aa47a",
+"op-e15867a4c2",
+"op-66c9665817",
+"op-6ea481b8b4",
+"op-4966738cb4",
+"op-9730b7784d",
+"op-a13f38b37f"
+],
+"set": "test"
+},
+{
+"q": "How do you count mistakes in speech to text?",
+"want": [
+"nt-7323a299a3",
+"nt-0579413975",
+"nt-50bc69a694"
+],
+"set": "dev"
+},
+{
+"q": "Why does a small model learn better from a big model's probabilities than from the right answers?",
+"want": [
+"nt-3e9294bc53",
+"nt-37032b6369",
+"nt-cd8a6f8ba4"
+],
+"set": "test"
+},
+{
+"q": "Which naive Bayes works when one class is much bigger?",
+"want": [
+"sc-1f23409435"
+],
+"set": "dev"
+},
+{
+"q": "How do I turn a list of scores into probabilities?",
+"want": [
+"sc-e3eceb0f81",
+"sc-68d786a9b7",
+"sc-7fdcbabc8d",
+"sc-9bffff231b",
+"sc-9c9f105e2c",
+"sc-c5fe4355f1",
+"sc-bf15ba4cad",
+"sc-bb5cc4d11e",
+"sc-02fc24f115",
+"sc-3fb576c3a8",
+"sc-d2cedf011d",
+"sc-210905a8b4",
+"sc-e4eaa0d6ec",
+"nt-21ae223baa",
+"nt-2d17d5e4dc"
+],
+"set": "test"
+},
+{
+"q": "What changed in 2017 that made modern language models possible?",
+"want": [
+"nt-ac08c0b2fa",
+"nt-b92819b6b3",
+"nt-aa0b08c10c",
+"nt-0a3c556a99"
+],
+"set": "test"
+},
+{
+"q": "What is a foundation model?",
+"want": [
+"nt-f64273882f",
+"nt-4a18ba6096"
+],
+"set": "dev"
+},
+{
+"q": "What do I do with missing values in my table?",
+"want": [
+"sc-26694b3223",
+"sc-59a223e5a1",
+"sc-febb543b2b",
+"sc-f6ecc59592",
+"sc-af533a492b",
+"sc-d78d95d473",
+"sc-3a771442a0",
+"sc-122d1e5c69",
+"sc-817cbfc410",
+"sc-3e3e12caff",
+"sc-7c00160f7b",
+"sc-bddc19140b",
+"sc-9467939e2d",
+"sc-877078ce8e"
+],
+"set": "test"
+},
+{
+"q": "What makes an AI agent different from a chatbot?",
+"want": [
+"nt-a84fd3ec10",
+"nt-6a1b37cab8",
+"nt-a2fb59f0c2"
+],
+"set": "dev"
+},
+{
+"q": "What is Mamba and how does it differ from a transformer?",
+"want": [
+"vl-7aa19bfc0b",
+"vl-e09988ab20",
+"vl-19e242d781",
+"vl-c65af23f8e",
+"nt-576c43d31f",
+"nt-86487bcd6b"
+],
+"set": "test"
+},
+{
+"q": "Which clustering method finds odd shapes and marks noise?",
+"want": [
+"sc-582580228c",
+"sc-dce30a3ac4",
+"sc-1ae2427df2",
+"sc-b8874b1ad3",
+"sc-ae3527cc80",
+"sc-33dd639059",
+"sc-2711387944",
+"sc-164ef57b4f",
+"sc-71e2c8a90b"
+],
+"set": "test"
+},
+{
+"q": "What can go wrong when AI agents act on their own?",
+"want": [
+"nt-a84fd3ec10",
+"nt-6a1b37cab8",
+"nt-a2fb59f0c2",
+"nt-46e7fe76a2",
+"nt-cf775fce00",
+"nt-33d94379f1"
+],
+"set": "dev"
+},
+{
+"q": "How does Netflix-style recommending work?",
+"want": [
+"nt-c6c29bf63f",
+"nt-a1041d423c",
+"nt-b9b1007e7f"
+],
+"set": "test"
+},
+{
+"q": "Why can one vector per word be a problem?",
+"want": [
+"nt-f3ab4ced1e",
+"nt-871ac40fe6",
+"nt-fd991442b2"
+],
+"set": "dev"
+},
+{
+"q": "What does context recall tell you?",
+"want": [
+"ra-37e90496a3",
+"ra-00c13347b7",
+"ra-97e37052ba",
+"ra-8e1b91b135"
+],
+"set": "test"
+},
+{
+"q": "How do I force a model to answer in valid JSON?",
+"want": [
+"vl-2e28d5947e",
+"vl-182103bfa9",
+"vl-0670f4fe9e",
+"vl-b65957eb62",
+"vl-2392d6c211",
+"vl-301e5c8f27",
+"vl-e662f3a04a",
+"vl-09a4bd6f97",
+"vl-e3ecfe79c1",
+"mc-a911aa6334",
+"mc-1069ee9afc",
+"mc-a092212d4b",
+"mc-1d09813966",
+"mc-de9347431e",
+"mc-fc4d67bf7f",
+"mc-f3946185e6",
+"mc-fe72570380",
+"mc-8ddfbf490d",
+"mc-82ac57e2ea",
+"mc-105487a8b4"
+],
+"set": "test"
+},
+{
+"q": "What are the risks of training only on artificial examples?",
+"want": [
+"nt-4f22bf25a5",
+"nt-5cd22c20ef",
+"nt-0366493b61"
+],
+"set": "dev"
+},
+{
+"q": "How do you squeeze a whole sentence into one list of numbers?",
+"want": [
+"nt-08d9cb8905",
+"nt-b9cf6ca32a",
+"nt-c5d714c16d"
+],
+"set": "test"
+},
+{
+"q": "Does K-means always find the best answer?",
+"want": [
+"sc-c620688db9",
+"sc-23b6a36b12",
+"sc-36f81d298f",
+"sc-a7caf4d4bc",
+"sc-ea65a0ac81",
+"sc-9b4dce48aa",
+"sc-18cee7ae96",
+"sc-5a4350f17a",
+"sc-ca3b88ee24",
+"sc-71b146f0d9"
+],
+"set": "dev"
+},
+{
+"q": "What does attention do, in plain words?",
+"want": [
+"nt-564996666b",
+"nt-9b0b198022",
+"nt-0bd73b2de2",
+"nt-d124bc8845",
+"nt-ff70073acd",
+"nt-2ddddedd7e",
+"nt-e9b7b54dd7"
+],
+"set": "test"
+},
+{
+"q": "Why do some tokenizers work on bytes?",
+"want": [
+"nt-f3ac51cbb7",
+"nt-852140705e",
+"nt-9a943c81dd"
+],
+"set": "test"
+},
+{
+"q": "How did a model learn to match photos with captions?",
+"want": [
+"nt-0f22e6eaef",
+"nt-802f3c6729",
+"nt-0395a195cc",
+"nt-5b9b0afbce"
+],
+"set": "dev"
+},
+{
+"q": "When should I pick a support vector machine?",
+"want": [
+"sc-5ee3e0ede9",
+"sc-1808d11827",
+"sc-d83525d344",
+"sc-44a37f1257",
+"sc-fe90c61509",
+"sc-b082d4372e",
+"sc-5f892e33da",
+"sc-0cc4ad8b5e",
+"sc-0e1711c1fd",
+"sc-b39d7657ef",
+"sc-b0f10369de",
+"sc-0de5c57197",
+"sc-b446c6a2bd",
+"sc-577077e1e5"
+],
+"set": "test"
+},
+{
+"q": "Top-k or top-p, what is the difference?",
+"want": [
+"nt-3747ec3959",
+"nt-0d24c6ab49",
+"nt-bb30897dee"
+],
+"set": "dev"
+},
+{
+"q": "Can a person approve an agent's action before it happens?",
+"want": [
+"op-eb58a1e95c",
+"op-42189a6ba3",
+"op-8fdee45f0c",
+"op-0de71427bd",
+"op-964d969b60",
+"op-e8c9b7e53e",
+"op-c81c0dd308",
+"op-987a13be6f",
+"op-d7ff01c479",
+"op-2b967d8be8",
+"op-3d91fc03fe",
+"op-331da0b66f",
+"op-d4efd6a607",
+"op-197bb48711",
+"op-d0357be3f5"
+],
+"set": "test"
+},
+{
+"q": "How can a model learn from data nobody labelled?",
+"want": [
+"sc-8629fdc365",
+"sc-86fa905c64",
+"sc-2ec7622e96",
+"sc-e8e1a80bd0",
+"sc-e557986149",
+"nt-cb1265fc26",
+"nt-ae5ddeb17c"
+],
+"set": "test"
+},
+{
+"q": "How do I test a model when rows from the same person repeat?",
+"want": [
+"sc-192af3e387",
+"sc-2900f83b12",
+"sc-d526199fda",
+"sc-715fca2bb0",
+"sc-fc60ace896"
+],
+"set": "dev"
+},
+{
+"q": "Why freeze some layers when fine-tuning?",
+"want": [
+"nt-9463791622",
+"nt-86b9a0cbc7",
+"nt-c9cefbb8c7",
+"nt-b2e83b56a0",
+"nt-dc025f2184"
+],
+"set": "test"
+},
+{
+"q": "What happens to the words \"the\" and \"of\" in text features?",
+"want": [
+"sc-a48fcca14f",
+"sc-3f279ce984"
+],
+"set": "dev"
+},
+{
+"q": "Do we know why batch norm helps?",
+"want": [
+"nt-15e5475af7",
+"nt-f4f780013f"
+],
+"set": "test"
+},
+{
+"q": "Why is it hard to supervise very capable AI?",
+"want": [
+"nt-46e7fe76a2",
+"nt-cf775fce00",
+"nt-33d94379f1"
+],
+"set": "test"
+},
+{
+"q": "How do teams notice that a live model is getting worse over time?",
+"want": [
+"nt-872e4b5eba",
+"nt-0a6507cf73",
+"nt-4b729af41a",
+"nt-46412c2a8a"
+],
+"set": "dev"
+},
+{
+"q": "Why was attention invented in the first place?",
+"want": [
+"nt-564996666b",
+"nt-9b0b198022",
+"nt-0bd73b2de2",
+"nt-d124bc8845",
+"nt-ff70073acd",
+"nt-2ddddedd7e",
+"nt-e9b7b54dd7"
+],
+"set": "test"
+},
+{
+"q": "How can people understand why a black box decided something?",
+"want": [
+"sc-29c569251c",
+"sc-4e23a07fd2",
+"sc-35025a1c21",
+"sc-145bfabd8a",
+"sc-8e55b3e3bc",
+"sc-d05f12c29e",
+"sc-f08a13ff07",
+"sc-b99d9f189b",
+"sc-0c11942dd6",
+"sc-f31081735c",
+"nt-26d2c4471b",
+"nt-fca3fd1df2",
+"nt-2ed7251b18"
+],
+"set": "dev"
+},
+{
+"q": "What is LoRA?",
+"want": [
+"vl-11e260b10c",
+"vl-0626782cb8",
+"vl-6ca76a5aa2",
+"nt-6c3212e1fd",
+"nt-46a2c60976"
+],
+"set": "test"
+},
+{
+"q": "How can a server share work between requests that start with the same text?",
+"want": [
+"vl-12d5191265",
+"vl-7c3d0083e0",
+"vl-64808e57cc",
+"vl-6506295e9b",
+"vl-79975c13b4",
+"vl-9446994bfa",
+"vl-90e5a6f6f2",
+"vl-1901f7dfe5",
+"vl-4569a88de4",
+"vl-98022f79fa",
+"vl-3d3e888ca2",
+"vl-5179d29aee",
+"vl-b2e327f819",
+"vl-75b4974a6a",
+"vl-7aa19bfc0b",
+"vl-e09988ab20",
+"vl-19e242d781",
+"vl-c65af23f8e",
+"vl-64308c12e6"
+],
+"set": "test"
+},
+{
+"q": "What is a KV cache?",
+"want": [
+"vl-12d5191265",
+"vl-7c3d0083e0",
+"vl-64808e57cc",
+"vl-6506295e9b",
+"vl-79975c13b4",
+"vl-9446994bfa",
+"vl-90e5a6f6f2",
+"vl-1901f7dfe5",
+"vl-4569a88de4",
+"vl-98022f79fa",
+"vl-3d3e888ca2",
+"vl-5179d29aee",
+"vl-b2e327f819",
+"vl-75b4974a6a",
+"vl-7aa19bfc0b",
+"vl-e09988ab20",
+"vl-19e242d781",
+"vl-c65af23f8e",
+"vl-64308c12e6",
+"vl-580b6c32aa",
+"vl-3f48d6ac79"
+],
+"set": "dev"
+},
+{
+"q": "What are precision and recall?",
+"want": [
+"sc-a456ac53fe",
+"sc-aa6448fc27",
+"sc-9cd00f8e47",
+"sc-daa828430e",
+"sc-49206ba650",
+"sc-835c758480"
+],
+"set": "test"
+},
+{
+"q": "How do random forests work?",
+"want": [
+"sc-49ba360c80",
+"sc-ff6992604b",
+"sc-8fc2405d4c",
+"sc-f711dc9682",
+"sc-fc0912fc2a",
+"sc-71e259a978",
+"sc-55c0eebe74",
+"sc-a2943cdb0c",
+"sc-95603634f0",
+"sc-7b6b7b2a12",
+"sc-6fa8d0023c",
+"sc-859dd7f36b",
+"sc-a87aabb60c",
+"sc-e2f355e1bd",
+"sc-cd57e6e503",
+"sc-c2c9979e8b",
+"sc-3cdc1a9976",
+"sc-ae2ecc4a55",
+"sc-6968891720",
+"sc-d602cd34c3",
+"sc-ea15d9c67a",
+"sc-a2c9a84e6e",
+"sc-850c0a48ea",
+"sc-2efb60bf2b",
+"sc-2faf4e95e2",
+"sc-28fd6e3326",
+"sc-46a78d88ff",
+"sc-5de7a67ecd",
+"sc-99289f3b85",
+"sc-42da001722",
+"sc-b6a7d32374",
+"sc-16f255f2d6",
+"sc-0732cca6c2",
+"sc-c0d39ca1e2",
+"sc-9accb367cd",
+"sc-bdda29b54c",
+"sc-d4ed655862",
+"sc-f3bdfee675",
+"sc-8d15c169d7",
+"sc-8ff955f340",
+"sc-04742e9057",
+"sc-3c837f3cd1"
+],
+"set": "dev"
+},
+{
+"q": "What is gradient boosting?",
+"want": [
+"sc-49ba360c80",
+"sc-ff6992604b",
+"sc-8fc2405d4c",
+"sc-f711dc9682",
+"sc-fc0912fc2a",
+"sc-71e259a978",
+"sc-55c0eebe74",
+"sc-a2943cdb0c",
+"sc-95603634f0",
+"sc-7b6b7b2a12",
+"sc-6fa8d0023c",
+"sc-859dd7f36b",
+"sc-a87aabb60c",
+"sc-e2f355e1bd",
+"sc-cd57e6e503",
+"sc-c2c9979e8b",
+"sc-3cdc1a9976",
+"sc-ae2ecc4a55",
+"sc-6968891720",
+"sc-d602cd34c3",
+"sc-ea15d9c67a",
+"sc-a2c9a84e6e",
+"sc-850c0a48ea",
+"sc-2efb60bf2b",
+"sc-2faf4e95e2",
+"sc-28fd6e3326",
+"sc-46a78d88ff",
+"sc-5de7a67ecd",
+"sc-99289f3b85",
+"sc-42da001722",
+"sc-b6a7d32374",
+"sc-16f255f2d6",
+"sc-0732cca6c2",
+"sc-c0d39ca1e2",
+"sc-9accb367cd",
+"sc-bdda29b54c",
+"sc-d4ed655862",
+"sc-f3bdfee675",
+"sc-8d15c169d7",
+"sc-8ff955f340",
+"sc-04742e9057",
+"sc-3c837f3cd1"
+],
+"set": "test"
+},
+{
+"q": "How does a decision tree choose where to split?",
+"want": [
+"sc-6bde7343b9",
+"sc-c59c2eb473",
+"sc-f2ca82bb00",
+"sc-97964810ae",
+"sc-597030c9f9",
+"sc-d39be604bf",
+"sc-4ddd821568",
+"sc-c70b82ddb0",
+"sc-36fd5d5f0b",
+"sc-baaf3605ca",
+"sc-2cb48874c0",
+"sc-4c28f574b3",
+"sc-d3cc48326a",
+"sc-891867a79b",
+"sc-9dbbb9cd8a",
+"sc-6eb37c8e89",
+"sc-5dd9f27a71",
+"sc-1e2789e2fd",
+"sc-75f6080a01",
+"sc-dfb38d6f71",
+"sc-c301f6580d"
+],
+"set": "test"
+},
+{
+"q": "What is overfitting?",
+"want": [
+"sc-efc95d736d",
+"sc-901c760a21",
+"sc-77f60637ad",
+"sc-d55d708de5",
+"sc-3737a40565",
+"sc-5023c6215e",
+"sc-99d2a1e75e",
+"sc-74746b81f2",
+"sc-8706079ec0",
+"sc-6b582df91d",
+"sc-9f83017123",
+"sc-0496443c4f",
+"sc-8df37b1870",
+"sc-227160a4ab",
+"sc-6b4d5407f5",
+"sc-7b933afe11",
+"sc-18bc6f4533",
+"sc-08553fc43f",
+"sc-1f3d930038",
+"sc-7d4be759fb",
+"sc-f173ddec99",
+"sc-05fcc1b77a",
+"sc-582892ba48",
+"sc-192af3e387",
+"sc-2900f83b12",
+"sc-d526199fda",
+"sc-715fca2bb0",
+"sc-fc60ace896",
+"sc-679d789f33",
+"sc-01bb877488",
+"sc-d5d521a8d5",
+"sc-9fd85b5912",
+"sc-ae892feff3",
+"sc-9e9f1e6c57",
+"sc-84560e4c8d",
+"nt-03a75664d0",
+"nt-863d9150e7",
+"nt-c69fc1356a"
+],
+"set": "dev"
+},
+{
+"q": "What is dropout?",
+"want": [
+"nt-03a75664d0",
+"nt-863d9150e7",
+"nt-c69fc1356a"
+],
+"set": "test"
+},
+{
+"q": "How does MCP let a model use tools?",
+"want": [
+"mc-dde984e98a",
+"mc-1017764540",
+"mc-406bab8fce",
+"mc-48fefaea6f",
+"mc-e603f52114",
+"mc-8f22489ae1",
+"mc-88d12cda34",
+"mc-350b77bcb3",
+"mc-52b2c435cc",
+"mc-74d4d62ae6",
+"mc-9fca9569a6",
+"mc-86b5da6bbd",
+"mc-e220920932",
+"mc-fac7916262",
+"mc-8a5ba7f8c8",
+"mc-63877964c4"
+],
+"set": "dev"
+},
+{
+"q": "Who picks a prompt and who picks a tool in MCP?",
+"want": [
+"mc-e603f52114",
+"mc-8f22489ae1",
+"mc-88d12cda34",
+"mc-350b77bcb3",
+"mc-52b2c435cc",
+"mc-74d4d62ae6",
+"mc-9fca9569a6",
+"mc-86b5da6bbd",
+"mc-e220920932",
+"mc-fac7916262",
+"mc-8a5ba7f8c8",
+"mc-63877964c4",
+"mc-b7be7c3a7f",
+"mc-7c15865b39",
+"mc-bcea44c28e",
+"mc-ee36bac5a1",
+"mc-3d23a5e2ac",
+"mc-34b3ace5b3",
+"mc-49e417542a",
+"mc-2e2425ba3d",
+"mc-ec45e641c2",
+"mc-3d291c849e",
+"mc-78c2a27194",
+"mc-bc345ab6a1",
+"mc-cd5420635c",
+"mc-ead02e52af",
+"mc-17bba35d80"
+],
+"set": "test"
+},
+{
+"q": "What is RAG and why use it?",
+"want": [
+"nt-03ed592193",
+"nt-dbaf9e552b",
+"nt-91a29b1d10",
+"nt-e47b72f7e6"
+],
+"set": "test"
+},
+{
+"q": "What is the point of a reranker?",
+"want": [
+"nt-d63128b4aa",
+"nt-44f905f8f4",
+"nt-0303a79b5e"
+],
+"set": "dev"
+},
+{
+"q": "How do object detectors find things in one look?",
+"want": [
+"nt-17004069eb",
+"nt-2268f6c4c3",
+"nt-cdf9af9261"
+],
+"set": "test"
+},
+{
+"q": "How does a computer read printed text from a scan?",
+"want": [
+"nt-288ff61db5",
+"nt-6d1b151baa",
+"nt-447078ed7f"
+],
+"set": "dev"
+},
+{
+"q": "Can phones train a shared model without sending their data?",
+"want": [
+"nt-df5540c295",
+"nt-ba7bdd89f3",
+"nt-16caedbd81"
+],
+"set": "test"
+},
+{
+"q": "What is the explore or exploit problem?",
+"want": [
+"nt-f169aa4539",
+"nt-3e9e21ac5b",
+"nt-c57a51f350",
+"nt-711cf01feb"
+],
+"set": "test"
+},
+{
+"q": "How does human feedback shape a chatbot?",
+"want": [
+"nt-c22d2c5c8a",
+"nt-5a9908e02f",
+"nt-1f5522eb6b",
+"nt-f11acf9bc9",
+"nt-d7704bf548"
+],
+"set": "dev"
+},
+{
+"q": "How does a network learn from its mistakes?",
+"want": [
+"sc-914e0daece",
+"sc-fc4c086919",
+"sc-8377dbd8ff",
+"sc-373e72480e",
+"sc-61f41627da",
+"sc-464f390b9f",
+"sc-db5dd4e924",
+"sc-4397a79be1",
+"sc-eda2d8f796",
+"sc-e67652646b",
+"sc-fffc754473",
+"nt-99754e26e2",
+"nt-a52acc1ddc",
+"nt-20b8de8c1d",
+"nt-fb4632fd24",
+"nt-23668ef34d",
+"nt-7241f9e074",
+"nt-272dc6154c"
+],
+"set": "test"
+},
+{
+"q": "What is transfer learning?",
+"want": [
+"nt-9463791622",
+"nt-86b9a0cbc7",
+"nt-c9cefbb8c7",
+"nt-b2e83b56a0",
+"nt-dc025f2184"
+],
+"set": "dev"
+},
+{
+"q": "How do I pull names of people and companies out of text?",
+"want": [
+"nt-1ded9572e0",
+"nt-3ed9c90062",
+"nt-2e9e317684"
+],
+"set": "test"
+},
+{
+"q": "What does a mixture of experts do?",
+"want": [
+"vl-5e525cab27",
+"vl-09c08548cd",
+"vl-1ebdc391ad",
+"vl-234629b708",
+"vl-31fbbea1e1",
+"nt-cf99bdaa17",
+"nt-e53d769efd",
+"nt-e535050558",
+"nt-ed66fa3a58"
+],
+"set": "test"
+},
+{
+"q": "How do you test a language model fairly?",
+"want": [
+"ra-f937f512fe",
+"ra-6e915b4145",
+"ra-da10c57e90",
+"ra-603da945ab",
+"ra-2bdd2b5c38",
+"ra-10b579339e",
+"ra-232e34c45a",
+"ra-fecaedde46",
+"ra-ef9475ae0c",
+"ra-49bcf32bf7",
+"ra-f9902a7a3c",
+"ra-8177cd0b49",
+"ra-d113c541fb",
+"ra-8b38734b43",
+"ra-1b65d8d57a",
+"ra-5e9c75e81e",
+"ra-905c039944",
+"ra-8a453501fc",
+"ra-27ed3a6f64",
+"nt-b30c5580b3",
+"nt-752659a1cd",
+"nt-b9b1ec060c"
+],
+"set": "dev"
+},
+{
+"q": "Why split a picture into patches for a transformer?",
+"want": [
+"nt-43d766f3ea",
+"nt-e6e466624e"
+],
+"set": "test"
+},
+{
+"q": "What do activation functions do?",
+"want": [
+"nt-a415ee60af",
+"nt-137e4ce2e5",
+"nt-da8dfe3f13"
+],
+"set": "dev"
+},
+{
+"q": "What does an MLOps team do?",
+"want": [
+"nt-872e4b5eba",
+"nt-0a6507cf73"
+],
+"set": "test"
+},
+{
+"q": "How is search by meaning different from search by words?",
+"want": [
+"nt-7d83b7109b",
+"nt-8abf4be66a",
+"nt-1618e4383c",
+"nt-a83cec22a5",
+"nt-7073c99126",
+"nt-d5d370f903",
+"nt-880e792d0c"
+],
+"set": "test"
+},
+{
+"q": "Why run the prompt part and the writing part on different machines?",
+"want": [
+"vl-92a6eb60db",
+"vl-30b990a628",
+"vl-3b82f26f2b"
+],
+"set": "dev"
+},
+{
+"q": "What does noise sensitivity measure?",
+"want": [
+"ra-7f25d25b21"
+],
+"set": "test"
+},
+{
+"q": "How do I set the cut-off for a yes or no prediction?",
+"want": [
+"sc-09f80b879d",
+"sc-1fea98b87c",
+"sc-2a112539f8",
+"sc-1f2aa2bfc2",
+"sc-f392b14eda",
+"sc-76d7009936",
+"sc-963d7bcffd",
+"sc-c3f6c7941e",
+"sc-d5557590f3"
+],
+"set": "dev"
+},
+{
+"q": "What is logistic regression good for?",
+"want": [
+"sc-cea7581587",
+"sc-3ecb566cdd",
+"sc-544171507f",
+"sc-4ff0991437",
+"sc-6b48b090ef"
+],
+"set": "test"
+},
+{
+"q": "How do I split words into numbers for a text classifier?",
+"want": [
+"sc-298c5d4ab7",
+"sc-1feb1c0289",
+"sc-585f186f53",
+"sc-a48fcca14f",
+"sc-3f279ce984",
+"sc-3a1264d9ec",
+"sc-4d54db5dd9",
+"sc-0b9e7da4c9",
+"sc-0b1b9218dd",
+"sc-3a15260e88",
+"sc-a7cbd2f225",
+"sc-471aa148e3",
+"sc-c19a505cb5",
+"sc-4ffd94d107",
+"sc-06cfaea484",
+"sc-2c5161df92",
+"sc-7850cc43b7",
+"sc-34e231e4ac",
+"sc-a683309210",
+"sc-1072a6ed8b",
+"sc-9723103ab7",
+"sc-4d7b0176da",
+"sc-13c2e52110",
+"sc-5c4591d195",
+"nt-f3ac51cbb7",
+"nt-852140705e",
+"nt-9a943c81dd"
+],
+"set": "test"
+}
+]

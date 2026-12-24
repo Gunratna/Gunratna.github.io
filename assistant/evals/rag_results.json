@@ -1,0 +1,42 @@
+{
+ "words only": {
+  "first": [
+   43,
+   60
+  ],
+  "top3": [
+   50,
+   60
+  ]
+ },
+ "words, with the heading path": {
+  "first": [
+   47,
+   60
+  ],
+  "top3": [
+   52,
+   60
+  ]
+ },
+ "meaning only": {
+  "first": [
+   43,
+   60
+  ],
+  "top3": [
+   52,
+   60
+  ]
+ },
+ "both together": {
+  "first": [
+   46,
+   60
+  ],
+  "top3": [
+   55,
+   60
+  ]
+ }
+}
