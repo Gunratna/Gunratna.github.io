@@ -14,7 +14,7 @@ You need a computer with a browser. Nothing here asks for a card. Keys go into C
 4. Press **Save and Deploy**. When it is done, the page shows an address like `https://portfolio-assistant.NAME.workers.dev`. Cloudflare's own models work from this moment.
 5. In the Worker open **Settings**, **Build**, **Build watch paths** and set the include path to `assistant/*`. Then a change to the website alone does not deploy the service again.
 
-From then on the address can be reached by anyone who knows it, with the limits below. If a later change on GitHub does not show up, look in **Settings**, **Build**: the repository has to be connected there. The terminal way below does the same without GitHub.
+From then on the address can be reached by anyone who knows it, with the limits below. If a later change on GitHub does not show up, look in **Settings**, **Build**: the repository has to be connected there. If it says that it is disconnected, open **Settings**, **Applications** on github.com, choose **Configure** beside **Cloudflare Workers and Pages**, select this repository and save. The first change on GitHub after that starts a build. The terminal way below does the same without GitHub.
 
 **2. OpenRouter (three more free models, 50 calls a day)**
 
