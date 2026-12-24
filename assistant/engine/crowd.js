@@ -7,7 +7,7 @@ import { Gateway, SOURCES, cost, beta } from './models.js';
 const MIN = 6e4,
   START = Date.UTC(2026, 0, 5),
   BIG = SOURCES.find(s => s.id === 'large'),
-  LITTLE = SOURCES.find(s => s.id === 'small');
+  LITTLE = SOURCES.filter(s => s.pay === 'neurons' && !s.off && !s.only).sort((a, b) => cost(a) - cost(b))[0];
 const dice = seed => () => {
   seed = (seed + 0x6d2b79f5) | 0;
   let t = Math.imul(seed ^ (seed >>> 15), 1 | seed);
@@ -67,7 +67,7 @@ export function crowd({ visitors = 500, seed = 7, mix = MIX } = {}) {
     let dark = null,
       i = 0;
     const memory = new Map();
-    for (const s of SOURCES) if (!s.off) gate.connect({ id: s.id });
+    for (const s of SOURCES) if (!s.off && !s.only) gate.connect({ id: s.id });
     for (let m = 0; m < 1440; m++) {
       for (; i < Q.length && Q[i].m === m; i++) {
         t = START + m * MIN + 1;

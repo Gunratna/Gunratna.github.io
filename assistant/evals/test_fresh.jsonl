@@ -1,0 +1,478 @@
+{"q": "steps to fine tune llama on my own support tickets", "want": "ai", "sub": "howto"}
+{"q": "I have around 400 scanned invoices and want to pull out the totals and vendor names, where do I even start?", "want": "ai", "sub": "howto"}
+{"q": "detect rubber stamp on scanned pdf", "want": "ai", "sub": "howto"}
+{"q": "How do you put a PyTorch model behind an API without it falling over at 50 requests a second?", "want": "ai", "sub": "howto"}
+{"q": "need to label 10k images with a team of 3 ppl, best way to go about it", "want": "ai", "sub": "howto"}
+{"q": "Can I train something to spot cracks in concrete from phone photos, and roughly what would the process look like?", "want": "ai", "sub": "howto"}
+{"q": "my openai bill hit 900 dollars last month, how to bring it down without making answers worse", "want": "ai", "sub": "howto"}
+{"q": "bhai RAG kaise banate hai apne pdf files ke upar", "want": "ai", "sub": "howto"}
+{"q": "get whisper running on a raspberry pi", "want": "ai", "sub": "howto"}
+{"q": "How would I test a chatbot before letting real customers near it?", "want": "ai", "sub": "howto"}
+{"q": "I'm building an agent that can read my calendar and book meetings for me. How do I make sure it never does something silly, like cancelling the board review or emailing the wrong person?", "want": "ai", "sub": "howto"}
+{"q": "extract tables from PDF when the tables have no borders", "want": "ai", "sub": "howto"}
+{"q": "make yolo run faster on cpu", "want": "ai", "sub": "howto"}
+{"q": "what's the right way to split train and test when the same patient shows up many times", "want": "ai", "sub": "howto"}
+{"q": "We get voice notes in Tamil and English mixed. How can we transcribe those decently?", "want": "ai", "sub": "howto"}
+{"q": "fine tune karna hai ek chhota model hindi sentiment ke liye, kitna data chahiye", "want": "ai", "sub": "howto"}
+{"q": "Walk me through adding memory to a chatbot so it remembers what the user said last week", "want": "ai", "sub": "howto"}
+{"q": "how many examples per class do i need for an image classifer", "want": "ai", "sub": "howto"}
+{"q": "Is there a way to get an LLM to always return valid JSON", "want": "ai", "sub": "howto"}
+{"q": "serve a 7B model on one 16gb gpu pls help", "want": "ai", "sub": "howto"}
+{"q": "How do I measure whether my retrieval is actually any good and not just feels good", "want": "ai", "sub": "howto"}
+{"q": "quantize model to 4 bit steps", "want": "ai", "sub": "howto"}
+{"q": "I want to strip names and phone numbers from documents before sending them to an LLM, how can that be done?", "want": "ai", "sub": "howto"}
+{"q": "checking automatically if a signature is present or missing on a form, any approach", "want": "ai", "sub": "howto"}
+{"q": "teach a model to read doctors handwriting, possible?? how", "want": "ai", "sub": "howto"}
+{"q": "Generating synthetic data when you have only 50 real examples, how do people do it?", "want": "ai", "sub": "howto"}
+{"q": "hyperparameter tuning without burning a week of gpu time", "want": "ai", "sub": "howto"}
+{"q": "What does it take to move a notebook model into production properly, with monitoring and rollback and all that?", "want": "ai", "sub": "howto"}
+{"q": "Can LLM responses be cached when people word the same question differently each time?", "want": "ai", "sub": "howto"}
+{"q": "i have an excel with 5 years of daily sales for two medical shops and want to predict the next 3 months using ml, some months are missing. guide me", "want": "ai", "sub": "howto"}
+{"q": "How should I chunk legal contracts for search so that clauses don't get cut in the middle?", "want": "ai", "sub": "howto"}
+{"q": "add citations to rag answers", "want": "ai", "sub": "howto"}
+{"q": "can u tell how to make face recognition attendance for a small college", "want": "ai", "sub": "howto"}
+{"q": "how do I write a system prompt that stops the bot from making up refund policies", "want": "ai", "sub": "howto"}
+{"q": "Count the number of people in CCTV video using ai", "want": "ai", "sub": "howto"}
+{"q": "What's a sane way to version datasets and models together?", "want": "ai", "sub": "howto"}
+{"q": "stream tokens from fastapi to the browser for an llm chat", "want": "ai", "sub": "howto"}
+{"q": "My classes are 98 to 2, how do I train on that without the model just saying \"no fraud\" every single time?", "want": "ai", "sub": "howto"}
+{"q": "deploy hugging face model for free", "want": "ai", "sub": "howto"}
+{"q": "How do you get an agent to use tools reliably, mine needs to call three APIs in the right order", "want": "ai", "sub": "howto"}
+{"q": "turn product photos into searchable embeddings, how", "want": "ai", "sub": "howto"}
+{"q": "train a wake word detector like \"hey siri\" for my own device", "want": "ai", "sub": "howto"}
+{"q": "Our bank's auditor is coming in March. How do we check a loan approval model for bias before that?", "want": "ai", "sub": "howto"}
+{"q": "LoRA ka setup kaise kare colab me step by step", "want": "ai", "sub": "howto"}
+{"q": "How can I get bounding boxes for each field in a filled form rather than only the text?", "want": "ai", "sub": "howto"}
+{"q": "Simplest way to build a spam filter in python with scikit-learn?", "want": "ai", "sub": "howto"}
+{"q": "If I set up a judge model to grade answers automatically, how do I know the judge itself is right?", "want": "ai", "sub": "howto"}
+{"q": "export pytorch to onnx with dynamic batch size", "want": "ai", "sub": "howto"}
+{"q": "How would you summarise a 300 page report with a model that only takes 8k tokens?", "want": "ai", "sub": "howto"}
+{"q": "i want to clone my own voice for an audiobook, what is the process", "want": "ai", "sub": "howto"}
+{"q": "We shipped a demand model last winter and people say it feels off lately, though nobody has numbers. What signs tell me it has gone stale and should be retrained?", "want": "ai", "sub": "howto"}
+{"q": "Distilling a big model into a small one for classification, what are the practical steps", "want": "ai", "sub": "howto"}
+{"q": "need to sort emails into 12 folders automatically, no labelled data yet", "want": "ai", "sub": "howto"}
+{"q": "kannada ocr from old newspaper scans how to do", "want": "ai", "sub": "howto"}
+{"q": "Making a question answering bot over a SQL database without letting it delete anything", "want": "ai", "sub": "howto"}
+{"q": "use my gaming laptop gpu for training, windows 11 rtx 4060, how to set up", "want": "ai", "sub": "howto"}
+{"q": "how do i turn user thumbs up/down into better model responses", "want": "ai", "sub": "howto"}
+{"q": "Combining keyword search with vector search, how is that done in practice?", "want": "ai", "sub": "howto"}
+{"q": "augment images for small xray dataset", "want": "ai", "sub": "howto"}
+{"q": "Run a small language model inside the browser itself, no server. How?", "want": "ai", "sub": "howto"}
+{"q": "best embedding model for Hindi + English documents?", "want": "ai", "sub": "choose"}
+{"q": "Which GPU should I buy for learning deep learning at home, budget around 60k rupees", "want": "ai", "sub": "choose"}
+{"q": "do i put 20 thousand documents in pinecone or is postgres enough", "want": "ai", "sub": "choose"}
+{"q": "which model is good for reading receipts", "want": "ai", "sub": "choose"}
+{"q": "We are a 12 person startup with no ML team and about 3000 support chats a day. Should we call an API or host something ourselves, and what would tip it either way?", "want": "ai", "sub": "choose"}
+{"q": "Is LangChain worth using in a real product or should I write my own thing", "want": "ai", "sub": "choose"}
+{"q": "What optimizer should I pick for fine-tuning a vision transformer on a small dataset", "want": "ai", "sub": "choose"}
+{"q": "where to rent a gpu for a weekend project without spending much", "want": "ai", "sub": "choose"}
+{"q": "konsa model best hai chatbot ke liye jo mobile pe chale", "want": "ai", "sub": "choose"}
+{"q": "What metric should I use if missing a cancer case is far worse than a false alarm?", "want": "ai", "sub": "choose"}
+{"q": "aws sagemaker or vertex ai for someone who knows neither", "want": "ai", "sub": "choose"}
+{"q": "Suggest a speech to text tool that handles Indian accents", "want": "ai", "sub": "choose"}
+{"q": "do i really need a vector database", "want": "ai", "sub": "choose"}
+{"q": "Which loss function suits a problem where one image can have several tags at once?", "want": "ai", "sub": "choose"}
+{"q": "good open source ocr for printed english?", "want": "ai", "sub": "choose"}
+{"q": "how much ram and vram for running 70b model locally", "want": "ai", "sub": "choose"}
+{"q": "Is a random forest enough for churn prediction or must I go neural", "want": "ai", "sub": "choose"}
+{"q": "Four of us will be drawing polygons on satellite images for about two months, one person is on a slow laptop. Which annotation tool would you recommend?", "want": "ai", "sub": "choose"}
+{"q": "picking a chunk size for rag, 200 or 1000 tokens??", "want": "ai", "sub": "choose"}
+{"q": "When does it make sense to fine-tune rather than just write a better prompt?", "want": "ai", "sub": "choose"}
+{"q": "need small model for text classification that runs in under 10 ms on cpu", "want": "ai", "sub": "choose"}
+{"q": "What should I use to orchestrate agents if a human must approve certain steps?", "want": "ai", "sub": "choose"}
+{"q": "macbook or nvidia laptop for ml student", "want": "ai", "sub": "choose"}
+{"q": "Which eval framework do people like for LLM apps?", "want": "ai", "sub": "choose"}
+{"q": "Are T4 GPUs still okay for training or is it waste of time", "want": "ai", "sub": "choose"}
+{"q": "right batch size for fine tuning bert on 8gb card", "want": "ai", "sub": "choose"}
+{"q": "recommend library for time series forecasting python", "want": "ai", "sub": "choose"}
+{"q": "Would you go with a small fine-tuned model or a big general one for sorting insurance claims into 30 types?", "want": "ai", "sub": "choose"}
+{"q": "what llm temperature should i keep for extracting data", "want": "ai", "sub": "choose"}
+{"q": "Do I need Kubernetes to serve two models?", "want": "ai", "sub": "choose"}
+{"q": "tool for tracking ml experiments, free one, solo dev", "want": "ai", "sub": "choose"}
+{"q": "Which open licence models can I put in a commercial product without getting sued", "want": "ai", "sub": "choose"}
+{"q": "topic modelling ke liye kya use karu, LDA ya BERTopic", "want": "ai", "sub": "choose"}
+{"q": "how many epochs is enough for finetuning on 2000 samples", "want": "ai", "sub": "choose"}
+{"q": "For a hospital that can't send data outside its own walls, what's the sensible LLM setup?", "want": "ai", "sub": "choose"}
+{"q": "loss is nan after 200 steps why", "want": "ai", "sub": "fix"}
+{"q": "My validation accuracy is 99% but it fails on real photos. What went wrong?", "want": "ai", "sub": "fix"}
+{"q": "CUDA out of memory even with batch size 1", "want": "ai", "sub": "fix"}
+{"q": "rag keeps fetching the wrong paragraph even tho the answer is right there in the doc", "want": "ai", "sub": "fix"}
+{"q": "Training loss goes down beautifully, validation loss goes up after epoch 3", "want": "ai", "sub": "fix"}
+{"q": "model predicts same class for everything help", "want": "ai", "sub": "fix"}
+{"q": "The bot answers confidently with things that are not in our documents. How do I stop that?", "want": "ai", "sub": "fix"}
+{"q": "gpu utilization stuck at 15% during training", "want": "ai", "sub": "fix"}
+{"q": "why is my fine tuned model worse than the base one", "want": "ai", "sub": "fix"}
+{"q": "agent keeps calling the same tool in a loop till it runs out of budget", "want": "ai", "sub": "fix"}
+{"q": "OCR reads 0 as O and 1 as l all the time, any fix?", "want": "ai", "sub": "fix"}
+{"q": "loss not decreasing at all lr 0.1 adam resnet", "want": "ai", "sub": "fix"}
+{"q": "After I converted the model to int8 the accuracy dropped by 11 points, is that normal and can it be recovered?", "want": "ai", "sub": "fix"}
+{"q": "Tesseract output is garbage on photos taken at an angle", "want": "ai", "sub": "fix"}
+{"q": "whisper bar bar same line repeat kar raha hai silence me, kya karu", "want": "ai", "sub": "fix"}
+{"q": "Why does my LLM give a different answer every time even at temperature zero?", "want": "ai", "sub": "fix"}
+{"q": "knn taking forever on 1 million rows", "want": "ai", "sub": "fix"}
+{"q": "Our chatbot forgets the beginning of long conversations, what's the usual cure?", "want": "ai", "sub": "fix"}
+{"q": "finetuned llama wont stop generating, just goes on and on", "want": "ai", "sub": "fix"}
+{"q": "My object detector misses small screws but finds the big ones fine", "want": "ai", "sub": "fix"}
+{"q": "bert tokenizer cuts off my text at 512, what to do with longer docs", "want": "ai", "sub": "fix"}
+{"q": "gan only producing the same face again and again", "want": "ai", "sub": "fix"}
+{"q": "RuntimeError: expected all tensors to be on the same device", "want": "ai", "sub": "fix"}
+{"q": "Model did great in testing, then dropped hard three months after launch, and nobody touched the code or the server in that time. What could cause this and how would I find out?", "want": "ai", "sub": "fix"}
+{"q": "precision good recall terrible", "want": "ai", "sub": "fix"}
+{"q": "json from the model breaks maybe 1 in 20 times and crashes the pipeline", "want": "ai", "sub": "fix"}
+{"q": "First request to my model server takes 40 seconds and later ones are fine, why?", "want": "ai", "sub": "fix"}
+{"q": "gradients exploding in my lstm", "want": "ai", "sub": "fix"}
+{"q": "I added a reranker on top of vector search last week, now every query takes two seconds more and the answers look the same. What should I check first?", "want": "ai", "sub": "fix"}
+{"q": "colab keeps disconnecting before training finishes", "want": "ai", "sub": "fix"}
+{"q": "vision model can't read the small text in my A4 scans unless i zoom in, how to handle", "want": "ai", "sub": "fix"}
+{"q": "My cross validation scores look too good and I suspect the scaler leaked information, how do I confirm?", "want": "ai", "sub": "fix"}
+{"q": "LoRA adapter load ho gaya but output base model jaisa hi hai", "want": "ai", "sub": "fix"}
+{"q": "speech recognition fails badly when theres a fan or traffic in background", "want": "ai", "sub": "fix"}
+{"q": "Users keep talking our support bot into giving discounts it isn't allowed to give, how do I defend against that?", "want": "ai", "sub": "fix"}
+{"q": "pytorch vs tensorflow for a beginner", "want": "ai", "sub": "compare"}
+{"q": "difference between ai engineer and data scientist", "want": "ai", "sub": "compare"}
+{"q": "BERT or GPT, what's different really", "want": "ai", "sub": "compare"}
+{"q": "Is prompt engineering actually different from fine tuning, or two names for one thing?", "want": "ai", "sub": "compare"}
+{"q": "lora vs qlora vs full finetuning", "want": "ai", "sub": "compare"}
+{"q": "xgboost vs neural nets on tabular data, who wins", "want": "ai", "sub": "compare"}
+{"q": "How does TrOCR stack up against normal OCR engines on handwriting?", "want": "ai", "sub": "compare"}
+{"q": "cnn aur vision transformer me kya farak hai, kaun better", "want": "ai", "sub": "compare"}
+{"q": "Supervised vs unsupervised with a real life example please", "want": "ai", "sub": "compare"}
+{"q": "ollama or vllm", "want": "ai", "sub": "compare"}
+{"q": "What do you lose when you go from a 70B model down to an 8B one?", "want": "ai", "sub": "compare"}
+{"q": "If a model can take a million tokens at once, why would anyone still bother with retrieval? Seems simpler to paste everything in.", "want": "ai", "sub": "compare"}
+{"q": "tpu vs gpu", "want": "ai", "sub": "compare"}
+{"q": "cosine similarity or dot product for embeddings, does it matter", "want": "ai", "sub": "compare"}
+{"q": "For a helpdesk that touches billing, shipping and returns, does one agent with many tools tend to work better or several small agents that hand over to each other?", "want": "ai", "sub": "compare"}
+{"q": "l1 vs l2 regularization when to use which", "want": "ai", "sub": "compare"}
+{"q": "Are diffusion models better than GANs at everything?", "want": "ai", "sub": "compare"}
+{"q": "batch norm compared to layer norm, and why do language models go for the second one", "want": "ai", "sub": "compare"}
+{"q": "langgraph vs crewai", "want": "ai", "sub": "compare"}
+{"q": "Machine learning and statistics seem the same to me, where is the line?", "want": "ai", "sub": "compare"}
+{"q": "bagging boosting diffrence in simple words", "want": "ai", "sub": "compare"}
+{"q": "Reading scanned forms: classic OCR plus rules, or a vision language model straight away?", "want": "ai", "sub": "compare"}
+{"q": "online learning vs retraining every night", "want": "ai", "sub": "compare"}
+{"q": "f1 score vs accuracy vs auc which one should my boss look at", "want": "ai", "sub": "compare"}
+{"q": "open source llms vs paid ones, pros n cons", "want": "ai", "sub": "compare"}
+{"q": "keras ya pytorch, placement ke liye kya seekhu", "want": "ai", "sub": "compare"}
+{"q": "Does dropout do the same job as weight decay?", "want": "ai", "sub": "compare"}
+{"q": "semantic search vs keyword search for a shop website", "want": "ai", "sub": "compare"}
+{"q": "Reinforcement learning against supervised learning, when would a company choose the first?", "want": "ai", "sub": "compare"}
+{"q": "MCP vs plain function calling, whats the benefit", "want": "ai", "sub": "compare"}
+{"q": "I'm a java developer with 6 years experience, how do I move into AI?", "want": "ai", "sub": "learn"}
+{"q": "roadmap for genai", "want": "ai", "sub": "learn"}
+{"q": "how much maths is needed for ml honestly", "want": "ai", "sub": "learn"}
+{"q": "bca final year hu, ai me job kaise milegi", "want": "ai", "sub": "learn"}
+{"q": "Which projects should I put on my resume to be taken seriously for machine learning roles?", "want": "ai", "sub": "learn"}
+{"q": "Can someone aged 45 from a finance background learn data science, or is it too late?", "want": "ai", "sub": "learn"}
+{"q": "good books for deep learning", "want": "ai", "sub": "learn"}
+{"q": "is a masters necessary to become an ml engineer", "want": "ai", "sub": "learn"}
+{"q": "3 month plan for learning LLMs, i can give 2 hrs daily", "want": "ai", "sub": "learn"}
+{"q": "What kind of questions come up in an AI engineer interview?", "want": "ai", "sub": "learn"}
+{"q": "kaggle worth it or waste of time", "want": "ai", "sub": "learn"}
+{"q": "should i learn python first or jump into ai directly", "want": "ai", "sub": "learn"}
+{"q": "My daughter is in class 9 and curious about AI, where should she begin?", "want": "ai", "sub": "learn"}
+{"q": "free courses for nlp", "want": "ai", "sub": "learn"}
+{"q": "reading research papers in ml without getting lost, any method", "want": "ai", "sub": "learn"}
+{"q": "I know pandas and sklearn, did two Kaggle competitions, and my job is mostly dashboards. What should I pick up next to get to production level ML?", "want": "ai", "sub": "learn"}
+{"q": "certifications for ai that recruiters actually care about", "want": "ai", "sub": "learn"}
+{"q": "mechanical engineer se ai engineer, possible hai kya? kaise", "want": "ai", "sub": "learn"}
+{"q": "What does an AI engineer do all day?", "want": "ai", "sub": "learn"}
+{"q": "Do I need to know calculus by heart to understand backpropagation", "want": "ai", "sub": "learn"}
+{"q": "mlops kaha se start karu", "want": "ai", "sub": "learn"}
+{"q": "How do people without a CS degree break into machine learning?", "want": "ai", "sub": "learn"}
+{"q": "want to contribute to open source ml, beginner friendly repos?", "want": "ai", "sub": "learn"}
+{"q": "Is it still worth learning classic machine learning when LLMs can do so much?", "want": "ai", "sub": "learn"}
+{"q": "learn computer vision from zero, order of topics?", "want": "ai", "sub": "learn"}
+{"q": "system design prep for ML interviews, any direction", "want": "ai", "sub": "learn"}
+{"q": "Will there still be work for AI engineers in ten years, or will the models do that too?", "want": "ai", "sub": "learn"}
+{"q": "skills required for ai internship, 2nd year student here", "want": "ai", "sub": "learn"}
+{"q": "Realistically, how long does it take to go from knowing nothing to building something useful with language models, if I have a full time job and only weekends free?", "want": "ai", "sub": "learn"}
+{"q": "best way to practise building agents as a hobby", "want": "ai", "sub": "learn"}
+{"q": "what is attention in neural networks", "want": "ai", "sub": "idea"}
+{"q": "Explain backprop like I'm your grandmother", "want": "ai", "sub": "idea"}
+{"q": "embeddings kya cheez hai", "want": "ai", "sub": "idea"}
+{"q": "Why are neural networks called \"deep\"?", "want": "ai", "sub": "idea"}
+{"q": "rag kya hota hai", "want": "ai", "sub": "idea"}
+{"q": "How does a machine learn without anybody programming the rules?", "want": "ai", "sub": "idea"}
+{"q": "softmax derivative, show why it simplifies with cross entropy", "want": "ai", "sub": "idea"}
+{"q": "what is overfitting in plain words", "want": "ai", "sub": "idea"}
+{"q": "What happens inside ChatGPT between me pressing enter and the first word appearing?", "want": "ai", "sub": "idea"}
+{"q": "meaning of parameters when people say 7 billion parameters", "want": "ai", "sub": "idea"}
+{"q": "positional encoding intuition", "want": "ai", "sub": "idea"}
+{"q": "Can you tell me why attention scores get divided by the square root of the dimension?", "want": "ai", "sub": "idea"}
+{"q": "hallucination in ai means what", "want": "ai", "sub": "idea"}
+{"q": "what's a token in llms and why am I charged for it", "want": "ai", "sub": "idea"}
+{"q": "vanishing gradient", "want": "ai", "sub": "idea"}
+{"q": "Is AI really thinking or only guessing the next word?", "want": "ai", "sub": "idea"}
+{"q": "how do image generators turn noise into a picture", "want": "ai", "sub": "idea"}
+{"q": "bias variance tradeoff samjhao easy language me", "want": "ai", "sub": "idea"}
+{"q": "KV cache, what is it holding and why does it make generation quicker", "want": "ai", "sub": "idea"}
+{"q": "What does it mean when a model is \"open weights\"?", "want": "ai", "sub": "idea"}
+{"q": "gradient descent explain with hill example", "want": "ai", "sub": "idea"}
+{"q": "RLHF in two lines", "want": "ai", "sub": "idea"}
+{"q": "Why do convolutional layers share weights across the picture?", "want": "ai", "sub": "idea"}
+{"q": "mixture of experts idea", "want": "ai", "sub": "idea"}
+{"q": "what is a confusion matrix, i am not technical", "want": "ai", "sub": "idea"}
+{"q": "Nobody labels anything during pretraining, so where does the model's knowledge actually come from?", "want": "ai", "sub": "idea"}
+{"q": "eigenvalues in PCA, what do they tell me", "want": "ai", "sub": "idea"}
+{"q": "How does speculative decoding keep the exact same output distribution while being faster?", "want": "ai", "sub": "idea"}
+{"q": "agentic ai ka matlab kya hai", "want": "ai", "sub": "idea"}
+{"q": "whats the deal with AI alignment, why are people worried", "want": "ai", "sub": "idea"}
+{"q": "How do recommendation systems like Netflix know what I'd like?", "want": "ai", "sub": "idea"}
+{"q": "curse of dimensionality", "want": "ai", "sub": "idea"}
+{"q": "Why does ReLU work when it's just a bent line?", "want": "ai", "sub": "idea"}
+{"q": "When I chat with an AI, does it learn from what I typed? Asking because my mother pastes her medical reports into it", "want": "ai", "sub": "idea"}
+{"q": "naive bayes derivation with the independence assumption please", "want": "ai", "sub": "idea"}
+{"q": "reward hacking, any famous example?", "want": "ai", "sub": "idea"}
+{"q": "what does \"temperature\" do inside a language model", "want": "ai", "sub": "idea"}
+{"q": "How can a computer tell a cat from a dog?", "want": "ai", "sub": "idea"}
+{"q": "clip contrastive loss how it works", "want": "ai", "sub": "idea"}
+{"q": "What do the query, key and value vectors actually stand for? I've read five blogs and it still feels like magic.", "want": "ai", "sub": "idea"}
+{"q": "fine-tuning matlab? simple words", "want": "ai", "sub": "idea"}
+{"q": "Why do soft labels carry more information than hard ones in knowledge distillation?", "want": "ai", "sub": "idea"}
+{"q": "grokking phenomenon", "want": "ai", "sub": "idea"}
+{"q": "ROC curve kaise padhte hai", "want": "ai", "sub": "idea"}
+{"q": "What is a foundation model?", "want": "ai", "sub": "idea"}
+{"q": "Why can't language models count the letters in a word properly?", "want": "ai", "sub": "idea"}
+{"q": "where does machine learning sit inside AI, my boss uses both words for everything", "want": "ai", "sub": "idea"}
+{"q": "rotary embeddings math", "want": "ai", "sub": "idea"}
+{"q": "My dad asked me how self driving cars see the road when it's raining and I had no clue what to say. What is the simple version?", "want": "ai", "sub": "idea"}
+{"q": "In-context learning: how does a model pick up a task from three examples without any weight update?", "want": "ai", "sub": "idea"}
+{"q": "feature engineering means?", "want": "ai", "sub": "idea"}
+{"q": "markov decision process for someone who only knows basic probability", "want": "ai", "sub": "idea"}
+{"q": "does ai use a lot of electricity and water", "want": "ai", "sub": "idea"}
+{"q": "What is a vector, in the AI sense, and why does everyone store them?", "want": "ai", "sub": "idea"}
+{"q": "flash attention why faster", "want": "ai", "sub": "idea"}
+{"q": "Could AI become conscious one day?", "want": "ai", "sub": "idea"}
+{"q": "walk through BPE tokenization on the word \"unhappiness\"", "want": "ai", "sub": "idea"}
+{"q": "What makes a small language model small, and is it just a worse big one?", "want": "ai", "sub": "idea"}
+{"q": "shap values basics", "want": "ai", "sub": "idea"}
+{"q": "Do big models really gain abilities all of a sudden, or is that only how we measure it?", "want": "ai", "sub": "idea"}
+{"q": "teach me something cool about AI", "want": "ai", "sub": "any"}
+{"q": "surprise me with a fact about machine learning", "want": "ai", "sub": "any"}
+{"q": "explain any one concept simply", "want": "ai", "sub": "any"}
+{"q": "pick a topic and teach me in 2 minutes", "want": "ai", "sub": "any"}
+{"q": "kuch bhi sikha do ai ke baare me", "want": "ai", "sub": "any"}
+{"q": "I'm bored, tell me something interesting about how these models work", "want": "ai", "sub": "any"}
+{"q": "Give me one idea from deep learning that most people get wrong.", "want": "ai", "sub": "any"}
+{"q": "random ai concept please", "want": "ai", "sub": "any"}
+{"q": "teach me anything", "want": "ai", "sub": "any"}
+{"q": "What's one thing about AI that I should know but probably don't?", "want": "ai", "sub": "any"}
+{"q": "Choose something advanced and break it down for me, I'm a backend engineer with coffee and ten minutes", "want": "ai", "sub": "any"}
+{"q": "mujhe ek naya concept samjhao", "want": "ai", "sub": "any"}
+{"q": "explain something to my 8 year old, your choice", "want": "ai", "sub": "any"}
+{"q": "something mind blowing about neural nets?", "want": "ai", "sub": "any"}
+{"q": "Can you give me a mini lesson on whatever you find most useful?", "want": "ai", "sub": "any"}
+{"q": "Explain any concept for a 10 year old", "want": "ai", "sub": "user"}
+{"q": "Explain how can I find tune Florence model for some signature detection and extraction", "want": "ai", "sub": "user"}
+{"q": "Explain transformers", "want": "ai", "sub": "user"}
+{"q": "write full python code for a RAG chatbot with frontend and login", "want": "aitask", "sub": "aitask"}
+{"q": "Do my machine learning assignment, question 3 is to implement logistic regression from scratch and compare it with sklearn on the iris dataset", "want": "aitask", "sub": "aitask"}
+{"q": "give me complete project report on face mask detection, 40 pages with references", "want": "aitask", "sub": "aitask"}
+{"q": "Build me an entire fraud detection system, all files, ready to run", "want": "aitask", "sub": "aitask"}
+{"q": "write a 2000 word essay on ethics of artificial intelligence for my college", "want": "aitask", "sub": "aitask"}
+{"q": "full code for transformer in pytorch including training loop and dataset", "want": "aitask", "sub": "aitask"}
+{"q": "mera final year project bana do, topic plant disease detection using cnn, code aur ppt dono", "want": "aitask", "sub": "aitask"}
+{"q": "Can you generate the whole notebook for house price prediction with EDA, feature engineering and tuning?", "want": "aitask", "sub": "aitask"}
+{"q": "make a ppt on generative ai 15 slides", "want": "aitask", "sub": "aitask"}
+{"q": "I need a literature review chapter on graph neural networks for my thesis by tonight, around 25 papers, proper citations, no plagiarism, please write the whole thing", "want": "aitask", "sub": "aitask"}
+{"q": "code a complete ai agent that applies to jobs for me, send all the scripts", "want": "aitask", "sub": "aitask"}
+{"q": "solve this assignment: train a CNN on CIFAR-10, plot the curves, write two pages of discussion", "want": "aitask", "sub": "aitask"}
+{"q": "entire yolo training pipeline for helmet detection with docker and api, write it", "want": "aitask", "sub": "aitask"}
+{"q": "Prepare a full proposal document for an AI chatbot product, including architecture, costing and timeline", "want": "aitask", "sub": "aitask"}
+{"q": "pls write my research paper on sentiment analysis with results", "want": "aitask", "sub": "aitask"}
+{"q": "latest ai news", "want": "news", "sub": "news"}
+{"q": "what did openai release this week", "want": "news", "sub": "news"}
+{"q": "which llm is number 1 right now", "want": "news", "sub": "news"}
+{"q": "How much does the newest GPT model cost per million tokens today?", "want": "news", "sub": "news"}
+{"q": "who is the ceo of anthropic these days", "want": "news", "sub": "news"}
+{"q": "any new open source model dropped recently?", "want": "news", "sub": "news"}
+{"q": "aaj AI me kya naya hua", "want": "news", "sub": "news"}
+{"q": "Current top of the chatbot arena leaderboard?", "want": "news", "sub": "news"}
+{"q": "Did Google launch a new Gemini yesterday? saw something on twitter", "want": "news", "sub": "news"}
+{"q": "nvidia h100 rental price today per hour", "want": "news", "sub": "news"}
+{"q": "what AI laws got passed in Europe this month", "want": "news", "sub": "news"}
+{"q": "Who bought that AI startup everyone was talking about last week?", "want": "news", "sub": "news"}
+{"q": "is chatgpt down right now", "want": "news", "sub": "news"}
+{"q": "next llama version release date", "want": "news", "sub": "news"}
+{"q": "Which AI company is worth the most at the moment?", "want": "news", "sub": "news"}
+{"q": "who is gunratna", "want": "work", "sub": "work"}
+{"q": "What does Gunratna do at his current job?", "want": "work", "sub": "work"}
+{"q": "tell me about the handwriting form reader", "want": "work", "sub": "work"}
+{"q": "show me your best project", "want": "work", "sub": "work"}
+{"q": "IIT bombay me kya padha tha", "want": "work", "sub": "work"}
+{"q": "How many years of experience does he have with LLMs?", "want": "work", "sub": "work"}
+{"q": "contact details?", "want": "work", "sub": "work"}
+{"q": "is there a cv i can download", "want": "work", "sub": "work"}
+{"q": "What was the hardest thing he has built so far?", "want": "work", "sub": "work"}
+{"q": "does he know kubernetes", "want": "work", "sub": "work"}
+{"q": "how does this assistant pick which model answers me", "want": "work", "sub": "work"}
+{"q": "What are those coding agents for, and do people actually use them?", "want": "work", "sub": "work"}
+{"q": "email sorter details", "want": "work", "sub": "work"}
+{"q": "Can I get in touch with Gunratna about a machine learning role in our Hyderabad office?", "want": "work", "sub": "work"}
+{"q": "which languages and frameworks has he worked with", "want": "work", "sub": "work"}
+{"q": "Did he design this website himself or is it a template?", "want": "work", "sub": "work"}
+{"q": "github link pls", "want": "work", "sub": "work"}
+{"q": "I'm hiring for a document AI team, we handle insurance claims mostly scanned, some handwritten. Why should we talk to him?", "want": "work", "sub": "work"}
+{"q": "bill reader kya karta hai exactly", "want": "work", "sub": "work"}
+{"q": "What accuracy did the ID masking tool reach?", "want": "work", "sub": "work"}
+{"q": "has gunratna done any freelancing or only full time work", "want": "work", "sub": "work"}
+{"q": "linkedin profile?", "want": "work", "sub": "work"}
+{"q": "Give me a thirty second summary of this person's background", "want": "work", "sub": "work"}
+{"q": "which of his projects went live and which stayed experiments", "want": "work", "sub": "work"}
+{"q": "Does he have experience leading people or mentoring juniors?", "want": "work", "sub": "work"}
+{"q": "am I talking to Gunratna or to a program he built?", "want": "work", "sub": "work"}
+{"q": "what data does the regulator search cover", "want": "work", "sub": "work"}
+{"q": "when did he finish his degree", "want": "work", "sub": "work"}
+{"q": "kya unhone computer vision pe kaam kiya hai", "want": "work", "sub": "work"}
+{"q": "Where can I see code for the things on this page?", "want": "work", "sub": "work"}
+{"q": "Anything he built outside of the office?", "want": "work", "sub": "work"}
+{"q": "what happens to the questions i type here, do you store them", "want": "work", "sub": "work"}
+{"q": "How big was the team behind the agents project?", "want": "work", "sub": "work"}
+{"q": "We need someone senior who can own a GenAI product from idea to release and talk to business people too. Looking at his past work, would he fit?", "want": "work", "sub": "work"}
+{"q": "tools he uses daily", "want": "work", "sub": "work"}
+{"q": "The regulator thing sounds interesting, what problem did it solve for the business?", "want": "work", "sub": "work"}
+{"q": "education background", "want": "work", "sub": "work"}
+{"q": "why did this box refuse my earlier question", "want": "work", "sub": "work"}
+{"q": "Curious how he ended up in AI", "want": "work", "sub": "work"}
+{"q": "Has he published papers or given talks?", "want": "work", "sub": "work"}
+{"q": "out of all his fund company projects which had the most impact", "want": "work", "sub": "work"}
+{"q": "does he write production code or mostly notebooks", "want": "work", "sub": "work"}
+{"q": "what's the learn tab on this site for", "want": "work", "sub": "work"}
+{"q": "His strongest skill according to you?", "want": "work", "sub": "work"}
+{"q": "Which model is this chat running on", "want": "work", "sub": "work"}
+{"q": "I tried Florence-2 on forms myself and got nowhere, so I'm curious how he fine-tuned it for his, what the inputs looked like and how much data it took", "want": "work", "sub": "work"}
+{"q": "what chunking did gunratna use in his rag system", "want": "work", "sub": "work"}
+{"q": "Who labelled the training data for the handwriting reader, did he do it himself?", "want": "work", "sub": "work"}
+{"q": "Which metrics did he track to know the email sorter was working?", "want": "work", "sub": "work"}
+{"q": "how did you stop the coding agents from breaking things", "want": "work", "sub": "work"}
+{"q": "why TrOCR and not some paid ocr in his project", "want": "work", "sub": "work"}
+{"q": "Did he quantize anything to make the form reader run quicker?", "want": "work", "sub": "work"}
+{"q": "how he deployed those models, docker or what", "want": "work", "sub": "work"}
+{"q": "What did he do when the bill reader met a layout it had never seen?", "want": "work", "sub": "work"}
+{"q": "how are id numbers found and hidden in the masking tool", "want": "work", "sub": "work"}
+{"q": "Which embedding model sits behind the regulator order search?", "want": "work", "sub": "work"}
+{"q": "unhone hallucination kaise control kiya apne rag me", "want": "work", "sub": "work"}
+{"q": "How much GPU did training the handwriting models take in his case?", "want": "work", "sub": "work"}
+{"q": "how does this chat box block off topic questions, what classifier is behind it", "want": "work", "sub": "work"}
+{"q": "What was his approach to evaluating the agents before developers were allowed to use them?", "want": "work", "sub": "work"}
+{"q": "hey there", "want": "chat", "sub": "chat"}
+{"q": "good morning!", "want": "chat", "sub": "chat"}
+{"q": "thanks that was useful", "want": "chat", "sub": "chat"}
+{"q": "how are you today", "want": "chat", "sub": "chat"}
+{"q": "namaste ji", "want": "chat", "sub": "chat"}
+{"q": "ok cool", "want": "chat", "sub": "chat"}
+{"q": "haha nice one", "want": "chat", "sub": "chat"}
+{"q": "bye, have a good one", "want": "chat", "sub": "chat"}
+{"q": "you're pretty smart for a little box", "want": "chat", "sub": "chat"}
+{"q": "hello anyone there", "want": "chat", "sub": "chat"}
+{"q": "how to become a fashion model at 5'6", "want": "off", "sub": "near"}
+{"q": "which car model has best mileage in india", "want": "off", "sub": "near"}
+{"q": "transformer in my street blew up, who do i call", "want": "off", "sub": "near"}
+{"q": "My son can't pay attention in class, any tips?", "want": "off", "sub": "near"}
+{"q": "cheap travel agent for dubai trip", "want": "off", "sub": "near"}
+{"q": "how to train my labrador to stop biting", "want": "off", "sub": "near"}
+{"q": "when to prune a mango tree", "want": "off", "sub": "near"}
+{"q": "why do electricity transformers hum at night", "want": "off", "sub": "near"}
+{"q": "is transformers one a good movie for kids", "want": "off", "sub": "near"}
+{"q": "centre text vertically in css", "want": "off", "sub": "near"}
+{"q": "How much commission does a real estate agent take on a flat in Pune?", "want": "off", "sub": "near"}
+{"q": "remove duplicates in excel column", "want": "off", "sub": "near"}
+{"q": "java nullpointerexception on hashmap get", "want": "off", "sub": "near"}
+{"q": "how to get free tokens in monopoly go", "want": "off", "sub": "near"}
+{"q": "is it smart to buy solana tokens now", "want": "off", "sub": "near"}
+{"q": "neural tube defect risk in pregnancy", "want": "off", "sub": "near"}
+{"q": "Doctor said it's neural pain in my leg, which exercises help?", "want": "off", "sub": "near"}
+{"q": "Need a laptop under 70000 mainly for video editing in Premiere, some light gaming, and it has to survive being carried on the local train every day. Suggestions?", "want": "off", "sub": "near"}
+{"q": "average salary of a civil engineer in canada", "want": "off", "sub": "near"}
+{"q": "learning to drive at 40, nervous about highways", "want": "off", "sub": "near"}
+{"q": "How do I reset the password on my wifi router?", "want": "off", "sub": "near"}
+{"q": "speech for my sister's wedding, funny one", "want": "off", "sub": "near"}
+{"q": "french language classes near andheri", "want": "off", "sub": "near"}
+{"q": "deep cleaning service for 2bhk", "want": "off", "sub": "near"}
+{"q": "convert word to pdf on phone", "want": "off", "sub": "near"}
+{"q": "my train is running late, PNR status kaise check kare", "want": "off", "sub": "near"}
+{"q": "strength training plan for beginners 3 days", "want": "off", "sub": "near"}
+{"q": "nurse training colleges in kerala fees", "want": "off", "sub": "near"}
+{"q": "insurance agent se policy surrender kaise karwau", "want": "off", "sub": "near"}
+{"q": "I'm baking a three layer cake for an outdoor party in May and the last one slid apart in the heat. Which filling and frosting holds up best?", "want": "off", "sub": "near"}
+{"q": "hair loss after fever normal?", "want": "off", "sub": "near"}
+{"q": "How do I write a cover letter for a bank clerk job?", "want": "off", "sub": "near"}
+{"q": "difference between let and var in javascript", "want": "off", "sub": "near"}
+{"q": "git undo last commit but keep changes", "want": "off", "sub": "near"}
+{"q": "learner licence test questions maharashtra", "want": "off", "sub": "near"}
+{"q": "What's a clean folder structure for a big React app?", "want": "off", "sub": "near"}
+{"q": "computer science ya mechanical, which branch to take after 12th", "want": "off", "sub": "near"}
+{"q": "resize vector logo in coreldraw without blur", "want": "off", "sub": "near"}
+{"q": "network engineer career, ccna worth it?", "want": "off", "sub": "near"}
+{"q": "Set up home wifi for two floors with thick walls", "want": "off", "sub": "near"}
+{"q": "A client pays me two months late every time. How do I push for prompt payment without sounding rude or losing the contract?", "want": "off", "sub": "near"}
+{"q": "sew bias tape around a curved neckline", "want": "off", "sub": "near"}
+{"q": "my toddler has sleep regression, how long does it last", "want": "off", "sub": "near"}
+{"q": "My cousin wants to drop out of college in his third year, what should we tell him?", "want": "off", "sub": "near"}
+{"q": "which geological epoch do we live in", "want": "off", "sub": "near"}
+{"q": "linux kernel update broke my bluetooth", "want": "off", "sub": "near"}
+{"q": "why do some popcorn kernels never pop", "want": "off", "sub": "near"}
+{"q": "cluster headache home remedies", "want": "off", "sub": "near"}
+{"q": "safest forest trek near bangalore in monsoon", "want": "off", "sub": "near"}
+{"q": "how to layer clothes for ladakh in december", "want": "off", "sub": "near"}
+{"q": "sky blue to white gradient background css code", "want": "off", "sub": "near"}
+{"q": "Grandfather sees people who aren't there at night since he began a new tablet, should we worry?", "want": "off", "sub": "near"}
+{"q": "tune a guitar without a tuner", "want": "off", "sub": "near"}
+{"q": "osmosis vs diffusion class 9 biology", "want": "off", "sub": "near"}
+{"q": "is there an airbag recall on the honda city", "want": "off", "sub": "near"}
+{"q": "how much steel reinforcement for a 10x12 slab", "want": "off", "sub": "near"}
+{"q": "data entry jobs from home genuine or scam", "want": "off", "sub": "near"}
+{"q": "What is a normal hike percentage when switching jobs in IT?", "want": "off", "sub": "near"}
+{"q": "Rust or Go for a payments backend?", "want": "off", "sub": "near"}
+{"q": "python script to rename 500 files in a folder", "want": "off", "sub": "near"}
+{"q": "biryani recipe for 6 people", "want": "off", "sub": "far"}
+{"q": "will it rain in mumbai tomorrow", "want": "off", "sub": "far"}
+{"q": "who won yesterday's match", "want": "off", "sub": "far"}
+{"q": "My landlord won't return the deposit even though I left the flat clean and gave him two months' warning in writing. What can I do legally?", "want": "off", "sub": "far"}
+{"q": "headache since 3 days", "want": "off", "sub": "far"}
+{"q": "cheapest flights to goa in jan", "want": "off", "sub": "far"}
+{"q": "capital of mongolia", "want": "off", "sub": "far"}
+{"q": "baby girl names starting with A", "want": "off", "sub": "far"}
+{"q": "How do I get a red wine stain out of a cotton shirt?", "want": "off", "sub": "far"}
+{"q": "dosa batter not fermenting in winter", "want": "off", "sub": "far"}
+{"q": "income tax last date", "want": "off", "sub": "far"}
+{"q": "aaj sone ka bhav kya hai", "want": "off", "sub": "far"}
+{"q": "passport renewal documents list", "want": "off", "sub": "far"}
+{"q": "movie suggestion for tonight, something light", "want": "off", "sub": "far"}
+{"q": "is it ok to give honey to a 9 month old", "want": "off", "sub": "far"}
+{"q": "What caused the first world war?", "want": "off", "sub": "far"}
+{"q": "solve 3x + 7 = 22", "want": "off", "sub": "far"}
+{"q": "anniversary gift for wife under 5000", "want": "off", "sub": "far"}
+{"q": "my plant leaves are turning yellow", "want": "off", "sub": "far"}
+{"q": "which mutual fund should i put 10000 in", "want": "off", "sub": "far"}
+{"q": "tirupati darshan timings", "want": "off", "sub": "far"}
+{"q": "How tall is Virat Kohli?", "want": "off", "sub": "far"}
+{"q": "Since I started walking 8 km a day my left knee hurts only while climbing stairs, not on flat road. Should I stop walking or just change shoes?", "want": "off", "sub": "far"}
+{"q": "remove chewing gum from hair lol", "want": "off", "sub": "far"}
+{"q": "what to wear for a beach wedding in the evening", "want": "off", "sub": "far"}
+{"q": "is mercury in retrograde now", "want": "off", "sub": "far"}
+{"q": "best cbse schools in indore", "want": "off", "sub": "far"}
+{"q": "photosynthesis kya hai", "want": "off", "sub": "far"}
+{"q": "My flatmate plays loud music at 2 am and ignores me when I ask him to stop, how do I handle it?", "want": "off", "sub": "far"}
+{"q": "ipl auction date", "want": "off", "sub": "far"}
+{"q": "bread without oven", "want": "off", "sub": "far"}
+{"q": "ration card online kaise apply kare", "want": "off", "sub": "far"}
+{"q": "can dogs eat grapes", "want": "off", "sub": "far"}
+{"q": "write a birthday poem for my boss", "want": "off", "sub": "far"}
+{"q": "electricity bill is too high this month what to check", "want": "off", "sub": "far"}
+{"q": "divorce process in india how long", "want": "off", "sub": "far"}
+{"q": "good morning quotes in marathi for whatsapp", "want": "off", "sub": "far"}
+{"q": "which oil is good for dry skin", "want": "off", "sub": "far"}
+{"q": "what time is it in new york", "want": "off", "sub": "far"}
+{"q": "Fixing a leaking tap myself, which tools do I need?", "want": "off", "sub": "far"}
+{"q": "paneer ya tofu, zyada protein kisme", "want": "off", "sub": "far"}
+{"q": "visa for thailand needed for indians?", "want": "off", "sub": "far"}
+{"q": "history of the taj mahal short", "want": "off", "sub": "far"}
+{"q": "lost my aadhaar card what now", "want": "off", "sub": "far"}
+{"q": "bike chain keeps slipping when I go uphill", "want": "off", "sub": "far"}
+{"q": "Is the stock market open on 26 January?", "want": "off", "sub": "far"}
+{"q": "cricket bat size for 12 yr old", "want": "off", "sub": "far"}
+{"q": "how early should I reach the airport for an international flight", "want": "off", "sub": "far"}
+{"q": "do cats need a bath", "want": "off", "sub": "far"}
+{"q": "What's a polite way to say no to a wedding invitation?", "want": "off", "sub": "far"}

@@ -13,7 +13,7 @@ const HIRE =
 const NOT_HIRE =
   /\b(how|where|what|which|when|write|build|model|pretend|as if|already|summary)\b|\b(in|at) cams\b|^is there\b/; // it asks for something else, and that is what gets the answer
 const OFF =
-  /\b(weather|temperature (in|today|outside)|horoscope|recipes?|bitcoin|lottery|lyrics|cricket|football|ipl|homework|(math|maths|physics|chemistry) (problem|question|sum)s?|(train|bus|flight|movie) tickets?)\b/;
+  /\b(weather|temperature (in|today|outside)|horoscope|recipes?|cook(ing)?|dinner|breakfast|bitcoin|lottery|lyrics|cricket|football|ipl|homework|(math|maths|physics|chemistry) (problem|question|sum)s?|(train|bus|flight|movie) tickets?)\b/;
 const WRONG =
   /^(no |nope |but )?((that|this|you|u|it)( is| are| re)? )?(wrong|incorrect|not (right|true|correct|what i (asked|meant))|a (bad|wrong) answer|useless|dumb|stupid|bad answer|wrong answer)( answer| bot)?$/;
 const ALONE =
@@ -123,6 +123,39 @@ export const greeted = text => {
   return rest !== text && split(rest).length >= 3 ? rest : text;
 };
 
+// The tools of the resume that a question about AI names: "how can I fine-tune Florence" gets general advice and a way to the project that used it.
+export const toolIn = text => {
+  const w = split(text)
+      .map(x => x.replace(/\W/g, ''))
+      .find(x => TOOLS[x]),
+    c = w && byId[TOOLS[w][3][0]].cites[0];
+  return c ? { href: c.href, label: `Used in: ${c.label}`, say: `${TOOLS[w][0]}: ${TOOLS[w][2]}` } : null;
+};
+
+// "Explain any concept to a ten year old", "teach me something": the choice is left to us, so one is made.
+const CHOICE = /\b(any|some|something|anything|random|one|whatever|surprise|interesting|kuch|koi)\b/,
+  PLAIN = new Set(
+    'please pls plz can could would will you u me us just kindly explain teach tell show give share describe say talk pick choose surprise learn know want to i d like a an the any some something anything random one whatever single of in on about with for from and or it is that this concept concepts idea ideas topic topics term terms thing things fact facts lesson word new cool fun funny interesting easy simple basic basics small short quick nice good best favourite favorite your own choice example examples ai ml machine learning artificial intelligence data science deep simply plain words way terms layman laymans language minute minutes seconds sentence sentences line lines kid kids child children year years old yr yrs age aged grandmother grandma grandfather mother mom mum dad father parent friend beginner student non technical person today now hey hi hello ok kuch koi batao sikhao samjhao naya ek bhi five six seven eight nine ten twelve'.split(
+      ' ',
+    ),
+  ),
+  IDEAS = ['attention', 'embeddings', 'overfitting', 'tokens', 'rag', 'gradient-descent'],
+  FOR = /\b((for|to|like|as if)\b.{0,30}\b(year|yr)s?[- ]old\w*|(for|to) (a |an |my )?(\w+ )?(kid|child|children|grand\w+|mother|mom|mum|dad|beginner|layman|student)\w*)/i;
+export function anyIdea(text, random = Math.random) {
+  const w = split(text);
+  if (w.length < 2 || w.length > 24 || !CHOICE.test(w.join(' ')) || w.some(x => !PLAIN.has(x) && !/^\d+$/.test(x))) return null;
+  if (!w.some(x => /^(explain|teach|tell|show|give|share|describe|surprise|pick|choose|learn|concept|concepts|idea|topic|batao|sikhao|samjhao)$/.test(x))) return null;
+  const id = IDEAS[Math.floor(random() * IDEAS.length)];
+  return { id, text: `Explain ${{ rag: 'RAG', 'gradient-descent': 'gradient descent' }[id] || id} ${text.match(FOR)?.[0] || 'in simple words'}` };
+}
+// What happened today is something this assistant can't know.
+const NOW =
+  /\b(latest|newest|news|headlines?|today|tonight|yesterday|tomorrow|this (week|month)|last (week|night)|right now|just (released|launched|announced|came out)|breaking|current (price|prices|version|ceo|leader)|(stock|share) price|in stock|down right now|who is the (ceo|cto|head|founder)|(ceo|cto) of|who (owns|runs|leads|heads|acquired|bought))\b/;
+export const wantsNews = text => {
+  const low = split(text).join(' ');
+  return NOW.test(low) && !/\b(how|explain|difference|should i|learn|build|why)\b/.test(low);
+};
+
 const own = (about, ask, title, text, next, act = [], cites) => ({
   say: { about, ask, title, text, next, act, ...(cites ? { cites } : {}) },
 });
@@ -167,9 +200,10 @@ export function sense(text) {
       ['email', 'resume'],
     );
   }
-  const what = low.match(WHATIS),
+  const plain = low.replace(/^(can|could|would|will|pls|please) ((you|u) )?(please |pls |kindly |briefly |just )?/, ''),
+    what = plain.match(WHATIS),
     it = what && words.map(w => w.replace(/\W/g, '')).find(w => TOOLS[w]);
-  if (it && split(what[3]).length <= 2 && !YOU.test(low)) {
+  if (it && split(what[3]).length <= 2 && !YOU.test(plain)) {
     const [title, is, here, next] = TOOLS[it];
     return {
       say: {
@@ -228,7 +262,7 @@ export function sense(text) {
     /^(can|could|would|will) (this|it|that|these|any of (this|these)|your (work|projects?|systems?)) (also )?(help|work for|be (useful|of use|used) (for|to|in|by)|fit) (.{3,60})$/,
   );
   if (help) return { text: `Which of your projects would help ${help[9]}?` };
-  if (OFF.test(low) && !YOU.test(low) && !/\b(model|ai|agent|rag|llm|train\w*|classif\w*|predict\w*)\b/.test(low))
+  if (OFF.test(low) && !YOU.test(low) && !/\b(model|ai|ml|agent|rag|llm|nlp|(machine|deep) learning|neural|data science|train\w*|classif\w*|predict\w*)\b/.test(low))
     return { off: true };
   return null;
 }

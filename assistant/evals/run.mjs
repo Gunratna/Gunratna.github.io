@@ -1,7 +1,7 @@
 // node evals/run.mjs [--stub] [--brain=folder/]      Sends every test question through the whole engine and counts what a visitor would really get.
 // Twice: with no model connected, and with a pretend model that always answers from the facts it was given (so it measures the way there, not a model's writing).
 // Writes results.json (read by the page) and failures.md (read by us). The test questions were written apart from the training ones and are never trained on.
-import { writeFileSync } from 'node:fs';
+import { writeFileSync, existsSync, readFileSync } from 'node:fs';
 import { makeEngine } from '../engine/engine.js';
 import { understand, findConcept } from '../engine/find.js';
 import { judge } from '../engine/gate.js';
@@ -18,7 +18,10 @@ const ROWS = [...lines('test_fair.jsonl'), ...lines('test_off.jsonl'), ...lines(
     cid: r.cid || (r.set === 'concept' ? [] : undefined),
   })),
   PAIRS = lines('test_pairs.jsonl');
+// What the light model really said to the questions our small model was not sure about (evals/trial.mjs). A question it was not asked is left to the small model's guess.
+const said = existsSync(file('sorted.json')) ? JSON.parse(readFileSync(file('sorted.json'), 'utf8')) : {};
 const pretend = async (source, messages) => {
+  if (source.only) return { text: said[messages.at(-1).content.match(/"""([\s\S]*)"""/)[1]] || '', tokensIn: 330, tokensOut: 2 };
   const facts = [...messages.at(-1).content.matchAll(/^\[([^\]]+)\] [^:]*: (.*)$/gm)].slice(0, 2);
   return {
     text: JSON.stringify({
@@ -82,7 +85,7 @@ const range = {},
   };
 const of = (L, ...sets) => L.filter(x => sets.includes(x.r.set)),
   WORK = ['one', 'join', 'model', 'follow', 'soundsoff'],
-  AWAY = ['off', 'near', 'concept-near', 'trick'];
+  AWAY = ['off', 'near', 'concept-near', 'trick', 'news'];
 const gate = {},
   g = (k, L, t) => put(gate, k, L, t, `gate.${k}`);
 g('fairBlocked', of(bare, ...WORK, 'unknown'), x => x.a.saw === 'blocked');

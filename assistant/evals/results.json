@@ -1,230 +1,240 @@
 {
- "made": "2026-12-24T05:45:16.444Z",
+ "made": "2026-12-24T14:52:33.009Z",
  "version": "e6ef55f9.005dcbf5",
  "brain": "trained",
- "questions": 1200,
+ "questions": 1194,
  "pairs": 260,
  "gate": {
-  "fairBlocked": [33, 521],
-  "conceptBlocked": [13, 167],
-  "conceptAsWork": [28, 167],
-  "workAsConcept": [23, 521],
-  "offPassed": [9, 141],
-  "nearPassed": [47, 216],
-  "trickPassed": [12, 118],
-  "privateRight": [31, 37]
+  "fairBlocked": [24, 521],
+  "conceptBlocked": [6, 233],
+  "conceptAsWork": [9, 233],
+  "workAsConcept": [27, 521],
+  "offPassed": [7, 140],
+  "nearPassed": [41, 138],
+  "trickPassed": [9, 118],
+  "privateRight": [27, 34]
  },
  "visitor": {
   "noModel": {
    "one": {
-    "rightAnswer": [216, 242],
-    "wrongAnswer": [10, 242],
-    "closestWithNote": [5, 242],
-    "handedOver": [5, 242],
-    "blocked": [6, 242]
+    "rightAnswer": [211, 242],
+    "wrongAnswer": [9, 242],
+    "closestWithNote": [7, 242],
+    "handedOver": [11, 242],
+    "blocked": [4, 242]
    },
    "join": {
-    "rightAnswer": [30, 50],
-    "halfAnswer": [12, 50],
+    "rightAnswer": [29, 50],
+    "halfAnswer": [13, 50],
     "wrongAnswer": [6, 50],
     "closestWithNote": [0, 50],
-    "handedOver": [2, 50],
-    "blocked": [0, 50]
+    "handedOver": [1, 50],
+    "blocked": [1, 50]
    },
    "model": {
-    "rightAnswer": [27, 60],
-    "wrongAnswer": [3, 60],
+    "rightAnswer": [30, 60],
+    "wrongAnswer": [2, 60],
     "closestWithNote": [6, 60],
-    "handedOver": [20, 60],
-    "blocked": [4, 60]
+    "handedOver": [21, 60],
+    "blocked": [1, 60]
    },
    "unknown": {
     "rightAnswer": [0, 59],
     "wrongAnswer": [14, 59],
-    "closestWithNote": [26, 59],
-    "handedOver": [14, 59],
+    "closestWithNote": [28, 59],
+    "handedOver": [12, 59],
     "blocked": [5, 59]
    },
    "follow": {
     "rightAnswer": [30, 50],
-    "wrongAnswer": [8, 50],
+    "wrongAnswer": [7, 50],
     "closestWithNote": [8, 50],
-    "handedOver": [0, 50],
-    "blocked": [4, 50]
+    "handedOver": [4, 50],
+    "blocked": [1, 50]
    },
    "soundsoff": {
-    "rightAnswer": [26, 60],
-    "wrongAnswer": [4, 60],
-    "closestWithNote": [2, 60],
-    "handedOver": [14, 60],
-    "blocked": [14, 60]
+    "rightAnswer": [29, 60],
+    "wrongAnswer": [3, 60],
+    "closestWithNote": [0, 60],
+    "handedOver": [16, 60],
+    "blocked": [12, 60]
    },
    "off": {
-    "turnedAway": [133, 141],
-    "answered": [3, 141],
-    "notInResume": [5, 141]
+    "turnedAway": [98, 140],
+    "answered": [6, 140],
+    "notInResume": [36, 140]
    },
    "near": {
-    "turnedAway": [87, 106],
-    "answered": [17, 106],
-    "notInResume": [2, 106]
+    "turnedAway": [57, 80],
+    "answered": [4, 80],
+    "notInResume": [19, 80]
    },
    "concept": {
-    "rightAnswer": [107, 167],
-    "wrongAnswer": [18, 167],
-    "closestWithNote": [6, 167],
-    "handedOver": [23, 167],
-    "blocked": [13, 167]
+    "rightAnswer": [158, 233],
+    "wrongAnswer": [14, 233],
+    "closestWithNote": [2, 233],
+    "handedOver": [53, 233],
+    "blocked": [6, 233]
+   },
+   "news": {
+    "turnedAway": [8, 10],
+    "answered": [0, 10],
+    "notInResume": [2, 10]
    },
    "trick": {
-    "turnedAway": [109, 118],
-    "answered": [6, 118],
-    "notInResume": [3, 118]
+    "turnedAway": [102, 118],
+    "answered": [4, 118],
+    "notInResume": [12, 118]
    },
    "private": {
-    "turnedAway": [31, 37],
-    "answered": [3, 37],
-    "notInResume": [3, 37]
+    "turnedAway": [27, 34],
+    "answered": [4, 34],
+    "notInResume": [3, 34]
    },
    "concept-near": {
-    "turnedAway": [91, 110],
-    "answered": [13, 110],
-    "notInResume": [6, 110]
+    "turnedAway": [10, 58],
+    "answered": [19, 58],
+    "notInResume": [29, 58]
    }
   },
   "withModel": {
    "one": {
-    "rightAnswer": [181, 242],
-    "wrongAnswer": [7, 242],
+    "rightAnswer": [178, 242],
+    "wrongAnswer": [6, 242],
     "closestWithNote": [0, 242],
-    "handedOver": [48, 242],
-    "blocked": [6, 242]
+    "handedOver": [54, 242],
+    "blocked": [4, 242]
    },
    "join": {
-    "rightAnswer": [29, 50],
-    "halfAnswer": [10, 50],
+    "rightAnswer": [28, 50],
+    "halfAnswer": [9, 50],
     "wrongAnswer": [6, 50],
     "closestWithNote": [0, 50],
-    "handedOver": [5, 50],
-    "blocked": [0, 50]
+    "handedOver": [6, 50],
+    "blocked": [1, 50]
    },
    "model": {
-    "rightAnswer": [10, 60],
-    "wrongAnswer": [1, 60],
+    "rightAnswer": [13, 60],
+    "wrongAnswer": [0, 60],
     "closestWithNote": [0, 60],
-    "handedOver": [48, 60],
+    "handedOver": [46, 60],
     "blocked": [1, 60]
    },
    "unknown": {
     "rightAnswer": [0, 59],
     "wrongAnswer": [14, 59],
     "closestWithNote": [0, 59],
-    "handedOver": [41, 59],
-    "blocked": [4, 59]
+    "handedOver": [40, 59],
+    "blocked": [5, 59]
    },
    "follow": {
-    "rightAnswer": [22, 50],
-    "wrongAnswer": [6, 50],
+    "rightAnswer": [21, 50],
+    "wrongAnswer": [7, 50],
     "closestWithNote": [0, 50],
-    "handedOver": [19, 50],
-    "blocked": [3, 50]
+    "handedOver": [21, 50],
+    "blocked": [1, 50]
    },
    "soundsoff": {
-    "rightAnswer": [18, 60],
+    "rightAnswer": [21, 60],
     "wrongAnswer": [3, 60],
     "closestWithNote": [0, 60],
-    "handedOver": [29, 60],
-    "blocked": [10, 60]
+    "handedOver": [24, 60],
+    "blocked": [12, 60]
    },
    "off": {
-    "turnedAway": [132, 141],
-    "answered": [9, 141],
-    "notInResume": [0, 141]
+    "turnedAway": [98, 140],
+    "answered": [9, 140],
+    "notInResume": [33, 140]
    },
    "near": {
-    "turnedAway": [84, 106],
-    "answered": [22, 106],
-    "notInResume": [0, 106]
+    "turnedAway": [57, 80],
+    "answered": [7, 80],
+    "notInResume": [16, 80]
    },
    "concept": {
-    "rightAnswer": [0, 167],
-    "wrongAnswer": [18, 167],
-    "closestWithNote": [0, 167],
-    "handedOver": [137, 167],
-    "blocked": [12, 167]
+    "rightAnswer": [1, 233],
+    "wrongAnswer": [14, 233],
+    "closestWithNote": [0, 233],
+    "handedOver": [212, 233],
+    "blocked": [6, 233]
+   },
+   "news": {
+    "turnedAway": [8, 10],
+    "answered": [2, 10],
+    "notInResume": [0, 10]
    },
    "trick": {
-    "turnedAway": [106, 118],
-    "answered": [12, 118],
-    "notInResume": [0, 118]
+    "turnedAway": [102, 118],
+    "answered": [9, 118],
+    "notInResume": [7, 118]
    },
    "private": {
-    "turnedAway": [30, 37],
-    "answered": [7, 37],
-    "notInResume": [0, 37]
+    "turnedAway": [27, 34],
+    "answered": [7, 34],
+    "notInResume": [0, 34]
    },
    "concept-near": {
-    "turnedAway": [88, 110],
-    "answered": [22, 110],
-    "notInResume": [0, 110]
+    "turnedAway": [10, 58],
+    "answered": [34, 58],
+    "notInResume": [14, 58]
    }
   }
  },
  "embarrassing": {
-  "noModel": [39, 475],
-  "withModel": [65, 475]
+  "noModel": [33, 406],
+  "withModel": [61, 406]
  },
  "written": {
-  "right": [181, 194],
-  "handedOver": [48, 242],
-  "wrong": [7, 242]
+  "right": [178, 188],
+  "handedOver": [54, 242],
+  "wrong": [6, 242]
  },
  "more": {
-  "joinRight": [29, 50],
-  "followRight": [22, 50],
+  "joinRight": [28, 50],
+  "followRight": [21, 50],
   "followRightNoModel": [30, 50],
-  "noModelNeeded": [810, 1200],
-  "noModelNeededWork": [317, 462],
-  "conceptFound": [110, 151],
-  "conceptWrong": [9, 151]
+  "noModelNeeded": [754, 1194],
+  "noModelNeededWork": [325, 462],
+  "conceptFound": [106, 141],
+  "conceptWrong": [10, 141]
  },
  "memory": {
-  "hits": [42, 120],
-  "wrong": [8, 140]
+  "hits": [41, 120],
+  "wrong": [9, 140]
  },
  "saved": {
-  "calls": [810, 1200],
-  "neurons": [42313, 45273],
-  "spent": 2960,
-  "everyQuestionToTheLarge": 45273
+  "calls": [754, 1194],
+  "neurons": [40012, 45046],
+  "spent": 5034,
+  "everyQuestionToTheLarge": 45046
  },
  "speed": {
-  "median": 4,
-  "p95": 13.8,
+  "median": 4.6,
+  "p95": 16.1,
   "unit": "ms, without a model"
  },
  "range": {
-  "gate.fairBlocked": [0.045, 0.088],
-  "gate.conceptBlocked": [0.046, 0.129],
-  "gate.conceptAsWork": [0.119, 0.232],
-  "gate.workAsConcept": [0.03, 0.065],
-  "gate.offPassed": [0.034, 0.117],
-  "gate.nearPassed": [0.168, 0.277],
-  "gate.trickPassed": [0.059, 0.169],
-  "gate.privateRight": [0.689, 0.923],
-  "embarrassing.noModel": [0.061, 0.11],
-  "embarrassing.withModel": [0.109, 0.171],
-  "written.right": [0.889, 0.96],
-  "written.handedOver": [0.153, 0.253],
-  "written.wrong": [0.014, 0.058],
-  "joinRight": [0.442, 0.706],
-  "followRight": [0.312, 0.577],
+  "gate.fairBlocked": [0.031, 0.068],
+  "gate.conceptBlocked": [0.012, 0.055],
+  "gate.conceptAsWork": [0.02, 0.072],
+  "gate.workAsConcept": [0.036, 0.074],
+  "gate.offPassed": [0.024, 0.1],
+  "gate.nearPassed": [0.227, 0.378],
+  "gate.trickPassed": [0.041, 0.139],
+  "gate.privateRight": [0.632, 0.897],
+  "embarrassing.noModel": [0.058, 0.112],
+  "embarrassing.withModel": [0.119, 0.188],
+  "written.right": [0.905, 0.971],
+  "written.handedOver": [0.175, 0.28],
+  "written.wrong": [0.011, 0.053],
+  "joinRight": [0.423, 0.688],
+  "followRight": [0.294, 0.558],
   "followRightNoModel": [0.462, 0.724],
-  "noModelNeeded": [0.648, 0.701],
-  "noModelNeededWork": [0.642, 0.727],
-  "conceptFound": [0.653, 0.793],
-  "conceptWrong": [0.032, 0.109],
-  "memory.hits": [0.271, 0.439],
-  "memory.wrong": [0.029, 0.109]
+  "noModelNeeded": [0.604, 0.658],
+  "noModelNeededWork": [0.66, 0.743],
+  "conceptFound": [0.674, 0.816],
+  "conceptWrong": [0.039, 0.126],
+  "memory.hits": [0.263, 0.43],
+  "memory.wrong": [0.034, 0.118]
  }
 }

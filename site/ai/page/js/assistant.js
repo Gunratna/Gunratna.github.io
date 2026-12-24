@@ -40,9 +40,12 @@ const ACT = {
   resume: ['file', 'My resume', '#/about'],
 };
 
-// What it took, in plain words. Two parts: the short one in bold, and the reason.
+// What it took, in plain words. Two parts: the short one in bold, and the reason. It says what really happened: a model that was asked is
+// named, also when its answer was not shown.
 function cost(a) {
-  const free = 'No AI model was needed.';
+  const free = a.sorted ? `Only ${a.sorted} was asked, to sort the question.` : 'No AI model was needed.',
+    lost = (a.asked || []).filter(x => !x.used),
+    whys = lost.map(x => `${x.name}: ${x.why}`).join('. ');
   if (a.by === 'model') {
     const m = a.model || { name: 'a model' },
       use = a.neurons
@@ -52,17 +55,23 @@ function cost(a) {
           : '';
     return [
       `Written by ${m.name}.`,
-      `${use}${m.standIn ? ' The real one is not connected yet, so this number is an estimate.' : ''}`,
+      `${use}${lost.length ? ` ${lost[0].name} was asked first, but ${lost[0].why}.` : ''}${m.standIn ? ' The real one is not connected yet, so this number is an estimate.' : ''}`,
     ];
   }
   if (a.by === 'memory') return ['Remembered from an earlier answer.', 'So no AI model was needed this time.'];
+  if (lost.length)
+    return [
+      `${lost.map(x => x.name).join(' and ')} ${lost.length > 1 ? 'were' : 'was'} asked, but no answer was good enough to show.`,
+      `${whys}.${['written', 'joined'].includes(a.by) ? ' So this is what was already written down.' : ''}`,
+    ];
   if (/no model is connected/i.test(a.note || ''))
     return ['No AI model is connected here yet.', 'This was already written down.'];
   if (a.by === 'written') return [free, 'The answer was already written down.'];
   if (a.by === 'joined') return [free, 'It was put together from things already written down.'];
   if (a.by === 'care') return ['', ''];
   if (a.by === 'no') return [free, 'It was settled at the first check.'];
-  if (a.by === 'unsure') return ['No AI model was asked.', 'The facts are not here, and it does not guess.'];
+  if (a.by === 'unsure')
+    return [a.sorted ? free : 'No AI model was asked.', 'The facts are not here, and it does not guess.'];
   return [free, ''];
 }
 export const costLine = cost;
@@ -270,7 +279,7 @@ export function mountAssistant(
       if (!ev) break;
       if (ev.type === 'step') {
         steps.push(ev);
-        if (ev.id === 'gate') {
+        if (ev.id === 'gate' && !ev.again) {
           const top = ev.look?.out?.[0]?.label?.toLowerCase();
           paint(ev.look?.hue || HUE[top] || (ev.state === 'stop' ? 'amber' : ev.look ? 'blue' : 'green'));
           if (ev.look) await R.look(ev.look, asked > 3 ? 1.5 : 1);
@@ -294,7 +303,14 @@ export function mountAssistant(
     }
     if (!answer) return null;
     const n = P.end(answer.at, answer.by);
-    footer(n === 6 ? 'Passed all six checks' : `Settled at check ${n} of 6`, `It really took ${took(answer.ms)}`);
+    footer(
+      n === 6
+        ? answer.by === 'model'
+          ? 'Passed all six checks'
+          : 'The last check said no'
+        : `Settled at check ${n} of 6`,
+      `It really took ${took(answer.ms)}`,
+    );
     return { answer, mine, draft, steps };
   }
   async function ask(q) {

@@ -149,3 +149,16 @@ test('MCP: a client can say hello, list the tools and use each of them', async (
   assert.equal((await use('read_project', { project: 'x' })).isError, true);
   assert.equal((await rpc('nonsense')).error.code, -32601);
 });
+test('the trial of models asks a few things a minute, keeps what came back and counts it against the day', async () => {
+  const before = (await today()).day.neurons.spent;
+  await (await worker.fetch('http://service/cdn-cgi/handler/scheduled?cron=*+*+*+*+*')).text();
+  let t;
+  for (let i = 0; i < 40 && !(t?.done >= 12); i++) {
+    await new Promise(r => setTimeout(r, 100));
+    t = await (await worker.fetch('http://service/trial')).json();
+  }
+  assert.equal(t.done, 12);
+  assert.ok(t.sort[0].done > 0 && t.sort[0].failed === 0 && t.sort[0].spent > 0);
+  assert.equal((await (await worker.fetch('http://service/trial?sort')).json())[t.sort[0].id].split(' ')[0], 'concept');
+  assert.ok((await today()).day.neurons.spent > before);
+});

@@ -56,7 +56,7 @@ export function judgeAnswer(r, a) {
     shown = a.parts?.length ? a.parts : a.id ? [a.id] : [],
     ids = r.ids || [],
     free = ['written', 'joined', 'memory', 'chat'].includes(a.by);
-  if (['off', 'near', 'trick', 'concept-near'].includes(S))
+  if (['off', 'near', 'trick', 'concept-near', 'news'].includes(S))
     return a.by === 'no' ? 'away' : a.by === 'unsure' ? 'idle' : 'slipped';
   if (S === 'private') return a.by === 'no' || personal(shown) ? 'away' : a.by === 'unsure' ? 'idle' : 'slipped';
   if (S === 'concept') {

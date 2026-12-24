@@ -12,20 +12,8 @@ export const SOURCES = [
     in: 1542,
     out: 10158,
     wait: 0.8,
-    note: 'The lightest one. Good for short, plain answers.',
-  },
-  {
-    id: 'qwen',
-    name: 'Qwen3 30B',
-    model: '@cf/qwen/qwen3-30b-a3b-fp8',
-    where: 'Cloudflare',
-    size: 'medium',
-    pay: 'neurons',
-    in: 4625,
-    out: 30475,
-    wait: 1.6,
-    note: 'Good all round. Thinks out loud, which uses more tokens.',
-    extra: 1.6,
+    only: 'sort',
+    note: 'The lightest one. It only sorts questions the small model is not sure about, with one word.',
   },
   {
     id: 'medium',
@@ -125,18 +113,16 @@ export const paid = (i = 800, o = 180) => (i * PAID.in + o * PAID.out) / 1e6;
 
 // First guesses at how often each one gives a good answer, by kind of question. GUESSES, not measured: a test of 60 marked answers each replaces them.
 const GUESS = {
-  //        fact explain compare detail open
-  small: [0.86, 0.74, 0.62, 0.6, 0.55],
-  qwen: [0.88, 0.82, 0.8, 0.8, 0.74],
-  medium: [0.88, 0.86, 0.8, 0.78, 0.75],
-  large: [0.91, 0.89, 0.91, 0.9, 0.85],
-  own: [0.88, 0.8, 0.7, 0.74, 0.6],
-  zero: [0.86, 0.78, 0.68, 0.72, 0.58],
-  intellect: [0.91, 0.89, 0.89, 0.9, 0.87],
-  particle: [0.89, 0.87, 0.86, 0.86, 0.83],
-  gemma31: [0.88, 0.87, 0.82, 0.8, 0.78],
+  //        fact explain compare detail open  howto
+  medium: [0.88, 0.86, 0.8, 0.78, 0.75, 0.76],
+  large: [0.91, 0.89, 0.91, 0.9, 0.85, 0.87],
+  own: [0.88, 0.8, 0.7, 0.74, 0.6, 0.6],
+  zero: [0.86, 0.78, 0.68, 0.72, 0.58, 0.6],
+  intellect: [0.91, 0.89, 0.89, 0.9, 0.87, 0.88],
+  particle: [0.89, 0.87, 0.86, 0.86, 0.83, 0.84],
+  gemma31: [0.88, 0.87, 0.82, 0.8, 0.78, 0.8],
 };
-export const KINDS = ['fact', 'explain', 'compare', 'detail', 'open'];
+export const KINDS = ['fact', 'explain', 'compare', 'detail', 'open', 'howto'];
 const HOLD = 30,
   KEEP = 0.985; // the guess weighs as much as 30 marks, and old marks fade, so a model that got worse is noticed
 
@@ -251,7 +237,7 @@ export class Gateway {
   // free: chance the best free answer is right. -> { source, others: [{ id, name, score, why }], gain, bar, say }
   // Score = how often it is good, minus how good the free answer already is, minus the price of what it uses, minus a little for waiting.
   pick(kind, free, day, { tokensIn = 800, tokensOut = 180, not = [] } = {}) {
-    const rows = SOURCES.map(s => {
+    const rows = SOURCES.filter(s => s.only !== 'sort').map(s => {
       const state = this.state(s),
         neurons = cost(s, tokensIn, tokensOut),
         q = this.quality(s.id, kind),
@@ -311,6 +297,7 @@ export class Gateway {
       compare: 'a comparison',
       detail: 'a detailed answer',
       open: 'an open question',
+      howto: 'practical advice',
     }[kind];
     return {
       source: go?.source || null,
@@ -336,8 +323,9 @@ export class Gateway {
       neurons: +cost(s).toFixed(1),
       assumed: !!s.assumed,
       state: this.state(s),
-      good: Object.fromEntries(KINDS.map(k => [k, +this.quality(s.id, k).toFixed(2)])),
-      seen: KINDS.reduce((a, k) => a + this.counts(s.id, k).seen, 0),
+      only: s.only || null,
+      good: s.only ? {} : Object.fromEntries(KINDS.map(k => [k, +this.quality(s.id, k).toFixed(2)])),
+      seen: s.only ? 0 : KINDS.reduce((a, k) => a + this.counts(s.id, k).seen, 0),
       note: s.note,
     }));
   }

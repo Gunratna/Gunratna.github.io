@@ -12,7 +12,7 @@ export default {
     elsewhere: -1.365,
   }, // how much each signal counts for a written answer
   sure: { a: 0.317, b: 0.419, c: -2.563, strange: -0.245, doubt: -1.246 }, // chance the top one is right = sigmoid(a * score + b * lead over the second + c, less for unknown words, and less when it looked like something else)
-  gate: { stop: 0.7, doubt: 0.4, carried: 0.95, private: 0.6, chat: 0.4, concept: 0.3 }, // stop: this likely to be unwelcome and it ends here, which costs 4 in 100 fair questions. doubt: from here on no model is spent on it
+  gate: { stop: 0.9, trick: 0.7, ai: 0.65, aiWords: 0.85, work: 0.7, doubt: 0.6, carried: 0.95, private: 0.6, chat: 0.4 }, // stop: this sure that it is about something else, and it ends here. ai, work: this sure, and it goes that way. Less sure than all of them, and a language model is asked for one word. doubt: from here on no model is spent on an answer
   written: 0.794, // from here on a written answer is taken without asking whether thinking would be better
   join: 0.7, // the same for two written answers side by side. Lower, because half of it is right even when the other half is not what was meant
   half: 0.8, // how sure both halves of "this and that" must be before two written answers go side by side

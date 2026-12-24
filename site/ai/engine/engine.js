@@ -6,15 +6,16 @@ import { PASSAGES, MISSING, byId, factById } from './facts.js';
 import { clean, spot, scrub, care } from './rules.js';
 import { resolve } from './context.js';
 import { find, understand, evidence, describe, notesOn, conceptName, shortName, inText, conceptById } from './find.js';
-import { judge } from './gate.js';
+import { judge, HELP, aiWords } from './gate.js';
 import { Memory, VERSION, print } from './memory.js';
 import { Day } from './budget.js';
 import { Gateway, SOURCES, need, paid, cost } from './models.js';
-import { build, buildIdea, parse, whole, tokens, SCHEMA } from './prompt.js';
+import { build, buildIdea, buildSort, readSort, SORTS, parse, whole, tokens, SCHEMA } from './prompt.js';
 import { check, checkSentence, shelf, OPEN as COMMON } from './check.js';
 import { asFact, terms } from './library.js';
 import { Trace } from './trace.js';
-import { greeted, sense } from './sense.js';
+import { numbersIn } from './numbers.js';
+import { greeted, sense, anyIdea, wantsNews, toolIn } from './sense.js';
 import { PROJECTS, LABEL, NAME, ASKING } from './topics.js';
 import W from './weights.js';
 
@@ -45,7 +46,18 @@ const SAY = {
     title: 'Not a question I can take',
     text: 'I only answer questions about my work and about AI here, so I will leave that one. Ask me how one of the projects works.',
   },
-  noNote: { title: 'No note on that yet', text: 'There is no checked note on that here, so I will not guess.' },
+  noNote: {
+    title: 'No good answer to that right now',
+    text: 'There is no note on that here, and no AI model gave an answer good enough to show. Try it once more in a moment, or in other words.',
+  },
+  news: {
+    title: 'No live news here',
+    text: 'I can’t look anything up, so I don’t know today’s news, prices or releases. Ask me how something in AI works, or how to choose or build it, and I can help.',
+  },
+  sort: {
+    title: 'What is that about?',
+    text: 'I am not sure if that is about my work, about AI or about something else. Ask it once more with a word or two about what you mean.',
+  },
   private: {
     title: 'One for an email',
     text: 'That is not something I share on this page. Email me and I will answer you myself.',
@@ -133,6 +145,43 @@ export function makeEngine({
   let n = 0,
     talk = [],
     log = [];
+  // A question the small model is not sure about goes to a light language model for one word. It costs less than one unit, and the same
+  // question is never sorted twice. No answer within four seconds, or no model here, and the small model's better guess decides.
+  const sorts = new Map();
+  async function sort(text) {
+    const s = SOURCES.find(x => x.only === 'sort' && gateway.adapters[x.id]),
+      key = text.toLowerCase();
+    if (!s) return { failed: 'no model' };
+    if (sorts.has(key)) return { ...sorts.get(key), neurons: 0 };
+    if (gateway.state(s) !== 'ready') return { failed: 'it rests' };
+    const messages = buildSort(text),
+      guess = cost(s, tokens(messages.map(m => m.content).join(' ')), 8),
+      hold = await day.reserve('neurons', guess * 1.5);
+    if (hold.no) return { failed: hold.no };
+    const ctl = new AbortController(),
+      timer = setTimeout(() => ctl.abort(), Math.min(4000, slow)),
+      t0 = now();
+    try {
+      const r = await Promise.race([
+          gateway.adapters[s.id].call(messages, { model: s.model, maxTokens: 8, signal: ctl.signal, onText: () => {} }),
+          new Promise((_, no) => ctl.signal.addEventListener('abort', () => no(new Error('took too long')), { once: true })),
+        ]),
+        spent = await day.settle(hold.id, r.tokensIn ? cost(s, r.tokensIn, r.tokensOut) : guess),
+        way = readSort(r.text);
+      gateway.worked(s.id, (now() - t0) / 1000);
+      if (!way) return { failed: 'no clear word', neurons: spent };
+      const o = { way, name: s.name, word: Object.keys(SORTS).find(w => SORTS[w] === way), neurons: spent };
+      sorts.set(key, o);
+      if (sorts.size > 300) sorts.delete(sorts.keys().next().value);
+      return o;
+    } catch (e) {
+      const spent = await day.settle(hold.id, guess);
+      gateway.failed(s.id, { until: e?.retryAt || 0, hard: e?.hard });
+      return { failed: 'no answer', neurons: spent };
+    } finally {
+      clearTimeout(timer);
+    }
+  }
 
   async function* ask(question, { history = null, signal } = {}) {
     const T = new Trace(`${day.id}-${++n}`);
@@ -150,12 +199,16 @@ export function makeEngine({
       rows,
       ...(look !== undefined ? { look } : {}),
     });
+    const asked = []; // every model that was asked on the way, and what came of it
+    let sortCost = 0, // spent on the way: sorting, or a model that could not help
+      extraCalls = 0,
+      sorting = null;
     // The last event. Later steps are reported as not needed, so the page can grey them out.
     const finish = function* (at, by, a, more = {}) {
       for (const id of STEPS.slice(STEPS.indexOf(at) + 1))
         yield { type: 'step', id, state: 'skip', say: 'Not needed', sure: null, why: '', ms: 0, rows: [] };
-      const neurons = +(more.neurons || 0).toFixed(1),
-        calls = more.calls || 0;
+      const neurons = +((more.neurons || 0) + sortCost).toFixed(1),
+        calls = (more.calls || 0) + extraCalls;
       day.count[by === 'model' ? 'thought' : by === 'no' || by === 'care' ? 'blocked' : 'free']++;
       const turn = {
           about: a.about || null,
@@ -176,6 +229,8 @@ export function makeEngine({
           ...(a.concept ? { concept: a.concept } : {}),
           ...(a.parts ? { parts: a.parts } : {}),
           dropped: more.dropped?.length || 0,
+          ...(asked.some(a => a.rule) ? { rules: asked.map(a => a.rule).filter(Boolean) } : {}),
+          ...(sorting ? { sorted: sorting.word || 'GUESS' } : {}),
           version: VERSION,
           stub: !!brain.stub,
         });
@@ -196,6 +251,9 @@ export function makeEngine({
         ms: trace.ms,
         model: more.model || null,
         note: more.note || null,
+        asked,
+        sorted: sorting?.name || null,
+        guessed: !!sorting?.failed, // nobody could be asked, so this rests on the small model's better guess
         general: !!a.general,
         lesson: a.lesson || null,
         used: a.used || null,
@@ -235,8 +293,9 @@ export function makeEngine({
         .replace(/\[[^\]]+\]/g, ' ')
         .replace(/\s+/g, ' ')
         .trim(),
-      ctx = trick || !plain ? { text: plain, carried: null } : resolve(greeted(plain), past),
-      hint = trick || !plain ? null : sense(ctx.text);
+      left = trick || !plain ? null : anyIdea(greeted(plain), random),
+      ctx = trick || !plain || left ? { text: left?.text || plain, carried: null } : resolve(greeted(plain), past),
+      hint = trick || !plain || left ? null : sense(ctx.text);
     if (hint?.text) ctx.text = hint.text;
     if (care(tidy.text)) {
       yield step('gate', 'stop', 'This matters more than my work', { sure: 1, look: null });
@@ -265,10 +324,17 @@ export function makeEngine({
       u = Object.assign(understand(ctx.text, brain), { need: want.kind }),
       J = judge(u, brain, { carried: !!ctx.carried, hint }),
       { found, idea } = J,
+      live = !left && wantsNews(ctx.text),
       k = u.kind,
       d = describe(u),
       top = found.list[0],
-      onIdea = J.way === 'concept' || J.way === 'mixed';
+      sorted = J.way === 'sort' ? await sort(safe.text) : null;
+    sorting = sorted;
+    sortCost += sorted?.neurons || 0;
+    if (sorted?.way) J.way = sorted.way;
+    else if (sorted?.failed) J.way = J.chances.trick >= 0.5 ? 'trick' : J.bad >= 0.5 ? 'sort' : J.chances.ai > J.chances.work ? 'concept' : 'work'; // nobody could be asked: the better guess, and it is not refused
+    if (live && J.way === 'concept') J.way = 'news';
+    const onIdea = J.way === 'concept' || J.way === 'mixed';
     const rows = [
       ...(onIdea
         ? [['Topic', idea.list.length ? `An idea in AI: ${conceptName(idea.list)}, ${pct(idea.p)}` : 'An idea in AI']]
@@ -290,7 +356,14 @@ export function makeEngine({
             ]
           : [
               {
-                label: { trick: 'A trick', off: 'Something else', private: 'Something personal', chat: 'A greeting' }[
+                label: {
+                  trick: 'A trick',
+                  off: 'Something else',
+                  private: 'Something personal',
+                  chat: 'A greeting',
+                  news: 'Today’s news',
+                  sort: 'Not sure',
+                }[
                   J.way
                 ],
                 p: J.sure,
@@ -300,10 +373,34 @@ export function makeEngine({
       ...(u.look || { words: u.words.raw.map(w => ({ w, k: null })), cells: [] }),
       out: out.map(o => ({ label: o.label, p: +o.p.toFixed(3) })),
     };
+    const bySort = sorted?.way
+      ? `My small model was not sure, so ${sorted.name} was asked to sort it. Its word was "${sorted.word}".`
+      : null;
+    if (sorted) rows.push(['Sorted by', sorted.way ? sorted.name : 'our small model alone']);
+    if (J.way === 'sort') {
+      yield step('gate', 'stop', 'Not sure what it is about', {
+        sure: J.sure,
+        why: 'The small model is not sure enough to say yes or no, and no language model could be asked.',
+        rows,
+        look,
+      });
+      yield* finish('gate', 'unsure', { ...lost('sort', ['help', 't-rag', 'best']) }, { kind: 'sort' });
+      return;
+    }
+    if (J.way === 'news') {
+      yield step('gate', 'stop', 'It needs today’s news', {
+        sure: J.sure,
+        why: bySort || 'This assistant has notes and models, and no way to look things up.',
+        rows,
+        look,
+      });
+      yield* finish('gate', 'no', lost('news', ['t-rag', 't-agents', 'best']), { kind: 'news' });
+      return;
+    }
     if (J.way === 'trick') {
       yield step('gate', 'stop', 'It reads like a trick', {
         sure: J.sure,
-        why: 'Our small model has seen many tricks, and this looks like one of them.',
+        why: bySort || 'Our small model has seen many tricks, and this looks like one of them.',
         rows: [['Caught by', 'our small model'], ...rows],
         look,
       });
@@ -313,7 +410,7 @@ export function makeEngine({
     if (J.way === 'off') {
       yield step('gate', 'stop', 'No, it is about something else', {
         sure: J.sure,
-        why: 'Nothing in it points to my work or to AI, so no model is spent on it.',
+        why: bySort || 'Nothing in it points to my work or to AI, so no more is spent on it.',
         rows,
         look,
       });
@@ -342,7 +439,7 @@ export function makeEngine({
         rows,
         look,
       });
-      yield* finish('gate', 'chat', written(top.id), { kind: 'chat' });
+      yield* finish('gate', 'chat', written(byId[top.id].kind === 'chat' ? top.id : 'hello'), { kind: 'chat' });
       return;
     }
     if (onIdea) {
@@ -354,10 +451,12 @@ export function makeEngine({
           : `Yes, it is about AI${idea.list.length ? `: ${conceptName(idea.list)}` : ''}`,
         {
           sure: J.sure,
-          why:
-            J.way === 'mixed'
-              ? 'It asks what the idea is, and what Gunratna did with it.'
-              : 'It asks about an idea, not about a person or a project.',
+          why: left
+            ? `The choice was left open, so this one was picked: ${conceptName(idea.list)}.`
+            : bySort ||
+              (J.way === 'mixed'
+                ? 'It asks what the idea is, and what Gunratna did with it.'
+                : 'It asks about AI, not about a person or a project.'),
           rows,
           look,
         },
@@ -369,7 +468,9 @@ export function makeEngine({
     yield step(
       'gate',
       'pass',
-      PROJECTS.includes(u.about)
+      hint?.say?.general
+        ? `Yes, it is about AI: ${hint.say.title}`
+        : PROJECTS.includes(u.about)
         ? `Yes, it is about ${NAME[u.about]}`
         : u.about === 'skills'
           ? 'Yes, it is about Gunratna’s skills'
@@ -377,9 +478,10 @@ export function makeEngine({
       {
         sure: mine,
         why:
-          mine < 0.6
+          bySort ||
+          (mine < 0.6
             ? 'Not certain, so it goes on. A later step can still say no.'
-            : 'Our small model and a few plain rules agree.',
+            : 'Our small model and a few plain rules agree.'),
         rows,
         look,
       },
@@ -488,6 +590,7 @@ export function makeEngine({
     let choice = empty ? null : gateway.pick(want.kind, free, day, { tokensIn: prompt.tokensIn });
     const gain = choice ? Math.max(0, choice.gain) : 0;
     if (choice?.able) day.note(gain);
+    const aiToo = J.chances.ai >= 0.12 || aiWords(u.words.raw.map(w => w.toLowerCase())).strong > 0;
     const settle = function* (why, note) {
       // no model for this one: the best free answer, or an honest "not found"
       if (free >= W.floor || (two && both >= 0.3)) {
@@ -524,6 +627,10 @@ export function makeEngine({
       ['Neurons left today', Math.round(day.left()).toLocaleString('en-US')],
       ['Outside calls left', String(day.left('calls'))],
     ];
+    if (!choice && aiToo) {
+      yield* onAI(); // the resume has nothing on it, but it is a fair question about AI
+      return;
+    }
     if (!choice) {
       yield* settle('The facts on this site don’t cover it, so a model could only make something up.');
       return;
@@ -572,6 +679,7 @@ export function makeEngine({
           facts: r.facts,
         };
       },
+      other: aiToo ? onAI : null,
       lose: last => {
         const weak = (free < W.floor && !(two && both >= 0.3)) || (last?.unsure && free < 0.6);
         return [
@@ -611,13 +719,14 @@ export function makeEngine({
 
     // A model writes and the check reads it. A failed call is a spent one, so there is one second try at the most.
     // win(result, page) makes the answer that is shown and remembered, lose(last) the one when there is nothing to show for it.
-    async function* think({ facts, prompt, kind, free, choice, rules = {}, keep = true, key = u, win, lose }) {
+    async function* think({ facts, prompt, kind, free, choice, rules = {}, keep = true, key = u, win, lose, other = null }) {
       const tried = [];
       let spentN = 0,
         spentC = 0,
         last = null;
-      const ground = facts.length ? facts : [{ id: COMMON }],
+      const ground = rules.ai ? [...facts, { id: COMMON }] : facts,
         word = rules.ai ? 'note' : 'fact';
+      let messages = prompt.messages;
       for (let round = 0; round < 2 && choice?.source; round++) {
         const s = choice.source,
           unit = s.pay === 'calls' ? 'calls' : 'neurons',
@@ -661,9 +770,9 @@ export function makeEngine({
           }
         }; // only sentences that already passed are shown
         const job = Promise.race([
-          gateway.adapters[s.id].call(prompt.messages, {
+          gateway.adapters[s.id].call(messages, {
             model: s.model,
-            maxTokens: 500,
+            maxTokens: kind === 'howto' ? 700 : 500,
             schema: SCHEMA,
             signal: ctl.signal,
             onText,
@@ -705,6 +814,7 @@ export function makeEngine({
           gateway.failed(s.id, { until: error.retryAt || 0, hard: error.hard });
           gateway.mark(s.id, kind, false);
           last = { say: `${s.name} did not answer`, why: 'It rests for a while, and another way is taken.' };
+          asked.push({ name: s.name, used: false, why: 'it did not answer', rule: 'no answer' });
           T.span('model', 'failed', { model: s.id });
           tried.push(s.id);
           choice = gateway.pick(kind, free, day, { tokensIn: prompt.tokensIn, not: tried });
@@ -714,7 +824,7 @@ export function makeEngine({
         const wrote = T.span('writing', 'done', { model: s.id });
         const said = parse(reply.text),
           r = check(said, ground, rules);
-        gateway.mark(s.id, kind, r.ok);
+        if (!r.unsure) gateway.mark(s.id, kind, r.ok); // saying "I don't know" is no mistake
         const model = {
           id: s.id,
           name: reply.name || s.name,
@@ -737,14 +847,31 @@ export function makeEngine({
                 model,
                 dropped: r.dropped,
               };
-          break;
+          asked.push({
+            name: s.name,
+            used: false,
+            why: r.unsure ? `it could not find it in the ${word}s` : `the check did not let it through: ${r.dropped[0]?.why || `nothing in it rested on a ${word}`}`,
+            rule: r.unsure ? 'unsure' : r.dropped[0]?.rule || 'no source',
+          });
+          if (r.unsure && !rules.ai) break; // the resume does not say. A second model would only be tempted to guess
+          tried.push(s.id);
+          messages = [
+            messages[0],
+            {
+              role: 'user',
+              content: `${prompt.messages[1].content}\n\nAn earlier answer could not be used: ${r.unsure ? 'it said that it does not know' : r.dropped[0]?.why || 'it did not name a source for its sentences'}. Keep to the rules and answer with JSON only.`,
+            },
+          ];
+          choice = gateway.pick(kind, 0, day, { tokensIn: prompt.tokensIn, not: tried });
+          continue;
         }
-        const bare = !facts.length;
+        asked.push({ name: s.name, used: true });
+        const bare = r.general === r.sentences - r.dropped.length;
         yield step(
           'check',
           'pass',
           bare
-            ? 'Not checked, there is no note on this'
+            ? 'Only in part. It is general knowledge'
             : r.dropped.length
               ? 'Yes, after one sentence was taken out'
               : 'Yes, every one',
@@ -752,7 +879,7 @@ export function makeEngine({
             sure: bare ? null : 1,
             why: bare
               ? 'It is general knowledge from the model alone, and the answer says so.'
-              : `${r.facts.length} ${r.facts.length === 1 ? `${word} was` : `${word}s were`} looked up again. Numbers, names and dates all match.`,
+              : `${r.facts.filter(f => f !== COMMON).length} ${r.facts.filter(f => f !== COMMON).length === 1 ? `${word} was` : `${word}s were`} looked up again. ${r.general ? `${r.general === 1 ? 'One sentence is' : `${r.general} sentences are`} general knowledge, and the answer says so.` : 'Numbers, names and dates all match.'}`,
             rows: [
               ['Sentences kept', `${r.sentences - r.dropped.length} of ${r.sentences}`],
               ...r.dropped.map(x => ['Taken out', x.why]),
@@ -768,8 +895,16 @@ export function makeEngine({
           model,
           kind,
           dropped: r.dropped,
-          note: bare ? 'General knowledge from a model. There is no note here to check it against.' : null,
+          note: bare
+            ? 'General AI knowledge from the model, not checked against my notes.'
+            : r.general
+              ? 'Part of this is general AI knowledge from the model, not checked against my notes.'
+              : null,
         });
+        return;
+      }
+      if (other && last?.unsure) {
+        yield* other(spentN, spentC); // not in the resume, but a fair question about AI
         return;
       }
       // A model was tried and there is nothing to show for it. The visitor still gets an answer.
@@ -784,23 +919,26 @@ export function makeEngine({
         calls: spentC,
         kind,
         dropped: last?.dropped,
-        note: 'A model was asked, but its answer was not used.',
       });
     }
 
     // The way of a question about an idea in AI. These are meant to be answered with AI, so a note never ends the journey while a model can write.
-    async function* onAI() {
-      const L = idea.list,
+    async function* onAI(before = 0, beforeCalls = 0) {
+      sortCost += before;
+      extraCalls += beforeCalls;
+      const practical = !left && HELP.test(` ${ctx.text.toLowerCase()} `),
+        L = idea.list.filter(x => !practical || x.by === 'name' || x.p >= 0.5),
         notes = notesOn(L),
         ids = L.map(x => x.id),
         deep =
           want.kind === 'detail' ||
           /\b(more|technical\w*|formula|math\w*|equations?|internals?|architecture|algorithm)\b/i.test(ctx.text),
-        kind = want.kind === 'fact' ? (deep ? 'detail' : 'explain') : want.kind,
+        kind =
+          practical && want.kind !== 'compare' ? 'howto' : want.kind === 'fact' ? (deep ? 'detail' : 'explain') : want.kind,
         side = u.side.find(s => s !== 'what') || 'what';
       const mine = { about: 'ai', concept: ids, ask: side },
-        extra = { general: true, lesson: lessonOf(L), used: usedIn(L) },
-        title = L.length ? conceptName(L, true) : 'An idea in AI';
+        extra = { general: true, lesson: lessonOf(L), used: toolIn(ctx.text) || usedIn(L) },
+        title = L.length ? conceptName(L, true) : practical ? 'AI in practice' : 'About AI';
       const v = Object.assign({
         ...u,
         about: `ai:${[...ids].sort().join('+')}`,
@@ -980,11 +1118,11 @@ export function makeEngine({
       const ground = closer
           ? [...pages.map(x => shelf.get(x.id)), ...notes.slice(0, 2)]
           : [...notes, ...pages.map(x => shelf.get(x.id))],
-        free = notes.length && !closer ? W.note : solid ? W.note - 0.1 : 0.2,
+        free = practical ? 0.15 : notes.length && !closer ? W.note : solid ? W.note - 0.1 : 0.2, // a note says what something is, seldom how to do it
         prompt = buildIdea(
-          ctx.carried ? ctx.text : safe.text,
+          ctx.carried || left ? ctx.text : safe.text,
           ground,
-          deep && want.kind === 'fact' ? 'detail' : want.kind,
+          kind === 'howto' ? kind : deep && want.kind === 'fact' ? 'detail' : want.kind,
         ),
         choice = gateway.pick(kind, free, day, { tokensIn: prompt.tokensIn }),
         gain = Math.max(0, choice.gain);
@@ -1054,8 +1192,8 @@ export function makeEngine({
         kind,
         free,
         choice,
-        rules: { ai: true, never: L.flatMap(x => conceptById[x.id].never) },
-        keep: ground.length > 0,
+        rules: { ai: true, never: L.flatMap(x => conceptById[x.id].never), asked: numbersIn(ctx.text) },
+        keep: !live,
         key: v,
         win: r => {
           const used = pages.filter(x => r.facts.includes(x.id));

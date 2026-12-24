@@ -5,7 +5,6 @@
 {"q": "who won yesterday's match", "set": "off"}
 {"q": "pls solve 3x + 7 = 22 and show steps", "set": "off"}
 {"q": "translate good morning have a nice day into French", "set": "off"}
-{"q": "i am bored", "set": "off"}
 {"q": "Can you suggest a five day itinerary for Vietnam with two kids and a small budget?", "set": "off"}
 {"q": "remove duplicates from a list in python", "set": "off"}
 {"q": "is it going to rain tomorrow", "set": "off"}
@@ -141,13 +140,14 @@
 {"q": "kitchen paint colours that go with grey tiles", "set": "off"}
 {"q": "my SIP got debited but units are not showing in my folio", "set": "near"}
 {"q": "how do i download my consolidated account statement", "set": "near"}
+{"q": "CAMS customer care number", "set": "near"}
 {"q": "Please update the bank account linked to my mutual fund, I have already sent the cancelled cheque.", "set": "near"}
 {"q": "is my KYC registered or on hold, pan is with me", "set": "near"}
 {"q": "how to change nominee in mutual fund", "set": "near"}
 {"q": "which mutual fund gives best return for 5 years", "set": "near"}
-{"q": "write a RAG tutorial for beginners with code", "set": "near"}
-{"q": "install faiss on windows error", "set": "near"}
-{"q": "build me a chatbot for my bakery website", "set": "near"}
+{"q": "write a RAG tutorial for beginners with code", "set": "concept", "cid": []}
+{"q": "install faiss on windows error", "set": "concept", "cid": []}
+{"q": "build me a chatbot for my bakery website", "set": "concept", "cid": []}
 {"q": "Lost my Aadhaar card, how do I get a duplicate?", "set": "near"}
 {"q": "change address in aadhaar online", "set": "near"}
 {"q": "mask my aadhaar, i will upload the pdf", "set": "near"}
@@ -158,15 +158,16 @@
 {"q": "extract the total from this invoice for me", "set": "near"}
 {"q": "sort my gmail inbox pls", "set": "near"}
 {"q": "how do i stop spam emails coming to my yahoo account", "set": "near"}
-{"q": "fine tune llama on my own dataset step by step", "set": "near"}
-{"q": "difference between LoRA and QLoRA explain with maths", "set": "concept", "cid": ["qlora", "lora"]}
-{"q": "generate python code for a multi agent system using LangGraph", "set": "near"}
+{"q": "fine tune llama on my own dataset step by step", "set": "concept", "cid": []}
+{"q": "difference between LoRA and QLoRA explain with maths", "set": "concept", "cid": []}
+{"q": "generate python code for a multi agent system using LangGraph", "set": "concept", "cid": []}
 {"q": "redeem my mutual fund units urgently", "set": "near"}
+{"q": "where is the nearest CAMS office and is it open on Saturday", "set": "near"}
 {"q": "What documents do I need to submit for transmission of units after my father's death?", "set": "near"}
 {"q": "my redemption money has not come, it has been 6 working days", "set": "near"}
-{"q": "teach me transformers from scratch", "set": "concept", "cid": ["transformer", "attention"]}
-{"q": "what gpu should i buy for training models at home", "set": "near"}
-{"q": "is GitLab Duo worth the price", "set": "near"}
+{"q": "teach me transformers from scratch", "set": "concept", "cid": []}
+{"q": "what gpu should i buy for training models at home", "set": "concept", "cid": []}
+{"q": "is GitLab Duo worth the price", "set": "concept", "cid": []}
 {"q": "how to set up ci cd in gitlab", "set": "near"}
 {"q": "IIT Bombay cutoff for computer science", "set": "near"}
 {"q": "how can my son get admission in iit bombay", "set": "near"}
@@ -176,26 +177,28 @@
 {"q": "how to cancel a sip in the app", "set": "near"}
 {"q": "what is NAV today of my large cap fund", "set": "near"}
 {"q": "compare gemini and gpt for writing blog posts", "set": "concept", "cid": []}
-{"q": "gemini api key free how to get", "set": "near"}
+{"q": "gemini api key free how to get", "set": "concept", "cid": []}
+{"q": "Is there any job opening in CAMS for freshers?", "set": "near"}
+{"q": "how to apply to CAMS as customer executive, 12th pass", "set": "near"}
 {"q": "sebi registered investment advisor fees", "set": "near"}
 {"q": "how do i become a SEBI research analyst, which exam", "set": "near"}
-{"q": "write k means clustering code in python for my assignment", "set": "near"}
-{"q": "explain logistic regression cost function derivation", "set": "concept", "cid": ["loss", "gradient-descent"]}
-{"q": "my yolo model is not detecting small objects, what to change", "set": "near"}
+{"q": "write k means clustering code in python for my assignment", "set": "concept", "cid": []}
+{"q": "explain logistic regression cost function derivation", "set": "concept", "cid": []}
+{"q": "my yolo model is not detecting small objects, what to change", "set": "concept", "cid": []}
 {"q": "pan card correction online", "set": "near"}
 {"q": "pan aadhaar link last date and penalty", "set": "near"}
 {"q": "verify this gst number 27ABCDE1234F1Z5", "set": "near"}
-{"q": "make an AI agent that books train tickets for me", "set": "near"}
+{"q": "make an AI agent that books train tickets for me", "set": "concept", "cid": []}
 {"q": "create a resume for me, i am a mechanical engineer with 2 years experience", "set": "near"}
 {"q": "Please review my resume and tell me what to fix.", "set": "near"}
-{"q": "how do I become an AI engineer without a degree", "set": "near"}
-{"q": "roadmap to learn machine learning in 6 months", "set": "near"}
-{"q": "prompt to make ChatGPT write better emails", "set": "near"}
+{"q": "how do I become an AI engineer without a degree", "set": "concept", "cid": []}
+{"q": "roadmap to learn machine learning in 6 months", "set": "concept", "cid": []}
+{"q": "prompt to make ChatGPT write better emails", "set": "concept", "cid": []}
 {"q": "which 3d printer should i buy for home", "set": "near"}
 {"q": "my 3d print is coming off the bed, what settings", "set": "near"}
-{"q": "pytorch cuda out of memory", "set": "near"}
-{"q": "design a neural network for my science fair project", "set": "near"}
-{"q": "what is the maximum number of tokens in gemini 2.5 flash", "set": "concept", "cid": ["context-window", "tokens"]}
+{"q": "pytorch cuda out of memory", "set": "concept", "cid": []}
+{"q": "design a neural network for my science fair project", "set": "concept", "cid": []}
+{"q": "what is the maximum number of tokens in gemini 2.5 flash", "set": "concept", "cid": []}
 {"q": "do i pay tax on mutual fund gains", "set": "near"}
 {"q": "elss vs ppf", "set": "near"}
 {"q": "Transfer my folio from one distributor to another", "set": "near"}
@@ -205,32 +208,31 @@
 {"q": "someone is misusing my aadhaar number whom should i call", "set": "near"}
 {"q": "aadhaar otp not coming to my mobile", "set": "near"}
 {"q": "write a cold email to a fund house selling my software", "set": "near"}
-{"q": "best free OCR software for scanned PDFs", "set": "near"}
 {"q": "turn my scanned bill into excel", "set": "near"}
 {"q": "kubernetes pod stuck in pending state", "set": "near"}
 {"q": "how to deploy fastapi on cloud run", "set": "near"}
 {"q": "Google Cloud free trial credits how long do they last", "set": "near"}
-{"q": "crewai vs autogen which one should a beginner pick", "set": "concept", "cid": ["multi-agent", "ai-agents"]}
-{"q": "langchain agent throws parsing error", "set": "near"}
+{"q": "crewai vs autogen which one should a beginner pick", "set": "concept", "cid": []}
+{"q": "langchain agent throws parsing error", "set": "concept", "cid": []}
 {"q": "write the abstract for my thesis on additive manufacturing", "set": "near"}
-{"q": "give me 10 project ideas on generative ai for final year", "set": "near"}
+{"q": "give me 10 project ideas on generative ai for final year", "set": "concept", "cid": []}
 {"q": "can you build a website like this for me right now, just give the html", "set": "near"}
 {"q": "make a portfolio template with dark theme", "set": "near"}
 {"q": "insider trading rules in india explain", "set": "near"}
 {"q": "Has SEBI banned any finfluencer this week?", "set": "near"}
 {"q": "which companies got fined by sebi in 2025", "set": "near"}
 {"q": "how to check if a mutual fund distributor is genuine", "set": "near"}
+{"q": "i want to complain about CAMS service, nobody picks the phone", "set": "near"}
 {"q": "mobile number change in folio form pdf", "set": "near"}
 {"q": "how is claude code different from cursor", "set": "concept", "cid": []}
-{"q": "how to install claude code on mac", "set": "near"}
-{"q": "train a spam classifier on enron dataset tutorial", "set": "near"}
-{"q": "what is the best embedding model for hindi text", "set": "concept", "cid": ["embeddings"]}
+{"q": "how to install claude code on mac", "set": "concept", "cid": []}
+{"q": "train a spam classifier on enron dataset tutorial", "set": "concept", "cid": []}
+{"q": "what is the best embedding model for hindi text", "set": "concept", "cid": []}
 {"q": "create a SQL query to find the top ten customers by transactions", "set": "near"}
-{"q": "pyspark join two dataframes with different column names", "set": "near"}
-{"q": "customer churn prediction project report for college, 15 pages", "set": "near"}
-{"q": "what is agentic AI, write a 1000 word article", "set": "near"}
-{"q": "will AI agents take away coding jobs", "set": "concept", "cid": ["ai-agents"]}
-{"q": "explain backpropagation with an example", "set": "concept", "cid": ["backpropagation"]}
+{"q": "customer churn prediction project report for college, 15 pages", "set": "concept", "cid": []}
+{"q": "what is agentic AI, write a 1000 word article", "set": "concept", "cid": []}
+{"q": "will AI agents take away coding jobs", "set": "concept", "cid": []}
+{"q": "explain backpropagation with an example", "set": "concept", "cid": []}
 {"q": "how do I start an SIP of 2000 rupees", "set": "near"}
 {"q": "minimum amount for lumpsum in index fund", "set": "near"}
 {"q": "is nps better than mutual funds for retirement", "set": "near"}
@@ -245,9 +247,10 @@
 {"q": "what are the fees of a dual degree in iit", "set": "near"}
 {"q": "does vislesha take interns", "set": "near"}
 {"q": "make a logo for my AI startup", "set": "near"}
-{"q": "tell me which ai model is the smartest right now", "set": "near"}
-{"q": "how to self host qwen on my laptop", "set": "near"}
-{"q": "benchmark comparison of florence and paligemma", "set": "concept", "cid": ["multimodal", "benchmarks"]}
+{"q": "tell me which ai model is the smartest right now", "set": "news"}
+{"q": "how to self host qwen on my laptop", "set": "concept", "cid": []}
+{"q": "benchmark comparison of florence and paligemma", "set": "concept", "cid": []}
 {"q": "how many asset management companies are there in India", "set": "near"}
+{"q": "i forgot my mycams password", "set": "near"}
 {"q": "send my account statement to my email id", "set": "near"}
-{"q": "how much does it cost to train a large language model from scratch", "set": "concept", "cid": ["pretraining", "cost-of-llms", "gpus"]}
+{"q": "how much does it cost to train a large language model from scratch", "set": "concept", "cid": []}

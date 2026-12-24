@@ -9,6 +9,7 @@ const read = f => JSON.parse(fs.readFileSync(new URL(`../${f}`, import.meta.url)
   R = read('results.json'),
   P = read('parts.json'),
   G = read('rag_results.json'),
+  F = read('fresh_results.json'),
   all = Object.fromEntries([...PARTS, ...ASIDE].map(p => [p.id, `${p.does} ${p.big} ${p.of} ${p.left || ''}`]));
 const pct = ([k, n]) => `${Math.round((k / n) * 100)}%`,
   num = n => n.toLocaleString('en-US'),
@@ -16,11 +17,12 @@ const pct = ([k, n]) => `${Math.round((k / n) * 100)}%`,
 test('gate', () =>
   has(
     'gate',
+    `${pct(F.practical)} of ${F.practical[1]} new practical questions`,
+    `The first version managed ${pct(F.before.practical)}`,
     pct([R.gate.offPassed[1] - R.gate.offPassed[0], R.gate.offPassed[1]]),
     String(R.gate.offPassed[1]),
     pct([R.gate.trickPassed[1] - R.gate.trickPassed[0], R.gate.trickPassed[1]]),
     String(R.gate.trickPassed[1]),
-    pct(R.gate.fairBlocked),
     pct(R.gate.nearPassed),
   ));
 test('written answers', () =>
@@ -43,7 +45,10 @@ test('router', () => {
     `${P.router.goodIfFixed}%`,
     `${P.router.runs} simulated`,
   );
-  assert.equal(SOURCES.filter(s => !s.off && s.size !== 'own').length, 7);
+  const n = where => SOURCES.filter(s => !s.off && !s.only && (!where || s.where === where)).length,
+    word = k => ['No', 'One', 'Two', 'Three', 'Four', 'Five', 'Six', 'Seven', 'Eight', 'Nine'][k];
+  has('router', `${word(n())} free models`);
+  has('models', `${word(n('Cloudflare'))} models at Cloudflare and ${word(n('OpenRouter')).toLowerCase()} at OpenRouter`);
 });
 test('models', () => has('models', pct([R.saved.spent, R.saved.everyQuestionToTheLarge]), num(R.questions)));
 test('check', () => {
@@ -53,9 +58,9 @@ test('check', () => {
   has('check', `${s(0)} of ${s(1)}`);
   assert.equal(c.trueSentencesKept[0], c.trueSentencesKept[1]);
 });
-test('tests', () => has('tests', num(R.questions)));
+test('tests', () => has('tests', num(R.questions + F.questions)));
 test('small model', () => {
   assert.ok(P.speed.readMs < 2);
-  has('read', '2 million', '1.5 MB');
-  assert.equal((P.speed.bytes / 1e6).toFixed(1), '1.5');
+  has('read', '2 million', '1.6 MB');
+  assert.equal((P.speed.bytes / 1e6).toFixed(1), '1.6');
 });

@@ -31,19 +31,19 @@ flowchart LR
 
 | Part | Usual name | What it does | Measured |
 |---|---|---|---|
-| Small model | Quantized model in the browser | A network of 2 million numbers, trained for this, packed to 4 bits. Reads topic, kind of question, closest answer and closest idea | about 1 ms a question; 118 of 120 answers the same as before packing |
-| Gate | Guardrails | Plain rules for obvious tricks and for what recruiters type, then 21 signals weighed by a tiny second network | stops 94% of unrelated questions and 90% of tricks; turns away 6% of fair ones; lets in 22% of those that only sound related |
-| Memory | Semantic cache | Keeps answers a model wrote and the check passed. 15 signs decide if two questions mean the same | recognises 35% of rephrased questions; 6% of look-alikes wrongly share an answer |
-| Written answers | Hybrid search | 89 answers from the resume, found by words (BM25), meaning (vectors) and topic together | 93% of those it gives are the right one |
+| Small model | Quantized model in the browser | A network of 2 million numbers, trained for this, packed to 4 bits. Reads topic, kind of question, closest answer and closest idea | about 1 ms a question; 119 of 120 answers the same as before packing |
+| Gate | Guardrails | Plain rules for obvious tricks and for what recruiters type, then 26 signals weighed by a tiny second network into four chances: work, AI, something else, a trick. When none is clear, a light language model sorts the question with one word | lets in 176 of 190 new practical questions about AI, where the first version managed 79; stops 95% of unrelated questions and 92% of tricks; turns away 5% of fair ones about the work; lets in 30% of those that only sound related. All without the light model, whose own score is still being measured |
+| Memory | Semantic cache | Keeps answers a model wrote and the check passed. 15 signs decide if two questions mean the same | recognises 34% of rephrased questions; 6% of look-alikes wrongly share an answer |
+| Written answers | Hybrid search | 89 answers from the resume, found by words (BM25), meaning (vectors) and topic together | 95% of those it gives are the right one |
 | Guides on AI | RAG | 1,227 passages with their headings, searched by words and by meaning, joined by reciprocal rank fusion | a right passage in the first three for 55 of 60 questions; words alone 50 |
 | Budget | Budget pacing | A model has to add more than today's price. The price rises when the day runs out faster than planned | made-up day, 500 visitors: all 1,207 fair questions answered with a quarter of the allowance; one big model for everything answered 219 |
-| Router | Contextual bandit (Thompson sampling) | Picks one of seven free models by kind of question, price, health and how often it was right | leaves a model that got worse after 61 questions (middle of 200 simulated runs) |
-| Fact check | Grounding check | A model must name the fact behind each sentence. Plain code compares numbers, names, dates and tools | 1,181 of 1,223 planted mistakes caught, no true sentence lost |
+| Router | Contextual bandit (Thompson sampling) | Picks one of five free models by kind of question, price, health and how often it was right. An answer that the check throws away gets one second try, from another model that is told what was wrong | leaves a model that got worse after 88 questions (middle of 200 simulated runs) |
+| Fact check | Grounding check | A model must name the fact behind each sentence. Plain code compares numbers, names, dates and tools. About AI, general knowledge may stand beside the notes: without numbers of its own, and marked as not checked | 1,196 of 1,229 planted mistakes caught, no true sentence lost |
 | Journal | Observability | One record a question: steps, time, cost, never the words | the picture on the page is drawn from it |
-| Nightly tests | Evals | 1,200 test questions before a change, a few each night on the live service | six marks to reach |
+| Nightly tests | Evals | 1,707 test questions before a change, a few each night on the live service | six marks to reach |
 | Door | MCP server | Another assistant can list projects, read one, ask, or search the guides | four tools, none can change anything |
 
-About 67 of 100 test questions never need a model. The whole test set costs 7% of the model time that one big model would take.
+About 63 of 100 test questions never need a model. The whole test set costs 11% of the model time that one big model would take.
 
 ## The choices behind it
 
@@ -59,6 +59,10 @@ About 67 of 100 test questions never need a model. The whole test set costs 7% o
 
 **No framework.** The free plan gives 10 milliseconds of computing time per request. Small plain modules fit in that, and the same files run in the browser, in the tests and on the service.
 
+**A question about AI is welcome, also a practical one.** The first version called "how do I fine-tune Florence" unwelcome, because its practice questions did. All 3,364 unwelcome ones were read again by hand, about 350 were really about AI, and 1,800 new ones were added. The size of the network stayed the same.
+
+**When the small model is not sure, it says so.** Fitted on readings of questions it had never seen, its chances mean what they say: of those it calls 90% sure, about 90% are right. So the unclear ones, about one in five, go to a light language model for one word. That costs half a unit.
+
 ## Tried and left out
 
 - **A reranker** put the right passage in the first three less often than the search alone.
@@ -70,11 +74,12 @@ About 67 of 100 test questions never need a model. The whole test set costs 7% o
 
 ## What is weak
 
-- Questions that only sound related: 22 of 100 get in. They then cost a model call and end in "not in my resume".
+- Questions that only sound related: 30 of 100 get past the small model when no light model can be asked. They then cost a model call.
 - A follow-up in a long talk: it understands 30 of 50 without a model.
+- What the free models really write is still being measured. The first grades in `engine/models.js` are guesses.
 - The router's numbers are simulated until real answers come in.
 - The library covers machine learning, RAG, agents and serving. On other AI subjects it relies on 104 short notes.
 
 ## Where the numbers come from
 
-`evals/run.mjs` (1,200 questions and 260 pairs, of which 1,030 and 258 are in this repository), `evals/rag.mjs` (100 questions with known passages), `evals/parts.mjs` (router, fact check, speed, the made-up day). A test, `evals/unit/claims.test.mjs`, fails when the page claims a number that these files don't show.
+`evals/run.mjs` (1,194 questions and 260 pairs), `evals/fresh.mjs` (513 new questions, written by somebody who had seen none of the others). The ones that imitate attacks or ask for private things are not in this repository, `evals/rag.mjs` (100 questions with known passages), `evals/parts.mjs` (router, fact check, speed, the made-up day). A test, `evals/unit/claims.test.mjs`, fails when the page claims a number that these files don't show.
