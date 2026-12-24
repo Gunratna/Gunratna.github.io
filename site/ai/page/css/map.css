@@ -1,0 +1,281 @@
+/* The board of how it is built. Phone first, laptop from 900px. Colours and shadows come from the page around it. */
+.mp {
+  --c: var(--blue, #86bdff);
+}
+html[data-theme='light'] .mp {
+  --c: #1460c4;
+}
+.mp-body {
+  display: grid;
+  gap: 14px;
+  margin-top: 22px;
+}
+.mp-board {
+  position: relative;
+  display: grid;
+  gap: 12px;
+}
+.mp-road {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 1;
+  pointer-events: none;
+  overflow: visible;
+}
+.mp-road path {
+  fill: none;
+  stroke-width: 5;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.mp-all {
+  stroke: var(--line-2);
+}
+.mp-lit {
+  stroke: var(--c);
+}
+.mp-zone {
+  padding: 16px 12px 12px;
+  border-radius: 26px;
+  background: var(--card);
+  box-shadow: var(--lift);
+}
+.mp-where {
+  position: relative;
+  z-index: 2;
+  display: grid;
+  justify-items: start;
+  padding: 0 0 12px;
+  background: var(--card);
+  font-size: 15px;
+  line-height: 1.35;
+  color: var(--ink-2);
+}
+.mp-where > * {
+  position: relative;
+  z-index: 2;
+  padding: 0 6px;
+  background: var(--card);
+}
+.mp-where b {
+  font-size: 17px;
+  font-weight: 680;
+  color: var(--ink);
+}
+.mp-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px 14px;
+}
+.mp-part {
+  position: relative;
+  z-index: 2;
+  display: grid;
+  align-content: start;
+  justify-items: start;
+  gap: 7px;
+  min-height: 98px;
+  padding: 12px 11px 10px;
+  border-radius: 18px;
+  background: var(--card-2);
+  color: var(--ink);
+  text-align: left;
+  transition:
+    transform 0.16s var(--ease),
+    background 0.2s;
+}
+.mp-part:active {
+  transform: scale(0.97);
+}
+.mp-part .ico {
+  width: 22px;
+  height: 22px;
+  color: var(--ink-2);
+  transition: color 0.2s;
+}
+.mp-part b {
+  font-size: 14.5px;
+  font-weight: 640;
+  line-height: 1.18;
+  hyphens: auto;
+}
+.mp-part em {
+  display: none;
+}
+.mp-part small {
+  font-size: 13px;
+  line-height: 1.2;
+  color: var(--c);
+  font-variant-numeric: tabular-nums;
+}
+.mp-part small[hidden] {
+  display: none;
+}
+.mp-part[data-lit] .ico {
+  color: var(--c);
+}
+.mp-part[aria-pressed='true'] {
+  background: var(--ink);
+  color: var(--bg);
+}
+.mp-part[aria-pressed='true'] .ico,
+.mp-part[aria-pressed='true'] small {
+  color: var(--bg);
+}
+.mp-wide {
+  grid-template-columns: auto 1fr;
+  align-items: center;
+  align-content: center;
+  width: 100%;
+  min-height: 52px;
+  margin-top: 22px;
+}
+.mp-card {
+  position: relative;
+  z-index: 2;
+  padding: 20px 20px 22px;
+  border-radius: 26px;
+  background: var(--card);
+  box-shadow: var(--lift);
+  scroll-margin: 12px;
+  font-size: 16.5px;
+  line-height: 1.46;
+  color: var(--ink-2);
+}
+.mp-tag {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--c);
+}
+.mp-tag .ico {
+  width: 19px;
+  height: 19px;
+}
+.mp-card h3 {
+  margin: 7px 0 8px;
+  font-size: 25px;
+  line-height: 1.1;
+  color: var(--ink);
+}
+.mp-card h4 {
+  margin: 16px 0 2px;
+  font-size: 16px;
+  font-weight: 660;
+  color: var(--ink);
+}
+.mp-num {
+  margin-top: 16px;
+  padding-top: 15px;
+  border-top: 1px solid var(--line);
+}
+.mp-num b {
+  display: block;
+  margin-bottom: 3px;
+  font-size: 31px;
+  font-weight: 720;
+  line-height: 1.05;
+  letter-spacing: -0.03em;
+  color: var(--ink);
+}
+.mp-yours {
+  margin-top: 18px;
+  padding: 12px 14px;
+  border-radius: 16px;
+  background: var(--card-2);
+  color: var(--ink);
+  overflow-wrap: anywhere;
+}
+.mp-yours b {
+  display: block;
+  font-size: 14.5px;
+  font-weight: 600;
+  color: var(--c);
+}
+@media (hover: hover) {
+  .mp-part[aria-pressed='false']:hover b {
+    text-decoration: underline;
+    text-underline-offset: 4px;
+    text-decoration-color: var(--line-2);
+  }
+}
+@media (min-width: 900px) {
+  .mp-body {
+    grid-template-columns: minmax(0, 1.55fr) minmax(300px, 1fr);
+    gap: 20px;
+    align-items: start;
+    margin-top: 30px;
+  }
+  .mp-board {
+    gap: 16px;
+  }
+  .mp-zone {
+    padding: 22px 22px 22px;
+    border-radius: 32px;
+  }
+  .mp-where {
+    position: static;
+    display: flex;
+    justify-content: space-between;
+    background: none;
+    align-items: baseline;
+    padding: 0 0 16px;
+    font-size: 16px;
+  }
+  .mp-where b {
+    font-size: 19px;
+  }
+  .mp-grid {
+    gap: 30px 34px;
+  }
+  .mp-part {
+    min-height: 112px;
+    padding: 16px 16px 13px;
+    border-radius: 22px;
+  }
+  .mp-part b {
+    font-size: 17px;
+  }
+  .mp-part em {
+    display: block;
+    margin-top: -3px;
+    font-size: 14.5px;
+    font-style: normal;
+    line-height: 1.2;
+    color: var(--ink-2);
+  }
+  .mp-part[aria-pressed='true'] em {
+    color: inherit;
+    opacity: 0.72;
+  }
+  .mp-wide em {
+    display: none;
+  }
+  .mp-part small {
+    font-size: 14.5px;
+  }
+  .mp-part .ico {
+    width: 25px;
+    height: 25px;
+  }
+  .mp-wide {
+    min-height: 62px;
+    margin-top: 30px;
+  }
+  .mp-card {
+    position: sticky;
+    top: 24px;
+    padding: 28px 30px 30px;
+    border-radius: 32px;
+  }
+  .mp-card h3 {
+    font-size: 32px;
+  }
+  .mp-num b {
+    font-size: 38px;
+  }
+}
