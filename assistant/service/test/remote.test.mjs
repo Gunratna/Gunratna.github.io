@@ -70,3 +70,14 @@ test('the service is gone: the best the browser had is shown, with a word about 
     globalThis.fetch = old;
   }
 });
+test('the check for bots never answers: the visitor still gets the best the browser had', async () => {
+  const E = withService(await createEngine({}), { url, wait: 300, turnstile: () => new Promise(() => {}) }),
+    old = globalThis.fetch;
+  globalThis.fetch = async (u, o) =>
+    String(u).endsWith('/ask') ? Response.json({ error: 'pass' }, { status: 401 }) : old(u, o);
+  try {
+    assert.match((await ask(E, 'What is attention?')).answer.note, /could not be reached/);
+  } finally {
+    globalThis.fetch = old;
+  }
+});
