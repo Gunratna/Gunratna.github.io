@@ -1,0 +1,58 @@
+{
+ "router": {
+  "questionsUntilItLeft": 61,
+  "tenth": 38,
+  "ninetieth": 100,
+  "goodInNext100": 74,
+  "goodIfFixed": 40,
+  "runs": 200,
+  "note": "simulated: the quality of each model is a guess until real answers come in"
+ },
+ "check": {
+  "trueSentencesKept": [
+   1289,
+   1289
+  ],
+  "numberCaught": [
+   118,
+   118
+  ],
+  "toolCaught": [
+   477,
+   491
+  ],
+  "praiseCaught": [
+   109,
+   123
+  ],
+  "companyCaught": [
+   477,
+   491
+  ]
+ },
+ "speed": {
+  "readMs": 1.34,
+  "searchMs": 0.99,
+  "numbers": 2017160,
+  "bytes": 1505884,
+  "passages": 1227,
+  "on": "one laptop-sized cloud computer"
+ },
+ "crowd": {
+  "visitors": 500,
+  "one": {
+   "asked": 1485,
+   "fair": 1207,
+   "answered": 219,
+   "neurons": 9998,
+   "usedUpAtMinute": 236
+  },
+  "enough": {
+   "asked": 1485,
+   "fair": 1207,
+   "answered": 1207,
+   "neurons": 2462,
+   "usedUpAtMinute": null
+  }
+ }
+}

@@ -1,0 +1,80 @@
+# How it is built, and why
+
+A visitor asks a portfolio a question. Free AI models are the only models there are, and they stop after a fixed amount each day. So the system is built around one rule: **use only as much AI as the question needs.**
+
+Six checks run in order, from the cheapest to the most expensive. The first one that settles the question ends the journey.
+
+```mermaid
+flowchart LR
+  Q[Question] --> R[Small model reads it]
+  subgraph browser [In the visitor's browser]
+    R --> G{Gate}
+    G --> M{Memory}
+    M --> W{Written answers}
+    W --> L[Guides on AI, RAG]
+  end
+  subgraph service [On a small free service]
+    L --> B{Budget}
+    B --> T[Router]
+    T --> F[Free models]
+    F --> C{Fact check}
+  end
+  G -- not my subject --> X[Turned away]
+  M -- asked before --> A[Answer]
+  W -- it fits --> A
+  B -- not worth a model --> A
+  C -- every sentence holds --> A
+  C -- kept for next time --> M
+```
+
+## The parts
+
+| Part | Usual name | What it does | Measured |
+|---|---|---|---|
+| Small model | Quantized model in the browser | A network of 2 million numbers, trained for this, packed to 4 bits. Reads topic, kind of question, closest answer and closest idea | about 1 ms a question; 118 of 120 answers the same as before packing |
+| Gate | Guardrails | Plain rules for obvious tricks and for what recruiters type, then 21 signals weighed by a tiny second network | stops 94% of unrelated questions and 90% of tricks; turns away 6% of fair ones; lets in 22% of those that only sound related |
+| Memory | Semantic cache | Keeps answers a model wrote and the check passed. 15 signs decide if two questions mean the same | recognises 35% of rephrased questions; 6% of look-alikes wrongly share an answer |
+| Written answers | Hybrid search | 89 answers from the resume, found by words (BM25), meaning (vectors) and topic together | 93% of those it gives are the right one |
+| Guides on AI | RAG | 1,227 passages with their headings, searched by words and by meaning, joined by reciprocal rank fusion | a right passage in the first three for 55 of 60 questions; words alone 50 |
+| Budget | Budget pacing | A model has to add more than today's price. The price rises when the day runs out faster than planned | made-up day, 500 visitors: all 1,207 fair questions answered with a quarter of the allowance; one big model for everything answered 219 |
+| Router | Contextual bandit (Thompson sampling) | Picks one of seven free models by kind of question, price, health and how often it was right | leaves a model that got worse after 61 questions (middle of 200 simulated runs) |
+| Fact check | Grounding check | A model must name the fact behind each sentence. Plain code compares numbers, names, dates and tools | 1,181 of 1,223 planted mistakes caught, no true sentence lost |
+| Journal | Observability | One record a question: steps, time, cost, never the words | the picture on the page is drawn from it |
+| Nightly tests | Evals | 1,200 test questions before a change, a few each night on the live service | six marks to reach |
+| Door | MCP server | Another assistant can list projects, read one, ask, or search the guides | four tools, none can change anything |
+
+About 67 of 100 test questions never need a model. The whole test set costs 7% of the model time that one big model would take.
+
+## The choices behind it
+
+**The browser does the thinking first.** Two in three questions end there, so they cost nothing, wait for nobody and send nothing anywhere. The service checks everything again, because a browser can be told to lie.
+
+**Facts about a person never come from a model's memory.** They come from the resume. When it is not there, the answer says so.
+
+**A wrong memory is worse than a missed one.** Answering again costs one call. Handing a visitor the answer to another question costs trust. So the memory is strict and misses about two rephrasings in three.
+
+**The count of the day lives in one place.** A Durable Object is a single small program with its own storage. The cost is set aside before a model is called and corrected afterwards, so many visitors at once cannot spend more than there is.
+
+**No vector database.** Comparing a question with all 1,227 passages takes about a millisecond. A database would add a network trip and an account to look after.
+
+**No framework.** The free plan gives 10 milliseconds of computing time per request. Small plain modules fit in that, and the same files run in the browser, in the tests and on the service.
+
+## Tried and left out
+
+- **A reranker** put the right passage in the first three less often than the search alone.
+- **A ready-made embedding model** (Universal Sentence Encoder lite) found the right passage first about half the time, and pulled the joint search down. A small set of word vectors trained on these passages did better.
+- **A deeper network** learned the practice questions better and new ones worse.
+- **The small model alone as the gate** let in about three times as many unrelated questions.
+- **Meaning alone for the memory** hardly recognised any rephrasing. "How do I train it?" and "how was it trained?" are close, and they are different questions.
+- **Fine-tuning a language model** for the answers. It teaches a style, not facts, and the search already brings the facts.
+
+## What is weak
+
+- Questions that only sound related: 22 of 100 get in. They then cost a model call and end in "not in my resume".
+- A follow-up in a long talk: it understands 30 of 50 without a model.
+- The router's numbers are simulated until real answers come in.
+- The library covers machine learning, RAG, agents and serving. On other AI subjects it relies on 104 short notes.
+
+## Where the numbers come from
+
+`evals/run.mjs` (1,200 questions and 260 pairs, of which 1,030 and 258 are in this repository), `evals/rag.mjs` (100 questions with known passages), `evals/parts.mjs` (router, fact check, speed, the made-up day). A test, `evals/unit/claims.test.mjs`, fails when the page claims a number that these files don't show.

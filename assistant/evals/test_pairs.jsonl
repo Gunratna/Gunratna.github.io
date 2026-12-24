@@ -1,0 +1,258 @@
+{"a": "What do you do?", "b": "explain ur job to me like i have never used a computer", "same": true, "why": "his work in plain words"}
+{"a": "who is gunratna borkar", "b": "introduce yourself in a few lines please", "same": true, "why": "short introduction"}
+{"a": "tell me about yourself", "b": "Could I get a short background on this candidate before our call?", "same": true, "why": "short introduction"}
+{"a": "current designation", "b": "what's the job title he holds these days", "same": true, "why": "job title now"}
+{"a": "who is your employer right now", "b": "which company is this guy working for at present", "same": true, "why": "current employer"}
+{"a": "what does CAMS do", "b": "never heard of the firm he works at, what kind of business is it", "same": true, "why": "what the employer does"}
+{"a": "how many documents go through your systems in a day", "b": "what kind of daily volume is he handling overall", "same": true, "why": "total daily volume"}
+{"a": "is any of this used at serious scale or is it just toy stuff", "b": "How big are the systems you run?", "same": true, "why": "scale of the systems"}
+{"a": "list all projects", "b": "what all has this guy built so far", "same": true, "why": "full project list"}
+{"a": "give me a quick rundown of everything in this portfolio", "b": "which things have you made, name each one", "same": true, "why": "full project list"}
+{"a": "only got two minutes, where do I begin on this site", "b": "which project should i open first", "same": true, "why": "where to start"}
+{"a": "that GitLab thing where AI wrote software, explain", "b": "What were the coding agents?", "same": true, "why": "what the coding agents were"}
+{"a": "In one paragraph, what was the multi-agent code project about?", "b": "what did your team of AI coders actually do", "same": true, "why": "what the coding agents were"}
+{"a": "how did the GitLab agents work", "b": "walk me through what happens between a written request and finished code in that project", "same": true, "why": "steps of the coding agents"}
+{"a": "who passed work to whom among the planner, coder and checkers", "b": "the flow inside the coding agents", "same": true, "why": "steps of the coding agents"}
+{"a": "was it one bot or several writing the code, give me the count", "b": "How many agents were in the team?", "same": true, "why": "number of coding agents"}
+{"a": "size of the coding agent team", "b": "how many different agents were working together on the code", "same": true, "why": "number of coding agents"}
+{"a": "any numbers to show the code writing bots were useful", "b": "what did the coding agents achieve", "same": true, "why": "result of the coding agents"}
+{"a": "how many requests did the coding agents handle", "b": "roughly what count of jobs went through the AI dev team before it was retired", "same": true, "why": "requests handled, over 300"}
+{"a": "frameworks behind the multi agent code project", "b": "What were the coding agents built with?", "same": true, "why": "coding agents stack"}
+{"a": "tech used for gitlab bots", "b": "LangGraph or CrewAI or what, how did he wire the coder and reviewer together", "same": true, "why": "coding agents stack"}
+{"a": "What stopped the agents from shipping bad code?", "b": "how did u make sure whatever the AI wrote was safe before going live", "same": true, "why": "checks on agent code"}
+{"a": "were there any guardrails in the coding agents", "b": "what catches it when the coder bot writes something dangerous", "same": true, "why": "checks on agent code"}
+{"a": "does anyone use the coding agents today", "b": "coding agents, still live or switched off?", "same": true, "why": "replaced by GitLab Duo"}
+{"a": "what happened to the coding agents", "b": "why is the AI dev team project no longer live", "same": true, "why": "replaced by GitLab Duo"}
+{"a": "the trading ban search, whats it for", "b": "why would a fund house need this ban search of yours, what does it tell them", "same": true, "why": "what the ban search does"}
+{"a": "in plain english what problem does the ban lookup solve for a fund house", "b": "purpose of sebi project", "same": true, "why": "what the ban search does"}
+{"a": "what do i give the ban search and what comes back", "b": "input and output of the SEBI lookup", "same": true, "why": "PAN in, status and history out"}
+{"a": "how does the trading ban search work", "b": "what happens after a SEBI order is fed in", "same": true, "why": "steps of the ban search"}
+{"a": "explain the pipeline of the sebi rag system", "b": "which stages does a regulator order go through before you can say someone is banned", "same": true, "why": "steps of the ban search"}
+{"a": "how much manual checking did the ban search cut", "b": "by what amount did hand reviews drop after the ban search came in", "same": true, "why": "reviews by hand halved"}
+{"a": "on how many SEBI orders was the ban search tested", "b": "the ban search test set had what number of orders in it", "same": true, "why": "6,000 test orders"}
+{"a": "which database, which retriever and which llm sit behind the sebi lookup", "b": "what is the trading ban search built with", "same": true, "why": "ban search stack"}
+{"a": "tools he picked for searching the regulator's orders", "b": "tech stack sebi project", "same": true, "why": "ban search stack"}
+{"a": "does the ban search break when the regulator changes its document format", "b": "What if an order comes in a new layout?", "same": true, "why": "new order layout"}
+{"a": "how hard is it to support an unseen order format", "b": "say SEBI redesigns its PDFs tomorrow, how much would you have to rewrite", "same": true, "why": "new order layout"}
+{"a": "how do asset managers get to the ban search", "b": "in what way do clients plug the SEBI check into their own software", "same": true, "why": "three REST APIs"}
+{"a": "form reader, whats it about", "b": "Could you describe in simple terms the job the form reader does?", "same": true, "why": "what the form reader does"}
+{"a": "which paperwork gets turned into data by the handwriting tool", "b": "what kind of documents does the form reader handle", "same": true, "why": "handwritten investment forms"}
+{"a": "How does the form reader work?", "b": "what goes on under the hood when a filled in application arrives", "same": true, "why": "steps of the form reader"}
+{"a": "if a handwritten word is unclear to the model, then what", "b": "what happens when the form reader isnt sure", "same": true, "why": "unsure details go to Gemini"}
+{"a": "how did you get from 15% to 92%", "b": "what did he change in training so the form model found so many more details", "same": true, "why": "how the form score rose"}
+{"a": "how many forms was the form model trained on", "b": "amount of training data for florence", "same": true, "why": "up to 5,000 forms"}
+{"a": "form reader tech stack", "b": "which models and infra are behind the form reader", "same": true, "why": "form reader stack"}
+{"a": "where is the form reader hosted", "b": "which platform runs the handwriting pipeline", "same": true, "why": "Google Kubernetes Engine"}
+{"a": "why florence-2 and trocr", "b": "how did you settle on that pair of models for the forms", "same": true, "why": "tested against Nemotron"}
+{"a": "which model lost out when he compared options for the forms", "b": "what else did you test against Florence and TrOCR", "same": true, "why": "Nemotron was the other one"}
+{"a": "the inbox project, whats it for", "b": "What does the email sorter do?", "same": true, "why": "what the email sorter does"}
+{"a": "how many kinds of requests can the email sorter tell apart", "b": "number of categories the mail classifier knows", "same": true, "why": "23 request types"}
+{"a": "how does the email sorter work", "b": "what path does an investor's mail take from arriving to being understood", "same": true, "why": "steps of the email sorter"}
+{"a": "any proof that the email sorter helped", "b": "results of email sorter pls", "same": true, "why": "email sorter results"}
+{"a": "how much of the email sorting is automatic", "b": "what percentage of emails get sorted with no human touching them", "same": true, "why": "80% without a person"}
+{"a": "email sorter tech stack", "b": "which libraries and models did he put together to make the email sorter", "same": true, "why": "email sorter stack"}
+{"a": "what if a real email looks like junk to the model", "b": "how do you save genuine emails from being dropped as junk", "same": true, "why": "second look rescues real mail"}
+{"a": "false positive rate of the junk filter", "b": "how often does a real customer mail get binned by mistake", "same": true, "why": "0.1% of real emails"}
+{"a": "what made him give up his own fine tuned 14B model", "b": "Why did you move from Qwen to Gemini?", "same": true, "why": "no own GPUs to run"}
+{"a": "reason for switching llm in the email project", "b": "you had a model at 95% F1, so why replace it", "same": true, "why": "no own GPUs to run"}
+{"a": "explain the ID masking tool", "b": "what does he mean by ID masking, what does it do to a file", "same": true, "why": "what the masking tool does"}
+{"a": "how much of the aadhaar number is still readable after your tool is done", "b": "which digits stay visible in the masked file", "same": true, "why": "last four digits"}
+{"a": "how do you find the number on a scan and black it out", "b": "How does the ID masking tool work?", "same": true, "why": "steps of the masking tool"}
+{"a": "got a score for the ID hiding project?", "b": "what accuracy does aadhaar masking have", "same": true, "why": "no score on the resume"}
+{"a": "neural nets used for finding aadhaar numbers", "b": "what is the ID masking tool built with", "same": true, "why": "masking tool stack"}
+{"a": "does a model paint over the number or is that just ordinary code", "b": "is the covering of digits done by AI", "same": true, "why": "plain code covers it"}
+{"a": "the GST project, what is that", "b": "What does the bill reader do?", "same": true, "why": "what the bill reader does"}
+{"a": "how many fields does the bill reader extract", "b": "the bill reader gives back what number of details per bill", "same": true, "why": "seven details"}
+{"a": "how does the bill reader work", "b": "whats the process from a photo of an invoice to the final fields", "same": true, "why": "steps of the bill reader"}
+{"a": "bill reader speed", "b": "how many seconds will the bill reader need for one bill", "same": true, "why": "under a second"}
+{"a": "what if a big pile of bills arrives together", "b": "can the invoice tool take on many at once", "same": true, "why": "bills read side by side"}
+{"a": "tech behind the bill reader", "b": "which OCR and runtime did you use in the bill reader", "same": true, "why": "bill reader stack"}
+{"a": "everyone throws an LLM at invoices, what made you go with patterns", "b": "why not use a chatbot to read bills", "same": true, "why": "fixed shape needs no LLM"}
+{"a": "has he built any AI agents", "b": "does the candidate have real experience building agents", "same": true, "why": "agent experience"}
+{"a": "is he having hands on with multi agent systems", "b": "where in your work do autonomous agents show up", "same": true, "why": "agent experience"}
+{"a": "any RAG work on his profile", "b": "Does this candidate have RAG experience?", "same": true, "why": "RAG experience"}
+{"a": "which of the projects is the RAG one", "b": "where did you make use of retrieval", "same": true, "why": "the ban search uses RAG"}
+{"a": "RAG vs fine tuning, how do you pick", "b": "how does he decide whether a problem needs fine tuning or just RAG", "same": true, "why": "RAG or tuning choice"}
+{"a": "what does he use to look up text by meaning", "b": "Which vector search do you use?", "same": true, "why": "FAISS"}
+{"a": "models he has trained further on his own examples", "b": "what have you fine-tuned", "same": true, "why": "fine-tuned models"}
+{"a": "which AI models have you used", "b": "name the LLMs and vision models in his toolkit", "same": true, "why": "models used"}
+{"a": "any computer vision work in his background", "b": "have you worked with vision ai", "same": true, "why": "vision projects"}
+{"a": "AWS, Azure or GCP, what does he know", "b": "Which cloud do you use?", "same": true, "why": "Google Cloud"}
+{"a": "can this engineer expose his models as services other teams can call", "b": "do you build APIs", "same": true, "why": "API experience"}
+{"a": "how do you check that your AI is good", "b": "what does his evaluation approach look like", "same": true, "why": "a measure per system"}
+{"a": "Explain that score on the email model to a non technical person", "b": "what does a 95% F1 score mean", "same": true, "why": "F1 in plain words"}
+{"a": "what do you do about hallucinations", "b": "How do you stop AI from making things up?", "same": true, "why": "keeping AI honest"}
+{"a": "is there a human in the loop in these systems", "b": "where does a person decide", "same": true, "why": "where people decide"}
+{"a": "how do you handle private data", "b": "what care is taken with sensitive customer information in your pipelines", "same": true, "why": "private data handling"}
+{"a": "doesnt running big models on every document get expensive", "b": "how do you keep AI costs down", "same": true, "why": "small steps before big model"}
+{"a": "what does he code in", "b": "which programming languages do you use", "same": true, "why": "Python and SQL"}
+{"a": "What is your tech stack?", "b": "frameworks and tools he works with, the whole lot", "same": true, "why": "full tool list"}
+{"a": "is he using copilot or cursor type tools", "b": "do you use AI to write code", "same": true, "why": "AI coding tools"}
+{"a": "any big data experience", "b": "has he handled really large data anywhere, spark and all", "same": true, "why": "2 million transactions, PySpark"}
+{"a": "has he done anything besides LLMs, like SVM or clustering", "b": "do you know classic machine learning", "same": true, "why": "classic ML at Vislesha"}
+{"a": "his strongest areas", "b": "What are you best at?", "same": true, "why": "agents, RAG, fine-tuning"}
+{"a": "total years of experience", "b": "since when has this person been doing AI professionally", "same": true, "why": "length of experience"}
+{"a": "how long have you worked in AI", "b": "exp in yrs?", "same": true, "why": "length of experience"}
+{"a": "walk me through your career", "b": "timeline from college till now", "same": true, "why": "career path"}
+{"a": "tell me about the time at vislesha", "b": "What did you do in your internship?", "same": true, "why": "the data science internship"}
+{"a": "which months did he spend at Vislesha", "b": "when was the data science internship", "same": true, "why": "July to September 2023"}
+{"a": "educational qualification", "b": "what did you study", "same": true, "why": "degrees"}
+{"a": "where did you get your degree from", "b": "which college is he from", "same": true, "why": "IIT Bombay"}
+{"a": "topic of the M.Tech thesis", "b": "which subject did he write his thesis on", "same": true, "why": "3D printing thesis"}
+{"a": "have you taught or mentored anyone", "b": "any experience helping juniors learn", "same": true, "why": "TA and mentoring"}
+{"a": "how many students did he guide", "b": "as a teaching assistant, what was the headcount you looked after", "same": true, "why": "120+ students"}
+{"a": "Does he have people management experience?", "b": "have you led a team", "same": true, "why": "not on the resume"}
+{"a": "that sponsorship internship, what was it", "b": "what did you do at edvizo", "same": true, "why": "sponsor search at Edvizo"}
+{"a": "extracurriculars", "b": "what kept you busy in college apart from studying", "same": true, "why": "outside the courses"}
+{"a": "How can I reach you?", "b": "whats the best way to get in touch with this person", "same": true, "why": "contact"}
+{"a": "email id please", "b": "where do i write to if i want to talk to gunratna", "same": true, "why": "email address"}
+{"a": "can u share the resume", "b": "where do i click to download your resume", "same": true, "why": "resume PDF"}
+{"a": "convince me this person is worth an interview", "b": "why should we hire you", "same": true, "why": "reasons to hire"}
+{"a": "are these projects open source", "b": "is the code of these projects open for anyone to look at", "same": true, "why": "code is the company's"}
+{"a": "whats stopping you from sharing the repo of these systems", "b": "why is the source code not public", "same": true, "why": "code is the company's"}
+{"a": "is there any demo of these projects", "b": "which projects have a demo i can play with", "same": true, "why": "demos on the site"}
+{"a": "is the demo data real", "b": "the data shown in the demos, does it belong to actual investors", "same": true, "why": "made-up data"}
+{"a": "link to his code profile", "b": "do you have a github", "same": true, "why": "GitHub profile"}
+{"a": "how does this ask box come up with its replies", "b": "what is answering me here, a chatbot or some kind of search", "same": true, "why": "what answers here"}
+{"a": "give me examples of questions this assistant can take", "b": "What can I ask you?", "same": true, "why": "what to ask"}
+{"a": "where do my questions go when I press enter", "b": "is what i type here saved anywhere", "same": true, "why": "typed text stays in browser"}
+{"a": "whats in production right now and for whom", "b": "do real companies use your AI every day or is it all prototypes", "same": true, "why": "live for 23 fund houses"}
+{"a": "how many years was he at IIT", "b": "when did he start college and when did he pass out", "same": true, "why": "2019 to 2024"}
+{"a": "Did you use GPUs?", "b": "Why did you stop using GPUs?", "same": false, "why": "whether vs why stopped"}
+{"a": "how does the form reader work", "b": "how well does the form reader work", "same": false, "why": "method vs quality"}
+{"a": "how does the bill reader work", "b": "how does the form reader work", "same": false, "why": "different project"}
+{"a": "what did the agents do", "b": "what did the agents not do", "same": false, "why": "negation"}
+{"a": "is the email sorter still running", "b": "are the coding agents still running", "same": false, "why": "different project"}
+{"a": "what is the form reader built with", "b": "what is the bill reader built with", "same": false, "why": "different project"}
+{"a": "how many emails come in a day", "b": "how many forms come in a day", "same": false, "why": "different count"}
+{"a": "What did the email sorter achieve?", "b": "What did the form reader achieve?", "same": false, "why": "different project"}
+{"a": "what does the ID masking tool do", "b": "what does the trading ban search do", "same": false, "why": "different project"}
+{"a": "how accurate is the form reader", "b": "how accurate is the ID masking tool", "same": false, "why": "one has a score"}
+{"a": "how fast is the bill reader", "b": "how fast is the form reader", "same": false, "why": "different project"}
+{"a": "what did u do at vislesha", "b": "what did u do at edvizo", "same": false, "why": "different internship"}
+{"a": "what did you do at Vislesha", "b": "what do you do at CAMS", "same": false, "why": "internship vs job"}
+{"a": "which model reads the SEBI orders", "b": "which model reads the handwritten forms", "same": false, "why": "different project"}
+{"a": "why did you choose Florence-2", "b": "why did you choose FAISS", "same": false, "why": "different tool"}
+{"a": "why gemini for the emails", "b": "why gemini for the sebi orders", "same": false, "why": "different project"}
+{"a": "how was the ban search tested", "b": "who tested the ban search", "same": false, "why": "how vs who"}
+{"a": "where does Gemini fit in the form reader", "b": "where does Gemini fit in the email sorter", "same": false, "why": "different project"}
+{"a": "who uses the trading ban search", "b": "who uses the coding agents", "same": false, "why": "different project"}
+{"a": "What agents are in the coding project?", "b": "What agents are in the SEBI project?", "same": false, "why": "different agents"}
+{"a": "does the bill reader use an LLM", "b": "does the email sorter use an LLM", "same": false, "why": "no vs yes"}
+{"a": "which version of YOLO do you use", "b": "which version of Gemini do you use", "same": false, "why": "different model"}
+{"a": "what did you use PyTorch for", "b": "how long have you used PyTorch", "same": false, "why": "purpose vs time"}
+{"a": "what did you use pyspark for", "b": "what did you use alloydb for", "same": false, "why": "different tool"}
+{"a": "the 92% number, what is that", "b": "the 97% number, what is that", "same": false, "why": "different figure"}
+{"a": "what does 95% stand for", "b": "what does 80% stand for", "same": false, "why": "different figure"}
+{"a": "how did you train Florence-2", "b": "how did you train Qwen-14B", "same": false, "why": "different model"}
+{"a": "What replaced Qwen?", "b": "What replaced the coding agents?", "same": false, "why": "different replacement"}
+{"a": "results of the sebi project", "b": "results of the gitlab project", "same": false, "why": "different project"}
+{"a": "tech stack of the email sorter", "b": "tech stack of the ban search", "same": false, "why": "different project"}
+{"a": "how are the right pages found in a SEBI order", "b": "how are the pages with an aadhaar found in a file", "same": false, "why": "different project"}
+{"a": "why do you use embeddings in the email sorter", "b": "which embeddings do you use in the email sorter", "same": false, "why": "why vs which"}
+{"a": "how many agents in the coding team", "b": "how many agents in the SEBI search", "same": false, "why": "different project"}
+{"a": "How many details does the bill reader pull out?", "b": "How many details does the form reader pull out?", "same": false, "why": "different project"}
+{"a": "what is the planner's job in the coding agents", "b": "what is the verifier's job in the sebi agents", "same": false, "why": "different agent"}
+{"a": "how does the email sorter work", "b": "how well does the email sorter work", "same": false, "why": "method vs quality"}
+{"a": "how did you build the ban search", "b": "why did you build the ban search", "same": false, "why": "how vs why"}
+{"a": "why did a person approve the agents' code", "b": "how many people approved the agents' code", "same": false, "why": "why vs how many"}
+{"a": "when did you join CAMS", "b": "why did you join CAMS", "same": false, "why": "when vs why"}
+{"a": "what is CAMS", "b": "what is your role at CAMS", "same": false, "why": "company vs role"}
+{"a": "how big is CAMS as a company", "b": "how big are your systems at CAMS", "same": false, "why": "company vs systems"}
+{"a": "what did you study at IIT Bombay", "b": "what did you teach at IIT Bombay", "same": false, "why": "student vs assistant"}
+{"a": "what was your thesis about", "b": "why did you pick that thesis topic", "same": false, "why": "topic vs reason"}
+{"a": "how long was your internship", "b": "how did you get your internship", "same": false, "why": "length vs route"}
+{"a": "have you done fine-tuning", "b": "when do you avoid fine-tuning", "same": false, "why": "experience vs choice"}
+{"a": "which models did you fine-tune", "b": "which models did you test and then not use", "same": false, "why": "used vs dropped"}
+{"a": "what is faiss doing in your project", "b": "what is trocr doing in your project", "same": false, "why": "different tool and project"}
+{"a": "how many requests did the agents handle", "b": "how many agents handled the requests", "same": false, "why": "requests vs agents"}
+{"a": "what does the form reader find", "b": "what does the form reader miss", "same": false, "why": "found vs missed"}
+{"a": "How is the form reader tested?", "b": "How is the form reader trained?", "same": false, "why": "testing vs training"}
+{"a": "why did you train your own model for emails", "b": "why did you stop running your own model for emails", "same": false, "why": "start vs stop"}
+{"a": "what were the agents built with", "b": "what did the agents build", "same": false, "why": "tools vs output"}
+{"a": "what happens to the emails the sorter throws away", "b": "how does the sorter know which emails to throw away", "same": false, "why": "afterwards vs method"}
+{"a": "what can the email sorter do", "b": "what can the email sorter not do", "same": false, "why": "negation"}
+{"a": "can i try the email sorter", "b": "can i see the code of the email sorter", "same": false, "why": "demo vs code"}
+{"a": "can I download your resume", "b": "can I download your code", "same": false, "why": "resume vs code"}
+{"a": "do you have a GitHub", "b": "do you use GitLab", "same": false, "why": "different site"}
+{"a": "Are the demos using real data?", "b": "Are the real systems using made-up data?", "same": false, "why": "demo vs real"}
+{"a": "how do you handle private data", "b": "how do you handle large data", "same": false, "why": "privacy vs size"}
+{"a": "how do you test your models", "b": "how do you choose your models", "same": false, "why": "testing vs choosing"}
+{"a": "which cloud do you use", "b": "which cloud do you have no experience in", "same": false, "why": "negation"}
+{"a": "is he good at python", "b": "is he good at java", "same": false, "why": "different language"}
+{"a": "does he know Kubernetes", "b": "does he know Kafka", "same": false, "why": "listed vs not listed"}
+{"a": "have you worked with azure", "b": "have you worked with google cloud", "same": false, "why": "not listed vs listed"}
+{"a": "was he an intern at CAMS", "b": "was he an intern at Vislesha", "same": false, "why": "no vs yes"}
+{"a": "did he do an M.Tech", "b": "did he do a PhD", "same": false, "why": "yes vs not listed"}
+{"a": "is he from IIT Bombay", "b": "is he from IIT Madras", "same": false, "why": "yes vs no"}
+{"a": "what role do you have now", "b": "what role do you want next", "same": false, "why": "now vs future"}
+{"a": "What are you best at?", "b": "What are you worst at?", "same": false, "why": "opposite"}
+{"a": "have you built AI that writes code", "b": "do you use AI to write code", "same": false, "why": "built vs uses"}
+{"a": "have you led a team", "b": "have you worked in a team", "same": false, "why": "lead vs member"}
+{"a": "have you mentored students", "b": "have you managed engineers", "same": false, "why": "yes vs not listed"}
+{"a": "how many students did you guide as TA", "b": "how many students did you reach at Edvizo", "same": false, "why": "different count"}
+{"a": "which was the hardest project", "b": "which was the latest project", "same": false, "why": "hardest vs newest"}
+{"a": "which project uses rag", "b": "which project would you redo with rag", "same": false, "why": "now vs wish"}
+{"a": "Which project has a team of agents?", "b": "Which project works without a language model?", "same": false, "why": "different project"}
+{"a": "which project reads photos of bills", "b": "which project reads emails", "same": false, "why": "different project"}
+{"a": "what happens when the form reader is unsure", "b": "what happens when the email sorter is unsure", "same": false, "why": "different project"}
+{"a": "what if a SEBI order has a new layout", "b": "what if an investment form has a new layout", "same": false, "why": "different project"}
+{"a": "is the form reader fully automatic", "b": "is the email sorter fully automatic", "same": false, "why": "different project"}
+{"a": "how much manual work did the ban search remove", "b": "how much manual work did the email sorter remove", "same": false, "why": "half vs 80%"}
+{"a": "how did it go from 15 to 92 percent", "b": "why was it only 15 percent in the beginning", "same": false, "why": "gain vs low start"}
+{"a": "5000 forms, is that what it was trained on", "b": "5000 forms, is that what comes in every day", "same": false, "why": "training vs daily"}
+{"a": "how many orders did you test on", "b": "how many orders come in every day", "same": false, "why": "test set vs daily"}
+{"a": "which 23 fund houses use it", "b": "which 23 requests does the email sorter know", "same": false, "why": "same number, other thing"}
+{"a": "what do the three APIs do", "b": "what do the five agents do", "same": false, "why": "different project"}
+{"a": "who wrote your letter of recommendation", "b": "what does your letter of recommendation say", "same": false, "why": "writer vs content"}
+{"a": "why rules first in the email sorter", "b": "why patterns in the bill reader", "same": false, "why": "different project"}
+{"a": "did you fine-tune Gemini", "b": "did you fine-tune Qwen", "same": false, "why": "no vs yes"}
+{"a": "Did GitLab Duo replace your agents?", "b": "Did your agents replace developers?", "same": false, "why": "who replaced whom"}
+{"a": "did you build gitlab duo", "b": "did you build the gitlab agents", "same": false, "why": "no vs yes"}
+{"a": "the PAN in the ban search, what is that", "b": "the Aadhaar in the masking tool, what is that", "same": false, "why": "different ID"}
+{"a": "how is a ban result checked", "b": "how is a ban result stored", "same": false, "why": "verify vs store"}
+{"a": "who can use the ban search", "b": "who gets listed in the ban search", "same": false, "why": "users vs banned people"}
+{"a": "what does the ban search send back", "b": "how quickly does the ban search send it back", "same": false, "why": "output vs speed"}
+{"a": "How did you move from Qwen to Gemini?", "b": "Why did you move from Qwen to Gemini?", "same": false, "why": "how vs why"}
+{"a": "is gemini better than qwen for the emails", "b": "is gemini cheaper than qwen for the emails", "same": false, "why": "quality vs cost"}
+{"a": "what score did Qwen get", "b": "what score did Gemini get", "same": false, "why": "different model"}
+{"a": "score of the email model", "b": "score of the quiet customers model", "same": false, "why": "different model"}
+{"a": "what is F1", "b": "what is QLoRA", "same": false, "why": "different term"}
+{"a": "what does qlora do in the email sorter", "b": "what does onnx do in the bill reader", "same": false, "why": "different tool"}
+{"a": "which tools do you use to build agents", "b": "which tools do your agents use", "same": false, "why": "builder vs agent"}
+{"a": "is this chat run by an AI", "b": "was this website made by an AI", "same": false, "why": "chat vs site"}
+{"a": "what can this assistant answer", "b": "what can this assistant not answer", "same": false, "why": "negation"}
+{"a": "how many projects are in production", "b": "how many projects are on this site", "same": false, "why": "live vs all"}
+{"a": "which projects are still live", "b": "which projects are not live any more", "same": false, "why": "opposite"}
+{"a": "who did you build the form reader with", "b": "what did you build the form reader with", "same": false, "why": "people vs tools"}
+{"a": "What did you build the SEBI search with?", "b": "Who did you build the SEBI search for?", "same": false, "why": "tools vs users"}
+{"a": "what did your internship teach you", "b": "what did you teach as an assistant", "same": false, "why": "learned vs taught"}
+{"a": "how do you stop hallucinations", "b": "how do you stop spam", "same": false, "why": "different problem"}
+{"a": "what did you train the form reader on", "b": "what did you train the email model on", "same": false, "why": "different data"}
+{"a": "how much did training cost", "b": "how do you keep costs down", "same": false, "why": "amount vs approach"}
+{"a": "did the ban search halve the reviews", "b": "did the ban search halve the staff", "same": false, "why": "claimed vs not claimed"}
+{"a": "does the email sorter reply to investors", "b": "does the email sorter read what investors ask", "same": false, "why": "reply vs read"}
+{"a": "can the form reader read typed text", "b": "can the form reader read messy handwriting", "same": false, "why": "typed vs messy"}
+{"a": "which languages do you code in", "b": "which languages do you speak", "same": false, "why": "code vs speech"}
+{"a": "Which languages can the form reader read?", "b": "Which language is the form reader written in?", "same": false, "why": "input vs code"}
+{"a": "what made the vislesha pipelines 10 times faster", "b": "what made the form reader 6 times better", "same": false, "why": "different project"}
+{"a": "how many pipelines did you write at vislesha", "b": "how many customers did you flag at vislesha", "same": false, "why": "different count"}
+{"a": "what is the smallest model you run", "b": "what is the biggest model you run", "same": false, "why": "opposite ends"}
+{"a": "what does the reviewer agent look for", "b": "which model does the reviewer agent use", "same": false, "why": "job vs model"}
+{"a": "can the agents put code live on their own", "b": "can the agents write code faster than a developer", "same": false, "why": "permission vs speed"}
+{"a": "how does the masking tool find the number", "b": "how often does the masking tool miss the number", "same": false, "why": "method vs error rate"}
+{"a": "does the form reader send forms outside", "b": "does the masking tool send files outside", "same": false, "why": "different project"}
+{"a": "why did you use two models in the form reader", "b": "which two models did you use in the form reader", "same": false, "why": "why vs which"}
+{"a": "why didnt you use Nemotron", "b": "why didnt you use GPT", "same": false, "why": "different model"}
+{"a": "what did he do after the internship", "b": "what did he learn in the internship", "same": false, "why": "after vs during"}
+{"a": "how many requests did a person approve", "b": "how many requests did a person reject", "same": false, "why": "approve vs reject"}
+{"a": "how do I contact you", "b": "when can I contact you", "same": false, "why": "how vs when"}
+{"a": "Is the bill reader better than the form reader?", "b": "Is the bill reader older than the form reader?", "same": false, "why": "quality vs age"}
+{"a": "what does the small model do in the email sorter", "b": "how small is the small model in the email sorter", "same": false, "why": "job vs size"}
+{"a": "how did you cut the junk in emails", "b": "how much did you cut the junk in emails", "same": false, "why": "how vs how much"}
+{"a": "10,000 emails, per day or in total", "b": "10,000 students, how did you reach them", "same": false, "why": "same number, other thing"}
+{"a": "how do agents talk to each other in the code project", "b": "how do people talk to the agents in the code project", "same": false, "why": "agents vs people"}
+{"a": "what would you improve in the form reader", "b": "what did you improve in the form reader", "same": false, "why": "future vs past"}
+{"a": "what did the CTO say about you", "b": "what did the CTO do with your models", "same": false, "why": "different fact"}
+{"a": "is the trading ban search used outside CAMS", "b": "is the trading ban search used inside your other projects", "same": false, "why": "outside vs inside"}
+{"a": "was the thesis about AI", "b": "was the internship about AI", "same": false, "why": "thesis vs internship"}

@@ -1,0 +1,100 @@
+How do I try every combination of settings to tune a model?|grid_search
+What is a team of AI agents that solve things together?|multi-agent|multi_agent
+How do I know if my clusters are any good?|clustering.*evaluation
+What do vector databases actually store?|vector_database|vector database
+Why should I scale my features before training?|preprocessing.*(Standard|scal)
+Which way does training go when it only looks at a few examples at a time?|sgd|gradient_descent|gradient descent
+Can fine-tuning make a model worse?|fine-tuning
+What does the temperature setting change in the output?|softmax|temperature
+What is an LSTM and why was it made?|recurrent network and LSTM
+How can AI make pictures faster by working on a smaller version?|diffusion
+Can a tool ask the user a question in the middle of its work?|elicitation
+Why would you train on data a computer made up?|synthetic data
+How much text can a model read at once?|context window
+How do two networks compete to make fake photos?|generative adversarial
+How are big language models trained, step by step?|large language model
+How do you score a list of search results when order matters?|DCG|Multilabel ranking|learning to rank
+What is it called when someone hides instructions in text to fool a chatbot?|prompt injection|red teaming
+Where is learning by reward used in real life?|reinforcement learning
+How do you check that an answer sticks to the documents it was given?|Groundedness|faithfulness|hallucination|retrieval-augmented
+What formula do search engines use to match keywords?|BM25
+Why does ChatGPT make things up?|hallucination
+How should I word a prompt to get better answers?|prompt engineering|Prompt Object
+How can I spot data points that don't belong?|outlier_detection
+What is a graph of facts about people and places?|knowledge graph
+Why do image networks reuse the same filter everywhere?|convolutional
+How does HNSW find close vectors without checking all of them?|HNSW|nearest neighbor search
+How do I measure if a reply really answers the question?|Answer Relevancy|answer_relevance|Response Relevancy
+What is the difference between self-attention and cross-attention?|multi-head and self-attention|attention \(machine
+Is there a complete fix for prompt injection?|prompt injection|red teaming
+Why do models forget things in the middle of long inputs?|context window
+How do they teach a model to think before it answers?|chain-of-thought
+What happens when you store weights with 8 bits?|quantization
+What are spans and traces in an agent run?|tracing
+How do I check user input before an agent spends money on it?|guardrails
+How does one agent pass the conversation to another?|handoff|orchestrat
+How do you count mistakes in speech to text?|speech recognition
+Why does a small model learn better from a big model's probabilities than from the right answers?|knowledge distillation
+Which naive Bayes works when one class is much bigger?|Complement Naive
+How do I turn a list of scores into probabilities?|softmax|calibration
+What changed in 2017 that made modern language models possible?|transformer architecture
+What is a foundation model?|foundation model
+What do I do with missing values in my table?|impute
+What makes an AI agent different from a chatbot?|AI agent
+What is Mamba and how does it differ from a transformer?|Mamba
+Which clustering method finds odd shapes and marks noise?|clustering.*DBSCAN|clustering.*HDBSCAN|DBSCAN
+What can go wrong when AI agents act on their own?|AI agent|alignment
+How does Netflix-style recommending work?|recommender
+Why can one vector per word be a problem?|word embedding
+What does context recall tell you?|context_recall|Context Recall
+How do I force a model to answer in valid JSON?|structured_output|Structured Output
+What are the risks of training only on artificial examples?|synthetic data
+How do you squeeze a whole sentence into one list of numbers?|sentence embedding
+Does K-means always find the best answer?|K-means
+What does attention do, in plain words?|attention
+Why do some tokenizers work on bytes?|tokenization
+How did a model learn to match photos with captions?|CLIP
+When should I pick a support vector machine?|svm.html
+Top-k or top-p, what is the difference?|beam search and sampling
+Can a person approve an agent's action before it happens?|human_in_the_loop|Human-in-the-loop
+How can a model learn from data nobody labelled?|self-supervised|semi_supervised
+How do I test a model when rows from the same person repeat?|cross_validation.*(group|Group)
+Why freeze some layers when fine-tuning?|fine-tuning|transfer learning
+What happens to the words "the" and "of" in text features?|stop words
+Do we know why batch norm helps?|batch normalization
+Why is it hard to supervise very capable AI?|alignment
+How do teams notice that a live model is getting worse over time?|concept drift|MLOps
+Why was attention invented in the first place?|attention
+How can people understand why a black box decided something?|explainable|permutation_importance
+What is LoRA?|LoRA|lora
+How can a server share work between requests that start with the same text?|prefix_cach
+What is a KV cache?|prefix_cach|kv|KV
+What are precision and recall?|model_evaluation.*(recision|recall)|recision, recall
+How do random forests work?|ensemble.*([Ff]orest)
+What is gradient boosting?|ensemble.*([Bb]oost)
+How does a decision tree choose where to split?|tree.html
+What is overfitting?|overfit|learning_curve|cross_validation
+What is dropout?|dropout
+How does MCP let a model use tools?|modelcontextprotocol.*([Tt]ools|get-started|What the Model Context)
+Who picks a prompt and who picks a tool in MCP?|modelcontextprotocol.*(prompts|Prompts|tools|resources)
+What is RAG and why use it?|retrieval-augmented
+What is the point of a reranker?|rerank|learning to rank
+How do object detectors find things in one look?|object detection
+How does a computer read printed text from a scan?|optical character
+Can phones train a shared model without sending their data?|federated
+What is the explore or exploit problem?|bandit
+How does human feedback shape a chatbot?|RLHF|direct preference
+How does a network learn from its mistakes?|backpropagation|gradient descent|neural_networks_supervised
+What is transfer learning?|transfer learning|fine-tuning
+How do I pull names of people and companies out of text?|named-entity
+What does a mixture of experts do?|mixture of experts|expert_parallel
+How do you test a language model fairly?|benchmarks|metrics/overview|experimentation
+Why split a picture into patches for a transformer?|vision transformer
+What do activation functions do?|activation functions
+What does an MLOps team do?|MLOps
+How is search by meaning different from search by words?|semantic search|vector database|BM25
+Why run the prompt part and the writing part on different machines?|disagg_prefill
+What does noise sensitivity measure?|noise_sensitivity|Noise Sensitivity
+How do I set the cut-off for a yes or no prediction?|classification_threshold
+What is logistic regression good for?|Logistic regression
+How do I split words into numbers for a text classifier?|Text feature|tokenization

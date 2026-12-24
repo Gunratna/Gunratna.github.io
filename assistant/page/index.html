@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en" data-theme="dark" data-site="">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+    <title>Ask about my work, or about AI</title>
+    <meta
+      name="description"
+      content="Ask about Gunratna Borkar's work, or about AI, and see what happens to your question on the way to an answer."
+    />
+    <meta name="theme-color" content="#17181b" />
+    <script>
+      try {
+        if (localStorage.getItem('gb-theme') === 'light') document.documentElement.dataset.theme = 'light';
+      } catch (e) {}
+    </script>
+    <link rel="stylesheet" href="theme/css/base.css" />
+    <link rel="stylesheet" href="css/assistant.css" />
+    <link rel="stylesheet" href="css/page.css" />
+    <link rel="stylesheet" href="css/map.css" />
+  </head>
+  <body>
+    <div class="c-room" aria-hidden="true">
+      <i data-hue="green" style="opacity: 1"></i><i data-hue="amber"></i><i data-hue="blue"></i><i data-hue="coral"></i
+      ><i data-hue="pink"></i><i data-hue="lime"></i>
+    </div>
+    <header class="top"><span>Gunratna Borkar</span><button type="button" class="top-theme"></button></header>
+    <main>
+      <section class="talk" id="assistant"></section>
+      <section class="how" id="how" data-slot="architecture" hidden></section>
+      <section class="busy" id="busy"></section>
+      <section class="real" id="real">
+        <header class="s-head"><h2>What is real here</h2></header>
+        <div class="real-body"></div>
+      </section>
+    </main>
+    <footer class="foot">Built by Gunratna Borkar.</footer>
+    <script type="module" src="js/page.js"></script>
+  </body>
+</html>

@@ -1,0 +1,2 @@
+{ "name": "assistant-test", "main": "entry.js", "compatibility_date": "2026-12-01", "rules": [{ "type": "Data", "globs": ["**/*.bin"], "fallthrough": true }],
+  "durable_objects": { "bindings": [{ "name": "TODAY", "class_name": "Today" }] }, "migrations": [{ "tag": "v1", "new_sqlite_classes": ["Today"] }], "triggers": { "crons": ["30 20 * * *"] } }
