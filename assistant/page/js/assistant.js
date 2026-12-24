@@ -64,6 +64,7 @@ function cost(a) {
       `${lost.map(x => x.name).join(' and ')} ${lost.length > 1 ? 'were' : 'was'} asked, but no answer was good enough to show.`,
       `${whys}.${['written', 'joined'].includes(a.by) ? ' So this is what was already written down.' : ''}`,
     ];
+  if (a.alone) return ['No AI model could be reached.', a.by === 'unsure' ? 'So there is no good answer right now.' : 'This was already written down.'];
   if (/no model is connected/i.test(a.note || ''))
     return ['No AI model is connected here yet.', 'This was already written down.'];
   if (a.by === 'written') return [free, 'The answer was already written down.'];

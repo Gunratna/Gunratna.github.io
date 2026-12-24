@@ -101,6 +101,7 @@ export function withService(engine, { url, turnstile = null, wait = 30000 } = {}
         yield e.type === 'answer'
           ? {
               ...e,
+              alone: true, // no model could be asked, which the line under the answer says
               note:
                 e.by === 'written'
                   ? 'The models could not be reached, so this is the closest thing already written down.'

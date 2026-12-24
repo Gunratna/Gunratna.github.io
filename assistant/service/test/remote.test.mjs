@@ -104,5 +104,6 @@ test('an older service that turns away what is welcome now does not send the vis
     globalThis.fetch = was;
     assert.equal(answer.by, 'written');
     assert.equal(answer.general, true);
+    assert.equal(answer.alone, true);
   }
 });
