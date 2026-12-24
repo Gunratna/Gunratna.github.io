@@ -95,12 +95,14 @@ test('a question the small model is not sure about is passed on, sorted there, a
 test('an older service that turns away what is welcome now does not send the visitor away', async () => {
   const E = withService(await createEngine({}), { url: 'http://old.example' }),
     was = globalThis.fetch;
-  globalThis.fetch = async (u, o) =>
-    String(u).startsWith('http://old.example')
-      ? new Response(`data: ${JSON.stringify({ type: 'answer', by: 'no', at: 'gate', text: 'No.', title: 'No' })}\n\n`)
-      : was(u, o);
-  const { answer } = await ask(E, 'What is overfitting?');
-  globalThis.fetch = was;
-  assert.equal(answer.by, 'written');
-  assert.equal(answer.general, true);
+  for (const by of ['no', 'unsure']) {
+    globalThis.fetch = async (u, o) =>
+      String(u).startsWith('http://old.example')
+        ? new Response(`data: ${JSON.stringify({ type: 'answer', by, at: 'gate', text: 'No.', title: 'No' })}\n\n`)
+        : was(u, o);
+    const { answer } = await ask(E, 'How can I fine-tune Florence for some use case?');
+    globalThis.fetch = was;
+    assert.equal(answer.by, 'written');
+    assert.equal(answer.general, true);
+  }
 });

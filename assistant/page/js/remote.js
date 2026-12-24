@@ -82,8 +82,10 @@ export function withService(engine, { url, turnstile = null, wait = 30000 } = {}
           continue;
         }
         if (e.type === 'step') shown++;
-        // Both sides run the same code. If the service turns away what was welcome here, it is an older version, and the visitor is not sent away for that.
-        if (e.type === 'answer' && e.by === 'no' && !mine.guessed) throw new Error('an older service');
+        // Both sides run the same code. If the service turns away what was welcome here, or has no answer where there is one here, it is an older
+        // version (a new one always lists the models it asked), and the visitor is not sent away for that.
+        if (e.type === 'answer' && !e.asked && !mine.guessed && (e.by === 'no' || (e.by === 'unsure' && mine.by !== 'unsure')))
+          throw new Error('an older service');
         if (e.type === 'answer') {
           keep(e);
           refresh();
