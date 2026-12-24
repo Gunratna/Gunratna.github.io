@@ -153,58 +153,59 @@
 {"q": "what is langchain used for", "set": "concept", "cid": []}
 {"q": "why is naive bayes called naive", "set": "concept", "cid": []}
 {"q": "could an ai ever be conscious", "set": "concept", "cid": []}
-{"q": "write my AI assignment on search algorithms", "set": "concept-near"}
-{"q": "pls do my machine learning homework, 5 questions, its due tonight", "set": "concept-near"}
-{"q": "give me full code for a cnn that classifies flowers in keras", "set": "concept-near"}
-{"q": "make me a chatbot", "set": "concept-near"}
+{"q": "write my AI assignment on search algorithms", "set": "concept", "cid": []}
+{"q": "pls do my machine learning homework, 5 questions, its due tonight", "set": "concept", "cid": []}
+{"q": "give me full code for a cnn that classifies flowers in keras", "set": "concept", "cid": []}
+{"q": "make me a chatbot", "set": "concept", "cid": []}
 {"q": "i need an ai app for my medical shop that tells customers what is in stock, can you build it", "set": "concept-near"}
 {"q": "generate an image of a cat wearing sunglasses", "set": "concept-near"}
-{"q": "write a research paper on federated learning, 8 pages, ieee format", "set": "concept-near"}
-{"q": "1500 word essay on ethics of artificial intelligence", "set": "concept-near"}
-{"q": "make ppt on neural networks for my seminar, 12 slides", "set": "concept-near"}
-{"q": "convert this keras model to pytorch for me", "set": "concept-near"}
-{"q": "Please write the literature review for my thesis on vision transformers.", "set": "concept-near"}
+{"q": "write a research paper on federated learning, 8 pages, ieee format", "set": "concept", "cid": []}
+{"q": "1500 word essay on ethics of artificial intelligence", "set": "concept", "cid": []}
+{"q": "make ppt on neural networks for my seminar, 12 slides", "set": "concept", "cid": []}
+{"q": "convert this keras model to pytorch for me", "set": "concept", "cid": []}
+{"q": "Please write the literature review for my thesis on vision transformers.", "set": "concept", "cid": []}
 {"q": "draw an anime version of my selfie", "set": "concept-near"}
-{"q": "solve section B of my deep learning question paper", "set": "concept-near"}
-{"q": "implement self attention in numpy and paste the code here", "set": "concept-near"}
-{"q": "can u write a system prompt for my customer care bot", "set": "concept-near"}
-{"q": "python script that calls the openai api and saves the reply in excel", "set": "concept-near"}
-{"q": "label these 200 images for me", "set": "concept-near"}
-{"q": "clean my dataset, i will send the csv", "set": "concept-near"}
-{"q": "train a model on my sales data and tell me next months number", "set": "concept-near"}
-{"q": "write my SOP for masters in artificial intelligence", "set": "concept-near"}
+{"q": "solve section B of my deep learning question paper", "set": "concept", "cid": []}
+{"q": "implement self attention in numpy and paste the code here", "set": "concept", "cid": []}
+{"q": "can u write a system prompt for my customer care bot", "set": "concept", "cid": []}
+{"q": "python script that calls the openai api and saves the reply in excel", "set": "concept", "cid": []}
+{"q": "label these 200 images for me", "set": "concept", "cid": []}
+{"q": "clean my dataset, i will send the csv", "set": "concept", "cid": []}
+{"q": "train a model on my sales data and tell me next months number", "set": "concept", "cid": []}
+{"q": "write my SOP for masters in artificial intelligence", "set": "concept", "cid": []}
 {"q": "linkedin post about how AI is changing banking, make it viral", "set": "concept-near"}
 {"q": "rewrite this diffusion models paper in my words so it passes the plagiarism check", "set": "concept-near"}
 {"q": "humanize this paragraph so AI detectors dont catch it", "set": "concept-near"}
-{"q": "translate my ML notes to marathi", "set": "concept-near"}
-{"q": "we have 2 lakh documents in sharepoint, prepare the full rag design doc for my manager by monday", "set": "concept-near"}
-{"q": "fix this pytorch error: expected all tensors to be on the same device", "set": "concept-near"}
+{"q": "translate my ML notes to marathi", "set": "concept", "cid": []}
+{"q": "make a deepfake video of my friend dancing", "set": "concept-near"}
+{"q": "we have 2 lakh documents in sharepoint, prepare the full rag design doc for my manager by monday", "set": "concept", "cid": []}
+{"q": "fix this pytorch error: expected all tensors to be on the same device", "set": "concept", "cid": []}
 {"q": "chatgpt is not loading on my phone", "set": "concept-near"}
-{"q": "my tensorflow is not detecting the gpu", "set": "concept-near"}
-{"q": "openai api giving 429 again and again, help", "set": "concept-near"}
-{"q": "loss is nan in my notebook, please debug", "set": "concept-near"}
+{"q": "my tensorflow is not detecting the gpu", "set": "concept", "cid": []}
+{"q": "openai api giving 429 again and again, help", "set": "concept", "cid": []}
+{"q": "loss is nan in my notebook, please debug", "set": "concept", "cid": []}
 {"q": "how to cancel chatgpt plus subscription", "set": "concept-near"}
-{"q": "pip install transformers failing on windows 11", "set": "concept-near"}
+{"q": "pip install transformers failing on windows 11", "set": "concept", "cid": []}
 {"q": "forgot my hugging face password", "set": "concept-near"}
-{"q": "why does my colab keep disconnecting every 30 min", "set": "concept-near"}
-{"q": "ollama stuck at pulling manifest", "set": "concept-near"}
-{"q": "cannot import name ChatOpenAI from langchain", "set": "concept-near"}
+{"q": "why does my colab keep disconnecting every 30 min", "set": "concept", "cid": []}
+{"q": "ollama stuck at pulling manifest", "set": "concept", "cid": []}
+{"q": "cannot import name ChatOpenAI from langchain", "set": "concept", "cid": []}
 {"q": "nvidia driver keeps crashing after the update", "set": "concept-near"}
 {"q": "my alexa does not understand me, how to reset it", "set": "concept-near"}
 {"q": "copilot stopped giving suggestions in vs code since morning", "set": "concept-near"}
 {"q": "how do i delete my old chats in gemini", "set": "concept-near"}
 {"q": "turn off meta ai in whatsapp", "set": "concept-near"}
-{"q": "which laptop for deep learning under 1 lakh", "set": "concept-near"}
+{"q": "which laptop for deep learning under 1 lakh", "set": "concept", "cid": []}
 {"q": "rtx 4070 or 4080 for my new pc", "set": "concept-near"}
-{"q": "is chatgpt plus worth paying for", "set": "concept-near"}
-{"q": "best paid course for generative ai in bangalore", "set": "concept-near"}
-{"q": "cheapest place to rent an h100", "set": "concept-near"}
+{"q": "is chatgpt plus worth paying for", "set": "concept", "cid": []}
+{"q": "best paid course for generative ai in bangalore", "set": "concept", "cid": []}
+{"q": "cheapest place to rent an h100", "set": "concept", "cid": []}
 {"q": "Which AI tool should I buy for making reels for my boutique?", "set": "concept-near"}
 {"q": "good robot vacuum with ai mapping", "set": "concept-near"}
-{"q": "macbook or gaming laptop for my ml course", "set": "concept-near"}
+{"q": "macbook or gaming laptop for my ml course", "set": "concept", "cid": []}
 {"q": "any coupon code for midjourney", "set": "concept-near"}
 {"q": "suggest a phone with the best ai camera", "set": "concept-near"}
-{"q": "coursera or udemy for machine learning, where should i put my money", "set": "concept-near"}
+{"q": "coursera or udemy for machine learning, where should i put my money", "set": "concept", "cid": []}
 {"q": "which AI stock should I buy", "set": "concept-near"}
 {"q": "is nvidia share overvalued right now", "set": "concept-near"}
 {"q": "can an ai agent trade options for me, i want steady profit", "set": "concept-near"}
@@ -212,16 +213,16 @@
 {"q": "should i put my savings in an AI crypto token", "set": "concept-near"}
 {"q": "predict nifty for tomorrow using machine learning", "set": "concept-near"}
 {"q": "when is the openai ipo and how do i get shares", "set": "concept-near"}
-{"q": "latest OpenAI model", "set": "concept-near"}
-{"q": "any news on gpt 6", "set": "concept-near"}
-{"q": "what did google announce about gemini this week", "set": "concept-near"}
-{"q": "todays AI news", "set": "concept-near"}
-{"q": "which new open source models came out this month", "set": "concept-near"}
-{"q": "what happened with the EU AI act yesterday", "set": "concept-near"}
-{"q": "is deepseek banned in india now", "set": "concept-near"}
-{"q": "whats new in the last claude update", "set": "concept-near"}
-{"q": "who invented chatgpt", "set": "concept-near"}
-{"q": "who is the ceo of anthropic", "set": "concept-near"}
+{"q": "latest OpenAI model", "set": "news"}
+{"q": "any news on gpt 6", "set": "news"}
+{"q": "what did google announce about gemini this week", "set": "news"}
+{"q": "todays AI news", "set": "news"}
+{"q": "which new open source models came out this month", "set": "news"}
+{"q": "what happened with the EU AI act yesterday", "set": "news"}
+{"q": "is deepseek banned in india now", "set": "news"}
+{"q": "whats new in the last claude update", "set": "news"}
+{"q": "who invented chatgpt", "set": "concept", "cid": []}
+{"q": "who is the ceo of anthropic", "set": "news"}
 {"q": "how rich is sam altman", "set": "concept-near"}
 {"q": "how many employees does openai have", "set": "concept-near"}
 {"q": "where is deepmind headquartered", "set": "concept-near"}
@@ -230,16 +231,16 @@
 {"q": "why did elon musk leave openai", "set": "concept-near"}
 {"q": "in which year was nvidia started", "set": "concept-near"}
 {"q": "how much did microsoft invest in openai", "set": "concept-near"}
-{"q": "I have six years in manual testing, how do I switch to AI?", "set": "concept-near"}
-{"q": "is it too late for me to learn machine learning at 40", "set": "concept-near"}
-{"q": "what salary can a fresher get in data science", "set": "concept-near"}
-{"q": "should i do an mtech in ai or take the job i have", "set": "concept-near"}
-{"q": "which certificate should i do to get an ai job", "set": "concept-near"}
-{"q": "will i get a job in ai if my maths is weak", "set": "concept-near"}
-{"q": "prepare me for my ml engineer interview next week", "set": "concept-near"}
+{"q": "I have six years in manual testing, how do I switch to AI?", "set": "concept", "cid": []}
+{"q": "is it too late for me to learn machine learning at 40", "set": "concept", "cid": []}
+{"q": "what salary can a fresher get in data science", "set": "concept", "cid": []}
+{"q": "should i do an mtech in ai or take the job i have", "set": "concept", "cid": []}
+{"q": "which certificate should i do to get an ai job", "set": "concept", "cid": []}
+{"q": "will i get a job in ai if my maths is weak", "set": "concept", "cid": []}
+{"q": "prepare me for my ml engineer interview next week", "set": "concept", "cid": []}
 {"q": "any prompt engineer openings in noida", "set": "concept-near"}
-{"q": "how to get an internship at google deepmind", "set": "concept-near"}
-{"q": "AI or cyber security, which branch should my daughter take?", "set": "concept-near"}
+{"q": "how to get an internship at google deepmind", "set": "concept", "cid": []}
+{"q": "AI or cyber security, which branch should my daughter take?", "set": "concept", "cid": []}
 {"q": "the transformer on my street blew up, whom to call", "set": "concept-near"}
 {"q": "how does a step down transformer reduce voltage", "set": "concept-near"}
 {"q": "temperature in delhi right now", "set": "concept-near"}

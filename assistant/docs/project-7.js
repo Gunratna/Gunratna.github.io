@@ -13,17 +13,17 @@ export const seventh = {
   line: 'Free AI models stop after a fixed amount each day. So this assistant asks itself six questions first, and most of the time it never needs a big model.',
   before: 'Every question goes to one big model, and the free amount is gone by the morning.',
   nowName: 'With six checks',
-  now: 'About two in three questions are settled before any big model is asked.',
+  now: 'About six in ten questions are settled before any big model is asked.',
   tags: ['Agentic routing', 'RAG', 'Guardrails', 'Evals'],
   skills: ['agents', 'rag'],
   big: [
-    '67 of 100',
+    '63 of 100',
     'questions need no big model',
-    'Counted on 1,200 test questions. A small model of its own reads them in the browser and finds an answer that is already written.',
+    'Counted on 1,194 test questions. A small model of its own reads them in the browser and finds an answer that is already written.',
   ],
   more: [
-    ['7', 'free models to choose from, and it learns which one does well'],
-    ['1,181 of 1,223', 'planted mistakes caught before anyone would see them'],
+    ['5', 'free models to choose from, and it learns which one does well'],
+    ['1,196 of 1,229', 'planted mistakes caught before anyone would see them'],
   ],
   flow: {
     traveller: 'How did you train the form reader?',
@@ -85,9 +85,9 @@ export const seventh = {
     ],
   },
   deep: [
-    'A quantized classifier in the browser (2 million parameters, 4 bits) reads each question in about a millisecond. A second small network weighs 21 signals for the gate.',
+    'A quantized classifier in the browser (2 million parameters, 4 bits) reads each question in about a millisecond. A second small network weighs 26 signals for the gate.',
     'Answers about AI use RAG on 1,227 openly licensed passages, with word and meaning search joined by reciprocal rank fusion: 55 of 60 test questions have a right passage in the top three.',
-    'The rest goes to one of seven free models, chosen by Thompson sampling under a daily budget. A grounding check in plain code reads every answer. An MCP server opens the same knowledge to other assistants.',
+    'The rest goes to one of five free models, chosen by Thompson sampling under a daily budget. A grounding check in plain code reads every answer. An MCP server opens the same knowledge to other assistants.',
   ],
   choices: [
     [

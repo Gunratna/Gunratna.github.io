@@ -5,6 +5,7 @@ import { DurableObject } from 'cloudflare:workers';
 import { Day } from '../../engine/budget.js';
 import { Gateway } from '../../engine/models.js';
 import { Memory } from '../../engine/memory.js';
+import { JOBS, TOGETHER, SORTS, SHARE, LEAVE, guess, unitOf, trialReport } from './trial.js';
 
 const LAST = 60; // journeys kept for the live view
 
@@ -108,6 +109,42 @@ export class Today extends DurableObject {
       remembered: this.memory.entries.size,
       nightly: this.nightly,
     };
+  }
+
+  // The trial of the models (trial.js): the next few jobs, as long as today has room for them.
+  trialNext() {
+    const today = this.day.roll().id,
+      kv = this.ctx.storage.kv,
+      done = new Set([...kv.list({ prefix: 'trial:' })].map(([name]) => name.slice(6)));
+    const used = kv.get('trial-day')?.id === today ? kv.get('trial-day') : { id: today, neurons: 0, calls: 0 },
+      left = this.day.state(),
+      next = [];
+    for (const job of JOBS) {
+      if (next.length === (next[0]?.sort ? SORTS : TOGETHER) || (next[0]?.sort && !job.sort)) break;
+      const unit = unitOf(job),
+        cost = guess(job);
+      if (done.has(job.key) || used[unit] + cost > SHARE[unit] || left[unit].left - cost < LEAVE[unit]) continue;
+      used[unit] += cost;
+      left[unit].left -= cost;
+      next.push(job);
+    }
+    return next;
+  }
+  trialDone(job, result) {
+    const unit = unitOf(job),
+      today = this.day.roll().id,
+      kv = this.ctx.storage.kv,
+      used = kv.get('trial-day')?.id === today ? kv.get('trial-day') : { id: today, neurons: 0, calls: 0 };
+    used[unit] += result.spent;
+    this.#keep('trial-day', used);
+    this.day.spent[unit] += result.spent;
+    this.#saveDay();
+    this.#keep(`trial:${job.key}`, result);
+  }
+  trialView(ask = '') {
+    const kv = this.ctx.storage.kv,
+      rows = Object.fromEntries([...kv.list({ prefix: 'trial:' })].map(([name, value]) => [name.slice(6), value]));
+    return trialReport(rows, kv.get('trial-day') || null, new URLSearchParams(ask));
   }
 
   // Every night: old answers go, and the result of the night's test is kept so the page can show it.

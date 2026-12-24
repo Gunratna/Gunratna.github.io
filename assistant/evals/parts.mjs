@@ -15,8 +15,8 @@ let good = [0, 0],
 for (let run = 0; run < 200; run++) {
   const g = new Gateway({ random: rnd }),
     day = new Day({ now: () => 12e5 });
-  for (const x of SOURCES.filter(x => !x.off)) g.connect({ id: x.id, call() {} });
-  const truth = Object.fromEntries(SOURCES.map(x => [x.id, g.quality(x.id, 'explain')])),
+  for (const x of SOURCES.filter(x => !x.off && !x.only)) g.connect({ id: x.id, call() {} });
+  const truth = Object.fromEntries(SOURCES.filter(x => !x.only).map(x => [x.id, g.quality(x.id, 'explain')])),
     first = {};
   const step = () => {
     const p = g.pick('explain', 0.5, day);

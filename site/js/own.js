@@ -1,5 +1,5 @@
 // Gunratna's own project: the assistant that answers on this site. It is not work at CAMS, so it stands apart from the six,
-// and it is shown only while the assistant itself is here (<html data-ai>). Every number is from its 1,200 test questions.
+// and it is shown only while the assistant itself is here (<html data-ai>). Every number is from its own test questions.
 import { projects, byId } from '../core/js/content.js';
 import { projectIcon, stepIcon } from '../core/js/icons.js';
 import { el, calm } from '../core/js/util.js';
@@ -7,11 +7,11 @@ import { el, calm } from '../core/js/util.js';
 export const OWN = {
   id: 'assistant', no: 7, own: true, name: 'The AI that thinks before it spends', type: 'AI routing', job: 'Answers questions with only as much AI as each one needs', short: 'Portfolio assistant', hue: 'green',
   line: 'Free AI models stop after a fixed amount each day. So this assistant asks itself six questions first, and most of the time it never needs a big model.',
-  before: 'Every question goes to one big model, and the free amount is gone by the morning.', nowName: 'With six checks', now: 'About two in three questions are settled before any big model is asked.',
+  before: 'Every question goes to one big model, and the free amount is gone by the morning.', nowName: 'With six checks', now: 'About six in ten questions are settled before any big model is asked.',
   tags: ['Agentic routing', 'RAG', 'Guardrails', 'Evals'], skills: ['agents', 'rag'],
-  status: 'Live since December 2026. The results come from 1,200 test questions, with pretend models in place of the real ones.',
-  big: ['67%', 'of questions need no big model', 'Counted on 1,200 test questions. A small model of its own reads each one in the browser and finds an answer that is already written.'],
-  more: [['1,181 of 1,223', 'planted mistakes were caught before anyone would see them'], ['9 of 141', 'unrelated questions got past the first check'], ['47 of 216', 'questions that only sound related still get in. That is its weakest spot']],
+  status: 'Live since December 2026. The results come from 1,707 test questions, with pretend models in place of the real ones.',
+  big: ['63%', 'of questions need no big model', 'Counted on 1,194 test questions. A small model of its own reads each one in the browser and finds an answer that is already written.'],
+  more: [['176 of 190', 'new practical questions about AI are let in. The first version managed 79'], ['1,196 of 1,229', 'planted mistakes were caught before anyone would see them'], ['41 of 138', 'questions that only sound related still get in. That is its weakest spot']],
   proof: 'One dot for each of 100 questions. The bright ones needed no big model.',
   flow: { traveller: 'How did you train the form reader?', steps: [
     { id: 'gate', name: 'Gate', kind: 'ai', say: 'Is it about my work or AI? Anything else stops here.', item: 'Yes, the form reader', term: 'Guardrails', def: 'Checks that stop an AI from doing something it should not.' },
@@ -21,7 +21,7 @@ export const OWN = {
     { id: 'router', name: 'Router', kind: 'rule', say: 'Picks the free model that does best on this kind of question.', item: 'Not needed', term: 'Model routing', def: 'Choosing one of several AI models for each question, by quality, price and health.' },
     { id: 'facts', name: 'Fact check', kind: 'rule', say: 'Compares every number and name with the facts, and drops what does not match.', item: 'Not needed', term: 'Grounding check', def: 'Every sentence has to rest on a fact that is really there.' },
   ] },
-  deep: ['A quantized classifier in the browser (2 million parameters, 4 bits) reads each question in about a millisecond. A second small network weighs 21 signals for the gate.', 'Answers about AI use RAG on 1,227 openly licensed passages, with word and meaning search joined by reciprocal rank fusion: 55 of 60 test questions have a right passage in the top three.', 'The rest is meant for one of seven free models, chosen by Thompson sampling under a daily budget. A grounding check in plain code reads every answer. An MCP server can open the same knowledge to other assistants.'],
+  deep: ['A quantized classifier in the browser (2 million parameters, 4 bits) reads each question in about a millisecond. A second small network weighs 26 signals for the gate, and a light language model sorts what is still unclear.', 'Answers about AI use RAG on 1,227 openly licensed passages, with word and meaning search joined by reciprocal rank fusion: 55 of 60 test questions have a right passage in the top three.', 'The rest is meant for one of five free models, chosen by Thompson sampling under a daily budget. A grounding check in plain code reads every answer. An MCP server can open the same knowledge to other assistants.'],
   choices: [['The cheapest check first', 'Each question stops at the first check that can settle it. A bigger model has to be worth it.'], ['A strict memory', 'It would rather miss a repeated question than give somebody the answer to a different one.'], ['Plain code checks the AI', 'A second AI could make the same mistake. Comparing a number with the facts can’t.']],
 };
 const HERE = document.documentElement.hasAttribute('data-ai');

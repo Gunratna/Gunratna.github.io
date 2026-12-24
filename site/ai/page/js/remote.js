@@ -7,8 +7,9 @@ export function withService(engine, { url, turnstile = null, wait = 30000 } = {}
   let pass = null,
     view = null,
     talk = [];
+  // A guess settles nothing: the service has a model that sorts what the small one is not sure about.
   const settledHere = (steps, a) =>
-    ['no', 'care', 'chat', 'joined'].includes(a.by) || (a.by === 'written' && a.at === 'written');
+    !a.guessed && (['no', 'care', 'chat', 'joined'].includes(a.by) || (a.by === 'written' && a.at === 'written'));
   const call = (path, body, signal) =>
     fetch(base + path, {
       method: 'POST',
@@ -67,14 +68,22 @@ export function withService(engine, { url, turnstile = null, wait = 30000 } = {}
       yield* here;
       return;
     }
-    yield here[0]; // what the small model saw, at once, while the service is on its way
+    // what the small model saw, at once, while the service is on its way
+    yield mine.guessed
+      ? { ...here[0], state: 'pass', say: 'Not sure, so a language model sorts it', why: 'The small model is not sure enough to decide alone.' }
+      : here[0];
     const stop = new AbortController(),
       timer = setTimeout(() => stop.abort(), wait);
     let shown = 1;
     try {
       for await (const e of fromService(q, stop.signal)) {
-        if (e.type === 'step' && e.id === 'gate') continue;
+        if (e.type === 'step' && e.id === 'gate') {
+          if (mine.guessed) yield { ...e, again: true };
+          continue;
+        }
         if (e.type === 'step') shown++;
+        // Both sides run the same code. If the service turns away what was welcome here, it is an older version, and the visitor is not sent away for that.
+        if (e.type === 'answer' && e.by === 'no' && !mine.guessed) throw new Error('an older service');
         if (e.type === 'answer') {
           keep(e);
           refresh();
@@ -85,6 +94,7 @@ export function withService(engine, { url, turnstile = null, wait = 30000 } = {}
       throw new Error('no answer came');
     } catch {
       keep(mine);
+      if (mine.guessed) yield { ...here[0], again: true };
       for (const e of here.slice(shown))
         yield e.type === 'answer'
           ? {

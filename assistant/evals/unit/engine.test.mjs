@@ -181,34 +181,36 @@ test('models: real rates give the expected cost', () => {
   const c = i => +cost(SOURCES.find(s => s.id === i)).toFixed(1);
   assert.deepEqual([c('small'), c('medium'), c('large')], [3.1, 12.2, 37.7]);
 });
-test('models: small for a plain fact, heavier for a comparison, lighter again when little is left', () => {
+test('models: a light one for a plain fact, heavier for a comparison, lighter again when little is left', () => {
   const now = clock(),
     g = gate(now),
     d = new Day({ now });
-  assert.equal(g.pick('fact', 0.3, d).source.size, 'small');
-  assert.notEqual(g.pick('compare', 0.3, d).source.size, 'small');
-  d.settle(d.reserve('neurons', 9930).id, 9930);
+  const light = SOURCES.filter(s => s.pay === 'neurons' && !s.off && !s.only).sort((a, b) => cost(a) - cost(b))[0].id;
+  assert.equal(g.pick('fact', 0.3, d).source.id, light);
+  for (let i = 0; i < 15; i++) g.mark(light, 'compare', i % 2 > 0); // weak at comparisons, as light ones are
+  assert.notEqual(g.pick('compare', 0.3, d).source.id, light);
+  d.settle(d.reserve('neurons', 9900).id, 9900);
   d.settle(d.reserve('calls', 1).id);
   for (let i = 0; i < 49; i++) d.settle(d.reserve('calls', 1).id);
-  assert.equal(g.pick('compare', 0.3, d).source?.size ?? 'none', 'small');
+  assert.equal(g.pick('fact', 0.3, d).source?.id ?? 'none', light);
 });
 test('models: a source that keeps failing is rested, tried again later, and cleared by one good answer', () => {
   const now = clock(),
     g = gate(now),
-    s = SOURCES.find(x => x.id === 'small');
-  g.failed('small');
+    s = SOURCES.find(x => x.id === 'medium');
+  g.failed('medium');
   assert.equal(g.state(s), 'ready');
-  g.failed('small');
+  g.failed('medium');
   assert.equal(g.state(s), 'resting');
-  assert.notEqual(g.pick('fact', 0.2, new Day({ now })).source.id, 'small');
+  assert.notEqual(g.pick('fact', 0.2, new Day({ now })).source.id, 'medium');
   now.add(61e3);
   assert.equal(g.state(s), 'ready');
-  g.failed('small');
+  g.failed('medium');
   now.add(61e3);
   assert.equal(g.state(s), 'resting', 'the second rest is longer');
   now.add(36e5);
-  g.worked('small', 1);
-  g.failed('small');
+  g.worked('medium', 1);
+  g.failed('medium');
   assert.equal(g.state(s), 'ready');
   g.failed('particle', { until: now() + 9e6 });
   now.add(8e6);
@@ -216,12 +218,12 @@ test('models: a source that keeps failing is rested, tried again later, and clea
 });
 test('models: marks move the choice, and old marks fade', () => {
   const g = gate(clock()),
-    before = g.quality('small', 'fact');
-  for (let i = 0; i < 40; i++) g.mark('small', 'fact', false);
-  const low = g.quality('small', 'fact');
+    before = g.quality('medium', 'fact');
+  for (let i = 0; i < 40; i++) g.mark('medium', 'fact', false);
+  const low = g.quality('medium', 'fact');
   assert.ok(low < before - 0.2);
-  for (let i = 0; i < 80; i++) g.mark('small', 'fact', true);
-  assert.ok(g.quality('small', 'fact') > 0.8);
+  for (let i = 0; i < 80; i++) g.mark('medium', 'fact', true);
+  assert.ok(g.quality('medium', 'fact') > 0.8);
 });
 test('models: exploring mostly agrees with the best one, but not always', () => {
   let s = 5;
@@ -363,7 +365,7 @@ test('engine: the journey has six steps and stops where it should', async () => 
     ['What salary do you expect?', 'no', 'gate'],
     ['Have you used Pinecone?', 'written', 'written'],
     ['what is the bill reader built with and how fast is it', 'joined', 'written'],
-    ['what did the zorblax do', 'no', 'worth'],
+    ['what did the zorblax do', 'unsure', 'worth'],
     ['', 'chat', 'gate'],
   ]) {
     const a = await ask(e, q);
@@ -426,15 +428,15 @@ test('engine: made-up answers and broken models never reach the visitor', async 
   const broken = makeEngine({
       brain: stub,
       explore: false,
-      callModel: async () => {
-        n++;
+      callModel: async s => {
+        if (!s.only) n++;
         throw new Error('503');
       },
     }),
     b = await ask(broken, q);
   assert.equal(n, 2, 'one second try, no more');
   assert.ok(b.text.length > 40);
-  assert.ok(b.note);
+  assert.deepEqual(b.asked.map(x => x.why), ['it did not answer', 'it did not answer']);
   const slow = makeEngine({ brain: stub, explore: false, slow: 30, callModel: () => new Promise(() => {}) }),
     c = await ask(slow, q);
   assert.ok(c.text.length > 40);
@@ -531,7 +533,7 @@ test('ideas: a sentence that rests on no note, or gets a number wrong, is thrown
   assert.equal(r.by, 'written');
   assert.ok(!/soup/.test(r.text));
   const q = await ask(
-    mk(async () => reply([{ say: 'Attention looks at words.', facts: ['email-how.1'] }])),
+    mk(async () => reply([{ say: 'I built attention for our clients.', facts: ['general'] }])),
     'What is attention?',
   );
   assert.equal(q.by, 'written');
@@ -594,4 +596,115 @@ test('care: somebody in distress gets a kind answer and a phone number, and ques
     for await (const e of E.ask(q)) a = e;
     assert.notEqual(a.by, 'care', q);
   }
+});
+
+// ---- practical questions about AI, sorting, general knowledge, and what the visitor is told
+const words = (say, ...facts) => ({ say, facts });
+test('practical: how to do something in AI is welcome, may use general knowledge, and the answer says so', async () => {
+  let seen;
+  const r = await ask(
+    mk(async (s, m) => {
+      if (s.only) return { text: 'AI' };
+      seen = m;
+      return reply([
+        words('Collect images that look like the ones you will meet later, and write down the right answer for each.', 'general'),
+        words('Then freeze most of the model and train a small adapter on your examples.', 'general'),
+      ]);
+    }),
+    'How can I fine-tune Florence for some use case?',
+  );
+  assert.equal(r.by, 'model');
+  assert.equal(r.general, true);
+  assert.match(r.note, /general AI knowledge/i);
+  assert.match(r.used?.label || '', /handwriting/i, 'and a way to the project that did it');
+  assert.match(JSON.stringify(seen), /practical help/);
+});
+test('practical: general knowledge brings no number of its own, no address and no first person', () => {
+  const given = new Set(['c.lora.1', 'general']),
+    s = (say, facts = ['general'], more = {}) => checkSentence(words(say, ...facts), given, { ai: true, ...more });
+  assert.ok(s('Start with a small learning rate and stop when the validation loss rises.').ok);
+  assert.ok(s('Florence-2 and YOLOv8 are both small enough for one graphics card.').ok, 'names with digits are names');
+  assert.equal(s('You need 500 images for good results.').rule, 'number');
+  assert.ok(s('With 500 images you should start from a pretrained model.', ['general'], { asked: ['500'] }).ok, 'the visitor said it');
+  assert.equal(s('Read more at https://example.com first.').rule, 'form');
+  assert.equal(s('I would use LoRA for that.').rule, 'first person');
+  assert.ok(s('Freeze the lower layers when the data is small.', ['c.lora.1']).ok, 'far from its note, so it counts as general');
+});
+test('check: every dropped sentence names the rule that dropped it, and the trace keeps the rule and no text', async () => {
+  const e = makeEngine({
+      brain: stub,
+      explore: false,
+      callModel: async s => (s.only ? { text: 'AI' } : reply([words('Attention was invented for 97 kinds of soup.', 'c.attention.1')])),
+    }),
+    r = await ask(e, 'What is attention?');
+  assert.deepEqual(
+    r.asked.map(a => [a.used, a.rule]),
+    [
+      [false, 'number'],
+      [false, 'number'],
+    ],
+  );
+  assert.deepEqual(r.trace.rules, ['number', 'number']);
+  assert.ok(!/soup/.test(JSON.stringify(e.day())));
+});
+test('second try: another model is asked once, and told what was wrong with the first answer', async () => {
+  const seen = [],
+    r = await ask(
+      mk(async (s, m) => {
+        if (s.only) return { text: 'AI' };
+        seen.push([s.id, m.at(-1).content]);
+        return seen.length === 1 ? reply([words('It has 97 heads.', 'general')]) : reply([words('It lets every word look at the others.', 'general')]);
+      }),
+      'What is attention?',
+    );
+  assert.equal(r.by, 'model');
+  assert.equal(seen.length, 2);
+  assert.notEqual(seen[0][0], seen[1][0]);
+  assert.match(seen[1][1], /could not be used: the number 97/);
+});
+test('sorting: an unsure question costs one word from a light model, and only once', async () => {
+  let n = 0;
+  const q = 'what did the zorblax do',
+    say = word =>
+      makeEngine({
+        brain: stub,
+        explore: false,
+        callModel: async s => {
+          if (s.only) n++;
+          return s.only ? { text: word, tokensIn: 300, tokensOut: 2 } : reply([]);
+        },
+      });
+  const e = say('OTHER'),
+    a = await ask(e, q);
+  assert.equal(a.by, 'no');
+  assert.equal(a.at, 'gate');
+  assert.equal(a.trace.sorted, 'OTHER');
+  assert.ok(a.neurons > 0 && a.neurons < 1);
+  await ask(e, q);
+  assert.equal(n, 1);
+  assert.equal((await ask(say('NEWS'), q)).trace.kind, 'news');
+  assert.equal((await ask(say('hmm'), q)).guessed, true);
+  assert.equal((await ask(mk(null), q)).guessed, true);
+});
+test('any idea: when the choice is left open, one is picked and named', async () => {
+  for (const q of ['Explain any concept to a 10 year old', 'teach me something about AI', 'explain a random AI concept']) {
+    const r = await ask(mk(null), q);
+    assert.equal(r.general, true, q);
+    assert.match(gateOf(r).why, /left open/, q);
+  }
+  assert.doesNotMatch(gateOf(await ask(mk(null), 'explain any project you did')).why, /left open/);
+});
+test('news: it says that it has no live news', async () => {
+  const r = await ask(mk(null), 'what is the latest news about AI models today');
+  assert.equal(r.trace.kind, 'news');
+  assert.match(r.text, /can’t look anything up/);
+});
+test('the line under an answer says what happened', async () => {
+  const { costLine } = await import('../../page/js/assistant.js').catch(() => ({}));
+  if (!costLine) return; // the page needs a browser for some of its parts
+  const r = await ask(mk(async s => (s.only ? { text: 'AI' } : reply([words('It has 97 heads.', 'general')]))), 'What is attention?'),
+    [a, b] = costLine(r);
+  assert.match(a, /asked, but no answer was good enough/);
+  assert.match(b, /the number 97 is in no note/);
+  assert.match(costLine(await ask(mk(null), 'How does the email sorter work?'))[0], /No AI model was needed/);
 });

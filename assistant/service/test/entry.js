@@ -2,6 +2,7 @@
 import worker, { Today } from '../src/worker.js';
 export { Today };
 const say = (messages, how) => {
+  if (/^You sort questions/.test(messages[0].content)) return 'AI';
   const facts = [...messages.at(-1).content.matchAll(/^\[([^\]]+)\] [^:]+: (.+)$/gm)];
   if (how === 'lie')
     return JSON.stringify({
@@ -44,5 +45,5 @@ export default {
       },
       ctx,
     ),
-  scheduled: (event, env, ctx) => worker.scheduled(event, env, ctx),
+  scheduled: (event, env, ctx) => worker.scheduled(event, { ...env, AI: AI() }, ctx),
 };

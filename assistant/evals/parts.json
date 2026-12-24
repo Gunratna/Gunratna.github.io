@@ -1,9 +1,9 @@
 {
  "router": {
-  "questionsUntilItLeft": 61,
-  "tenth": 38,
-  "ninetieth": 100,
-  "goodInNext100": 74,
+  "questionsUntilItLeft": 88,
+  "tenth": 58,
+  "ninetieth": 136,
+  "goodInNext100": 73,
   "goodIfFixed": 40,
   "runs": 200,
   "note": "simulated: the quality of each model is a guess until real answers come in"
@@ -18,23 +18,23 @@
    118
   ],
   "toolCaught": [
-   477,
-   491
+   491,
+   502
   ],
   "praiseCaught": [
-   109,
-   123
+   96,
+   107
   ],
   "companyCaught": [
-   477,
-   491
+   491,
+   502
   ]
  },
  "speed": {
-  "readMs": 1.34,
-  "searchMs": 0.99,
-  "numbers": 2017160,
-  "bytes": 1505884,
+  "readMs": 1.87,
+  "searchMs": 1.17,
+  "numbers": 2122014,
+  "bytes": 1578064,
   "passages": 1227,
   "on": "one laptop-sized cloud computer"
  },
@@ -51,7 +51,7 @@
    "asked": 1485,
    "fair": 1207,
    "answered": 1207,
-   "neurons": 2462,
+   "neurons": 3129,
    "usedUpAtMinute": null
   }
  }

@@ -81,3 +81,26 @@ test('the check for bots never answers: the visitor still gets the best the brow
     globalThis.fetch = old;
   }
 });
+test('a question the small model is not sure about is passed on, sorted there, and the gate says who decided', async () => {
+  const E = withService(await createEngine({}), { url });
+  sent = [];
+  const { events, answer } = await ask(E, 'how to get an internship at google deepmind');
+  const gates = events.filter(e => e.type === 'step' && e.id === 'gate');
+  assert.equal(gates.length, 2);
+  assert.match(gates[0].say, /Not sure/);
+  assert.match(gates[1].why, /Granite/);
+  assert.equal(answer.sorted, 'Granite 4.0 Micro');
+  assert.ok(sent.length > 0);
+});
+test('an older service that turns away what is welcome now does not send the visitor away', async () => {
+  const E = withService(await createEngine({}), { url: 'http://old.example' }),
+    was = globalThis.fetch;
+  globalThis.fetch = async (u, o) =>
+    String(u).startsWith('http://old.example')
+      ? new Response(`data: ${JSON.stringify({ type: 'answer', by: 'no', at: 'gate', text: 'No.', title: 'No' })}\n\n`)
+      : was(u, o);
+  const { answer } = await ask(E, 'What is overfitting?');
+  globalThis.fetch = was;
+  assert.equal(answer.by, 'written');
+  assert.equal(answer.general, true);
+});

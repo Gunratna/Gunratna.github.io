@@ -11,10 +11,10 @@ You need a computer with a browser. Nothing here asks for a card. Keys go into C
 1. Open an account at cloudflare.com and confirm the email.
 2. In the dashboard go to **Workers & Pages**, then **Create application**, then **GitHub**. Sign in to GitHub when it asks and choose the repository `Gunratna.github.io`.
 3. Change the name to `portfolio-assistant`. It has to be the same as in `wrangler.jsonc`. Set **Root directory** to `assistant/service`. Leave the build command empty and the deploy command at `npx wrangler deploy`.
-4. Press **Save and Deploy**. When it is done, the page shows an address like `https://portfolio-assistant.NAME.workers.dev`. Cloudflare's own four models work from this moment.
+4. Press **Save and Deploy**. When it is done, the page shows an address like `https://portfolio-assistant.NAME.workers.dev`. Cloudflare's own models work from this moment.
 5. In the Worker open **Settings**, **Build**, **Build watch paths** and set the include path to `assistant/*`. Then a change to the website alone does not deploy the service again.
 
-From then on the address can be reached by anyone who knows it, with the limits below. This import has not been tried on Cloudflare itself yet. If the build stops, its log says why, and the terminal way below does the same.
+From then on the address can be reached by anyone who knows it, with the limits below. If a later change on GitHub does not show up, look in **Settings**, **Build**: the repository has to be connected there. The terminal way below does the same without GitHub.
 
 **2. OpenRouter (three more free models, 50 calls a day)**
 
@@ -55,6 +55,7 @@ It says which models can be reached and asks two questions. One should be answer
 | `GET /today` | What is left of the day, which models are connected, the last journeys without any words of the questions |
 | `/mcp` | The door for other assistants, with four read-only tools |
 | every night at 2:00 in India | It asks itself a few test questions and keeps the score |
+| `GET /trial` | For now: how the free models do in a test, 5 answers a minute, inside the day's free allowance |
 
 To try the door from an assistant that speaks MCP, add a remote server with the address `https://portfolio-assistant.NAME.workers.dev/mcp`.
 
@@ -68,4 +69,4 @@ To try the door from an assistant that speaks MCP, add a remote server with the 
 
 ## Checked, and not checked
 
-`npm test` runs 14 tests in Cloudflare's local runtime, with pretend models. Not checked yet: the real models, the real network, and whether every request stays inside the free plan's 10 milliseconds of computing time. Look at that in the Worker's **Metrics** on the first day.
+`npm test` runs 18 tests in Cloudflare's local runtime, with pretend models. The service is live since 24 December 2026. Not checked yet: whether every request stays inside the free plan's 10 milliseconds of computing time. Look at that in the Worker's **Metrics** on the first day.

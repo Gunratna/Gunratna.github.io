@@ -66,7 +66,7 @@ export const workersAI =
           reasoning: { effort: 'low' },
           stream: true,
         }
-      : { messages, max_tokens: source.extra ? maxTokens * 2 : maxTokens, temperature: 0.2, stream: true };
+      : { messages, max_tokens: source.extra ? maxTokens * 2 : maxTokens, temperature: 0.2, stream: true, ...source.send };
     let body;
     try {
       body = await env.AI.run(source.model, input, { signal });
@@ -90,6 +90,7 @@ export const openRouter =
         temperature: 0.2,
         stream: true,
         usage: { include: true },
+        ...source.send,
         provider: { data_collection: 'deny' }, // only a host that does not keep or train on what visitors ask
       }),
     });

@@ -13,6 +13,7 @@ import { SharedDay, SharedMemory, WatchedGateway } from './shared.js';
 import { givePass, hasPass } from './pass.js';
 import { mcp } from './mcp.js';
 import { nightly } from './nightly.js';
+import { trial } from './trial.js';
 export { Today } from './today.js';
 
 // Read once, when Cloudflare starts a copy of this service, and then shared by every request that copy answers.
@@ -140,11 +141,16 @@ export default {
         { ...(await today(env).view()), connected: connected(env), pass: !!env.TURNSTILE_SECRET },
         { headers: { ...headers, 'Cache-Control': 'public, max-age=20' } },
       );
+    if (route === 'GET /trial') return Response.json(await today(env).trialView(new URL(request.url).search), { headers });
     if (route === 'GET /')
-      return new Response('The service behind the assistant on gunratna.github.io. MCP clients: use /mcp. Version 2.');
+      return new Response('The service behind the assistant on gunratna.github.io. MCP clients: use /mcp. Version 3.');
     return new Response('Nothing here', { status: 404, headers });
   },
   async scheduled(event, env, ctx) {
+    if (event.cron === '* * * * *') {
+      ctx.waitUntil(trial(env, today(env), id => shelfFile.items.find(x => x[0] === id)[3]));
+      return;
+    }
     ctx.waitUntil(nightly(event.scheduledTime, answer).then(result => today(env).night(result)));
   },
 };
