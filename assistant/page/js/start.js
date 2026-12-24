@@ -15,7 +15,8 @@ export async function start({ at = '../../engine/', ...options } = {}) {
 
 // Cloudflare's check that a person is there. It is fetched only when a question first needs the service, and it stays out of sight unless it has to ask something.
 let widget = null,
-  waiting = null;
+  waiting = null,
+  box = null;
 async function token() {
   if (!window.turnstile)
     await new Promise((yes, no) => {
@@ -26,14 +27,19 @@ async function token() {
       document.head.append(s);
     });
   return new Promise((yes, no) => {
-    waiting = { yes, no };
+    const end = f => v => {
+      box.hidden = true;
+      f(v);
+    };
+    waiting = { yes: end(yes), no: end(no) };
     if (widget !== null) {
+      box.hidden = false;
       window.turnstile.reset(widget);
       window.turnstile.execute(widget);
       return;
     }
-    const box = document.createElement('div');
-    box.style.cssText = 'position:fixed;right:16px;bottom:16px;z-index:50';
+    box = document.createElement('div');
+    box.style.cssText = 'position:fixed;right:16px;bottom:calc(96px + env(safe-area-inset-bottom));z-index:50'; // above the menu on a phone
     document.body.append(box);
     widget = window.turnstile.render(box, {
       sitekey: TURNSTILE,
