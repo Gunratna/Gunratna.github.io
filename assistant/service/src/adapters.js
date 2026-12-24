@@ -90,6 +90,7 @@ export const openRouter =
         temperature: 0.2,
         stream: true,
         usage: { include: true },
+        provider: { data_collection: 'deny' }, // only a host that does not keep or train on what visitors ask
       }),
     });
     if (!response.ok) {

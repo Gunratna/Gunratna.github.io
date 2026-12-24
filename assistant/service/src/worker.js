@@ -141,7 +141,7 @@ export default {
         { headers: { ...headers, 'Cache-Control': 'public, max-age=20' } },
       );
     if (route === 'GET /')
-      return new Response('The service behind the assistant on gunratna.github.io. MCP clients: use /mcp.');
+      return new Response('The service behind the assistant on gunratna.github.io. MCP clients: use /mcp. Version 2.');
     return new Response('Nothing here', { status: 404, headers });
   },
   async scheduled(event, env, ctx) {

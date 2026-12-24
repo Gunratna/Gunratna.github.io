@@ -9,7 +9,7 @@ export const OWN = {
   line: 'Free AI models stop after a fixed amount each day. So this assistant asks itself six questions first, and most of the time it never needs a big model.',
   before: 'Every question goes to one big model, and the free amount is gone by the morning.', nowName: 'With six checks', now: 'About two in three questions are settled before any big model is asked.',
   tags: ['Agentic routing', 'RAG', 'Guardrails', 'Evals'], skills: ['agents', 'rag'],
-  status: 'No outside model is connected yet. The results come from 1,200 test questions, with pretend models in place of the real ones.',
+  status: 'Live since December 2026. The results come from 1,200 test questions, with pretend models in place of the real ones.',
   big: ['67%', 'of questions need no big model', 'Counted on 1,200 test questions. A small model of its own reads each one in the browser and finds an answer that is already written.'],
   more: [['1,181 of 1,223', 'planted mistakes were caught before anyone would see them'], ['9 of 141', 'unrelated questions got past the first check'], ['47 of 216', 'questions that only sound related still get in. That is its weakest spot']],
   proof: 'One dot for each of 100 questions. The bright ones needed no big model.',
