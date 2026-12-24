@@ -708,3 +708,9 @@ test('the line under an answer says what happened', async () => {
   assert.match(b, /the number 97 is in no note/);
   assert.match(costLine(await ask(mk(null), 'How does the email sorter work?'))[0], /No AI model was needed/);
 });
+test('practical, without a model: the note gives its advice and not only what the word means', async () => {
+  const r = await ask(mk(null), 'how to do fine-tuning');
+  assert.equal(r.by, 'written');
+  assert.match(r.text, /needs examples of the job/);
+  assert.match((await ask(mk(null), 'What is fine-tuning?')).text, /trained cook/);
+});

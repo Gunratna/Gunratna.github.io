@@ -1,5 +1,5 @@
 {
- "made": "2026-12-24T14:52:33.009Z",
+ "made": "2026-12-24T15:00:07.848Z",
  "version": "e6ef55f9.005dcbf5",
  "brain": "trained",
  "questions": 1194,
@@ -209,8 +209,8 @@
   "everyQuestionToTheLarge": 45046
  },
  "speed": {
-  "median": 4.6,
-  "p95": 16.1,
+  "median": 4.7,
+  "p95": 16.7,
   "unit": "ms, without a model"
  },
  "range": {

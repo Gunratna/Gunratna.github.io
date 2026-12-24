@@ -33,6 +33,8 @@ const short = t => {
   }
   return o;
 };
+const ADVICE =
+  /\b(use|uses?ful when|try|needs?|should|sensible|check|start|choose|suits?|helps?|best|better|avoid|depends|good for|common(ly)?|reduces?|prevents?|lower|higher|too (many|much|few|little|high|low|large|small))\b/i;
 const SAY = {
   off: {
     title: 'Not something I answer here',
@@ -968,7 +970,9 @@ export function makeEngine({
       const noteText = () =>
         L.map(x => {
           const n = conceptById[x.id].notes,
-            t = ((deep && n[1]) || n[0]).text;
+            // somebody who wants to do it gets what our notes advise, after one sentence on what it is
+            tips = practical ? n.slice(2).filter(f => ADVICE.test(f.text)).slice(0, 3) : [],
+            t = tips.length > 1 ? [n[0].text.match(/^.+?[.!?](?= |$)/)[0], ...tips.map(f => f.text)].join(' ') : ((deep && n[1]) || n[0]).text;
           const short = x.name.match(/\((\w+)\)$/)?.[1] || x.name;
           return L.length > 1 && !t.slice(0, 60).toLowerCase().includes(short.toLowerCase()) ? `${short}: ${t}` : t;
         }).join('\n\n');
