@@ -88,7 +88,7 @@ export async function trial(env, shared, library) {
   return jobs.length;
 }
 
-// The result so far, in numbers. With ?sort, ?rerank or ?q=7 it gives the words themselves, so that a person can read and judge them.
+// The result so far, in numbers. With ?sort, ?rerank, ?q=7 or ?q=0-5 it gives the words themselves, so that a person can read and judge them.
 export function trialReport(rows, today, ask) {
   const pick = (list, f) => list.map(f).filter(x => x !== undefined),
     mid = L => (L.length ? [...L].sort((a, b) => a - b)[L.length >> 1] : null);
@@ -96,8 +96,10 @@ export function trialReport(rows, today, ask) {
   if (ask.has('rerank'))
     return Object.fromEntries(PLAN.rerank.models.map(id => [id, PLAN.rerank.questions.map((_, n) => rows[`r${n}.${id}`]?.order?.join(' ') || rows[`r${n}.${id}`]?.error || '-')]));
   if (ask.has('q')) {
-    const n = +ask.get('q');
-    return { q: PLAN.questions[n]?.q, set: PLAN.questions[n]?.set, said: Object.fromEntries(pick(PLAN.models, m => (rows[`${n}.${m.id}`] ? [m.id, rows[`${n}.${m.id}`].error || rows[`${n}.${m.id}`].text] : undefined))) };
+    // ?q=7 for one question, ?q=0-5 for a few at once
+    const [from, to = from] = ask.get('q').split('-').map(Number),
+      one = (q, n) => ({ n, q: q.q, set: q.set, said: Object.fromEntries(pick(PLAN.models, m => (rows[`${n}.${m.id}`] ? [m.id, rows[`${n}.${m.id}`].error || rows[`${n}.${m.id}`].text] : undefined))) });
+    return PLAN.questions.map(one).slice(from, to + 1);
   }
   return {
     of: JOBS.length,

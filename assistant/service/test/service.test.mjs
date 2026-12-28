@@ -160,5 +160,8 @@ test('the trial of models asks a few things a minute, keeps what came back and c
   assert.equal(t.done, 12);
   assert.ok(t.sort[0].done > 0 && t.sort[0].failed === 0 && t.sort[0].spent > 0);
   assert.equal((await (await worker.fetch('http://service/trial?sort')).json())[t.sort[0].id].split(' ')[0], 'concept');
+  const few = await (await worker.fetch('http://service/trial?q=2-4')).json();
+  assert.deepEqual(few.map(x => x.n), [2, 3, 4]);
+  assert.equal((await (await worker.fetch('http://service/trial?q=7')).json()).length, 1);
   assert.ok((await today()).day.neurons.spent > before);
 });
