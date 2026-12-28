@@ -1,0 +1,37 @@
+# Puts the assistant's service online at Cloudflare after every change in assistant/.
+# It needs two secrets in this repository: CLOUDFLARE_API_TOKEN, made at Cloudflare with the policy "Edit Cloudflare Workers", and CLOUDFLARE_ACCOUNT_ID.
+# The service's own keys (OPENROUTER_API_KEY, TURNSTILE_SECRET) stay at Cloudflare. They are not needed here and a deploy does not touch them.
+name: Deploy the assistant's service
+on:
+  push:
+    branches: [main]
+    paths: ['assistant/**', '.github/workflows/assistant.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: assistant
+  cancel-in-progress: false
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    defaults:
+      run:
+        working-directory: assistant/service
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 24
+          cache: npm
+          cache-dependency-path: assistant/service/package-lock.json
+      - run: npm ci
+      - run: npm test
+      # Both are given to this one step only, and GitHub hides them in the log
+      - run: npx wrangler deploy
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
