@@ -14,7 +14,16 @@ You need a computer with a browser. Nothing here asks for a card. Keys go into C
 4. Press **Save and Deploy**. When it is done, the page shows an address like `https://portfolio-assistant.NAME.workers.dev`. Cloudflare's own models work from this moment.
 5. In the Worker open **Settings**, **Build**, **Build watch paths** and set the include path to `assistant/*`. Then a change to the website alone does not deploy the service again.
 
-From then on the address can be reached by anyone who knows it, with the limits below. If a later change on GitHub does not show up, look in **Settings**, **Build**: the repository has to be connected there. If it says that it is disconnected, open **Settings**, **Applications** on github.com, choose **Configure** beside **Cloudflare Workers and Pages**, select this repository and save. The first change on GitHub after that starts a build. The terminal way below does the same without GitHub.
+From then on the address can be reached by anyone who knows it, with the limits below.
+
+**After that, GitHub puts it online**
+
+`.github/workflows/assistant.yml` runs the tests after every change in `assistant/` on `main` and then deploys the service. It needs two secrets in this repository, under **Settings**, **Secrets and variables**, **Actions**:
+
+- `CLOUDFLARE_API_TOKEN`: a token made at Cloudflare with the policy **Edit Cloudflare Workers**, for this one account.
+- `CLOUDFLARE_ACCOUNT_ID`: the id of that account.
+
+The token can change every Worker in the account, so it belongs in that setting only. The keys of the service itself stay at Cloudflare, and a deploy leaves them as they are. Cloudflare can also build from GitHub by itself, but it stopped picking up changes here in December 2026, without a message.
 
 **2. OpenRouter (three more free models, 50 calls a day)**
 
